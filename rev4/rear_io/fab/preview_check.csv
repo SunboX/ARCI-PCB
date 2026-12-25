@@ -1,0 +1,19 @@
+Part,In the JLC preview (rear edge at the top),How sure is the angle in the file
+U1,pin 1 bottom left,JLC footprint name seen for this part number
+U2,pin 1 bottom left,JLC footprint seen
+U3,pin 1 bottom right,JLC footprint seen
+U4,pin 1 bottom left,likely
+U5,pin 1 bottom right,likely
+U7,pin 1 top left,"JLC footprint name seen, JLC has changed it before"
+U8,pin 1 bottom right,likely
+U9,pin 1 top left,likely
+U10,pin 1 top left,JLC footprint seen
+U11,pin 1 bottom right,likely
+"J101, J102","opening at the top edge, contacts at the bottom, shell ends 0.9 mm outside the board",JLC footprint seen
+C3,PLUS at the top (black bar at the bottom),NOT KNOWN: look
+C5,PLUS at the left (black bar at the right),"likely, look"
+D1,cathode bar at the left,NOT KNOWN: look
+D2,cathode bar at the right,NOT KNOWN: look
+D3,cathode (minus) at the right,JLC footprint name seen
+"D4, D5","any way round, both directions are equal",-
+Y1,long side level; half a turn does not matter,likely

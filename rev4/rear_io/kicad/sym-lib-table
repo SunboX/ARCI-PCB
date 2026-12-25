@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "rear_io")(type "KiCad")(uri "${KIPRJMOD}/rear_io.kicad_sym")(options "")(descr "TPS2553"))
+)

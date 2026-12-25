@@ -1,0 +1,9 @@
+Part,Designator,Qty per board,LCSC Part #,Maker part,Other source,Note,Fitted by
+1N4148W,"D1,D2,D3,D4,D5,D6,D7,D8,D9",9,C81598,ST 1N4148W,,"diode SOD-123, line = K",JLC (top side)
+Green 3mm,D10,1,,Kingbright WP710A10SGD,DigiKey 754-1723-ND,3 mm green lamp; FRONT side; short leg in the square pad (K); lift it so that it reaches the front,by hand
+Left keys (to main board J7),J1,1,C429962,JILN 321010SG0ABK00A01,,"2x5 2.54 mm box header, straight; BACK side, notch as printed; other choice C5665",by hand
+10k,"R1,R2",2,C17414,UNI-ROYAL 0805W8F1002T5E,,10k 1% 0805,JLC (top side)
+330,R3,1,C17630,UNI-ROYAL 0805W8F3300T5E,,"330R 1% 0805, lamp",JLC (top side)
+TL3301SPF160QG,"S1,S2,S3,S4,S5,S6,S7,S8,S9",9,C273530,E-Switch TL3301SPF160QG,DigiKey EG1869CT-ND,"160 gf key switch, 7.5 mm high, square stem",JLC (top side)
+Key cap 1C black,all but SEND,8,,E-Switch 1CBLK,DigiKey EG1181-ND,push on after soldering,by hand
+Key cap 1C red,SEND (S5),1,,E-Switch 1CRED,DigiKey EG1185-ND,push on after soldering,by hand

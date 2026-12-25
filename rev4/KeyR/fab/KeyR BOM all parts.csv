@@ -1,0 +1,7 @@
+Part,Designator,Qty per board,LCSC Part #,Maker part,Other source,Note,Fitted by
+1N4148W,"D1,D2,D3,D4,D5,D6,D7,D8,D9,D10,D11,D12",12,C81598,ST 1N4148W,,"diode SOD-123, line = K",JLC (top side)
+Right keys (to main board J6),J2,1,C429962,JILN 321010SG0ABK00A01,,"2x5 2.54 mm box header, straight; BACK side, notch as printed; other choice C5665",by hand
+10k,"R1,R2,R3",3,C17414,UNI-ROYAL 0805W8F1002T5E,,10k 1% 0805,JLC (top side)
+1k,R4,1,C17513,UNI-ROYAL 0805W8F1001T5E,,"1k 1% 0805, protects the key chip",JLC (top side)
+TL3301SPF160QG,"S1,S2,S3,S4,S5,S6,S7,S8,S9,S10,S11,S12",12,C273530,E-Switch TL3301SPF160QG,DigiKey EG1869CT-ND,"160 gf key switch, 7.5 mm high, square stem",JLC (top side)
+Key cap 1C black,all keys,12,,E-Switch 1CBLK,DigiKey EG1181-ND,push on after soldering,by hand

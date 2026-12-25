@@ -1,0 +1,1082 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "20eae275-1f5d-5585-b4f8-e8df20570610")
+	(paper "A4")
+	(title_block
+		(title "Rear connector board")
+		(date "2026-12-25")
+		(rev "1")
+		(comment 1 "Made by src/build.py. Change the script, not this file.")
+		(comment 2 "150 x 25 x 1.6 mm, 4 layers, all parts on top")
+	)
+	(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "H1"
+		(exclude_from_sim no)
+		(at 160.02 105.156 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "0b62bfe9-4e2f-53b2-b3b5-7069ea0b9682")
+	)
+	(text "USB-C lead to main board J2, 5 V wire open"
+		(exclude_from_sim no)
+		(at 170.18 107.95 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "0b76c566-9412-5293-a81d-ee8d61741f0b")
+	)
+	(text "Not fitted in version 1 (marked with a cross in the drawing)"
+		(exclude_from_sim no)
+		(at 17.78 101.6 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "0c063915-6d2b-5852-9973-9975831fde6b")
+	)
+	(text "H6"
+		(exclude_from_sim no)
+		(at 160.02 116.332 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "11edf440-328b-5bd5-8c81-b42cef7a973b")
+	)
+	(text "R29"
+		(exclude_from_sim no)
+		(at 17.78 113.538 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "123f2810-30fc-5d03-9e48-75772b8a29b8")
+	)
+	(text "C27"
+		(exclude_from_sim no)
+		(at 17.78 116.332 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "1c42598f-cb63-57e9-b9c1-f5df88ee0230")
+	)
+	(text "spare USB port"
+		(exclude_from_sim no)
+		(at 55.88 105.156 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "1dca6fe0-20c5-5e08-b48d-c71160d0613c")
+	)
+	(text "Nets that go from sheet to sheet: VBUS_PC, 5V_MAIN, 5V_DISP, 5V_SPARE, GND, SPK_HOT_J, SPK_RET_J. All other nets stay on one sheet."
+		(exclude_from_sim no)
+		(at 17.78 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "240b9814-d4ff-51b3-941e-0b69520650f7")
+	)
+	(text "USB-C lead to main board J1, with 5 V"
+		(exclude_from_sim no)
+		(at 170.18 105.156 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "28388b43-7a05-5780-9db4-653946a12dde")
+	)
+	(text "speaker return to GND. Leave empty"
+		(exclude_from_sim no)
+		(at 55.88 110.744 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "2d1a2326-024a-5073-a5e0-7a316faafd0e")
+	)
+	(text "PC socket, hub, plugs to\nmain board and display"
+		(exclude_from_sim no)
+		(at 20.32 38.1 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "33d78e63-dcc7-5413-bb17-559b67f866bf")
+	)
+	(text "display panel: 5 V"
+		(exclude_from_sim no)
+		(at 170.18 113.538 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "380db910-7296-5c8f-8bc0-84b5a87dd34b")
+	)
+	(text "transmit on COM1"
+		(exclude_from_sim no)
+		(at 55.88 113.538 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "3ab97040-4aa6-52ce-92c5-1d7600647da7")
+	)
+	(text "3.  5 V tracks at least 1.5 mm wide. USB pairs 90 ohm. No cuts in the ground plane under the hub."
+		(exclude_from_sim no)
+		(at 17.78 141.732 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "3b9cff85-4186-5210-b0bb-f89f6a607803")
+	)
+	(text "front microphone board"
+		(exclude_from_sim no)
+		(at 170.18 121.92 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "3d82462f-6f54-5345-a71b-7280e2d85981")
+	)
+	(text "Rear connector board"
+		(exclude_from_sim no)
+		(at 13.462 13.462 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "411c5ee4-d8f8-591a-93cb-97d13172394c")
+	)
+	(text "H3"
+		(exclude_from_sim no)
+		(at 160.02 110.744 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "43e90d1d-bc6e-5965-9628-64f74edf52f3")
+	)
+	(text "microphone screen to GND"
+		(exclude_from_sim no)
+		(at 55.88 116.332 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "466ea4ce-f04c-5205-9e10-93201c4c9886")
+	)
+	(text "H4, U6, C11, C12, R11, R14"
+		(exclude_from_sim no)
+		(at 17.78 105.156 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "4ac43888-033b-5206-8d6a-313604a715b4")
+	)
+	(text "main board J11: serial"
+		(exclude_from_sim no)
+		(at 170.18 116.332 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "5c479ecb-c989-5a43-8da1-baa00ea7706f")
+	)
+	(text "1.  The pin order of the jacks was checked against the makers' drawings. The pages are in io_sch.md."
+		(exclude_from_sim no)
+		(at 17.78 136.144 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "60aeca43-158b-53d9-a4ae-35667b7e2f52")
+	)
+	(text "R28"
+		(exclude_from_sim no)
+		(at 17.78 110.744 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "619d1694-7055-5493-827e-b00ea12baeeb")
+	)
+	(text "4.  C13 and C14 close to U1 pin 12, C28 to U11. C15 and C16 close to pin 13. C6 close to U3, C7 to U4, C9 to U5."
+		(exclude_from_sim no)
+		(at 17.78 144.526 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "72ddafb3-2e74-544c-a8f2-d4c07b0dc2ea")
+	)
+	(text "R20"
+		(exclude_from_sim no)
+		(at 17.78 107.95 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "73894a47-7502-5fcf-a018-f2cbbdf211dc")
+	)
+	(text "H7"
+		(exclude_from_sim no)
+		(at 160.02 119.126 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "7fe11098-4c5f-52db-a972-a004b0104557")
+	)
+	(text "2.  The LED maker calls the plus end \"1\". KiCad pad 1 is the cathode. Check the LED in the assembly preview."
+		(exclude_from_sim no)
+		(at 17.78 138.938 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "813e42e7-a5c3-5ace-8cee-65c55e73b662")
+	)
+	(text "5 V on the H2 lead. Leave empty"
+		(exclude_from_sim no)
+		(at 55.88 107.95 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "89607388-c4a4-592f-934d-a87fb3c2396d")
+	)
+	(text "Leads inside the case (H6, H7, H8: straight, 1 to 1)"
+		(exclude_from_sim no)
+		(at 160.02 101.6 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "930f117e-8d82-5b4e-9e6c-068b6cc66845")
+	)
+	(text "speaker"
+		(exclude_from_sim no)
+		(at 170.18 119.126 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "94e51796-8707-5821-b667-a1d95d67cda5")
+	)
+	(text "5 V socket, source switch,\nthree current limiters"
+		(exclude_from_sim no)
+		(at 88.9 38.1 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "9bfe2ee8-c5cc-5b1f-a830-821e70240f4c")
+	)
+	(text "H2"
+		(exclude_from_sim no)
+		(at 160.02 107.95 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "a1722cee-2925-5c04-880c-ab343946c4e4")
+	)
+	(text "CAT: RJ12 (COM0), DE-9 (COM1),\nplug to the main board"
+		(exclude_from_sim no)
+		(at 157.48 38.1 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "aa354b75-2fba-584c-a31d-09567d08b3cf")
+	)
+	(text "USB-C lead to the display, with 5 V"
+		(exclude_from_sim no)
+		(at 170.18 110.744 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "b7de658f-9db5-5eee-be24-5b30f94ec613")
+	)
+	(text "Microphone RJ45, phones jack,\nspeaker and microphone plugs"
+		(exclude_from_sim no)
+		(at 226.06 38.1 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "c0901d83-8d42-52a2-bd74-6f31592953d9")
+	)
+	(text "Mounting holes, M2.5, no copper"
+		(exclude_from_sim no)
+		(at 17.78 78.74 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "daadfbee-658a-51c0-941f-50bd725a0bc3")
+	)
+	(text "Rules for the layout"
+		(exclude_from_sim no)
+		(at 17.78 132.08 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "db2ec384-734e-5f70-9274-caf74fb6cfc7")
+	)
+	(text "H5"
+		(exclude_from_sim no)
+		(at 160.02 113.538 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "f2ed84a2-edc1-5e8f-b6bf-a2add454bbae")
+	)
+	(text "5.  Nets SPK_... , PHONES and MIC... never touch GND."
+		(exclude_from_sim no)
+		(at 17.78 147.32 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "f472193a-2d24-5ea6-af02-2ba99117c088")
+	)
+	(text "H8"
+		(exclude_from_sim no)
+		(at 160.02 121.92 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "faa9438a-ee16-549d-a9d2-3d80fca61dbc")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 25.4 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2b268498-aac5-5565-aeeb-584fa49e4613")
+		(property "Reference" "MH1"
+			(at 28.956 87.884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2.5"
+			(at 28.956 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 25.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 25.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "hole 2.7 mm"
+			(at 25.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "rear_io"
+				(path "/20eae275-1f5d-5585-b4f8-e8df20570610"
+					(reference "MH1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 86.36 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a00b32ec-21a6-55ae-9e0f-e835399a1f3d")
+		(property "Reference" "MH3"
+			(at 89.916 87.884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2.5"
+			(at 89.916 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 86.36 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 86.36 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "hole 2.7 mm"
+			(at 86.36 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "rear_io"
+				(path "/20eae275-1f5d-5585-b4f8-e8df20570610"
+					(reference "MH3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 55.88 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e65314c7-089f-5311-a1ee-c160c1d788b8")
+		(property "Reference" "MH2"
+			(at 59.436 87.884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2.5"
+			(at 59.436 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 55.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 55.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "hole 2.7 mm"
+			(at 55.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "rear_io"
+				(path "/20eae275-1f5d-5585-b4f8-e8df20570610"
+					(reference "MH2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 116.84 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3d53ec1-e0ab-5873-a17d-dd8a90359782")
+		(property "Reference" "MH4"
+			(at 120.396 87.884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2.5"
+			(at 120.396 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 116.84 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 116.84 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "hole 2.7 mm"
+			(at 116.84 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "rear_io"
+				(path "/20eae275-1f5d-5585-b4f8-e8df20570610"
+					(reference "MH4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 86.36 30.48)
+		(size 58.42 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "058cbef1-9e65-57d8-8ff6-1f076ad06d86")
+		(property "Sheetname" "POWER"
+			(at 86.36 29.718 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 86.36 61.722 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rear_io"
+				(path "/20eae275-1f5d-5585-b4f8-e8df20570610"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 223.52 30.48)
+		(size 58.42 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "155af33b-48e1-57e6-8b97-b0667f146d43")
+		(property "Sheetname" "AUDIO"
+			(at 223.52 29.718 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "audio.kicad_sch"
+			(at 223.52 61.722 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rear_io"
+				(path "/20eae275-1f5d-5585-b4f8-e8df20570610"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 154.94 30.48)
+		(size 58.42 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "639b6154-9d95-5cce-8e22-1188249e7aa7")
+		(property "Sheetname" "SERIAL"
+			(at 154.94 29.718 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "serial.kicad_sch"
+			(at 154.94 61.722 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rear_io"
+				(path "/20eae275-1f5d-5585-b4f8-e8df20570610"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 30.48)
+		(size 58.42 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e70e26fc-75da-52db-a5ec-3e3665d32267")
+		(property "Sheetname" "USB"
+			(at 17.78 29.718 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb.kicad_sch"
+			(at 17.78 61.722 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rear_io"
+				(path "/20eae275-1f5d-5585-b4f8-e8df20570610"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
