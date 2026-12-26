@@ -1,0 +1,11 @@
+Part,Designator,Qty per board,LCSC Part #,Maker part,Other source,Note,Fitted by
+1N4148W,"D1,D2,D3,D4,D5,D6,D7,D8,D9",9,C81598,ST 1N4148W,,"diode SOD-123, line = K",JLC (top side)
+WS2812B-Mini-V6,D11,1,C52941386,Worldsemi WS2812B-Mini-V6,,"colour LED 3.5 x 3.5, copies D4 of the main board; white dot on the board = pin 1 (VDD), cut corner of the body = pin 3 (GND); JLC rotation not checked, look at the JLC picture",JLC (top side)
+100nF,C1,1,C28233,Samsung CL21B104KCFNNNE,,"100 nF 100 V X7R 0805, at the LED",JLC (top side)
+Left keys (to main board J7),J1,1,C429962,JILN 321010SG0ABK00A01,,"2x5 2.54 mm box header, straight; BACK side, notch as printed; other choice C5665",by hand
+10k,"R1,R2",2,C17414,UNI-ROYAL 0805W8F1002T5E,,10k 1% 0805,JLC (top side)
+330,R4,1,C17630,UNI-ROYAL 0805W8F3300T5E,,"330R 1% 0805, in the LED data line",JLC (top side)
+TL3301SPF160QG,"S1,S2,S3,S4,S5,S6,S7,S8,S9",9,C273530,E-Switch TL3301SPF160QG,DigiKey EG1869CT-ND,"160 gf key switch, 7.5 mm high, square stem",JLC (top side)
+Key cap 1C black,all but POWER,8,,E-Switch 1CBLK,DigiKey EG1181-ND,push on after soldering,by hand
+Key cap 1C red,POWER (S1),1,,E-Switch 1CRED,DigiKey EG1185-ND,push on after soldering,by hand
+Wire on the main board,J14 pin 2 to J7 pin 4,1,,"insulated wire, AWG 28 to 30, 50 mm",,see MAIN_BOARD_WIRE.md,by hand

@@ -352,4 +352,5 @@
 			)
 			(embedded_fonts no)
 			
-		))
+		)(symbol "WS2812B-Mini-V6" (pin_names (offset 0.254)) (exclude_from_sim no) (in_bom yes) (on_board yes)(property "Reference" "D" (at 5.08 5.715 0) (effects (font (size 1.27 1.27))))(property "Value" "WS2812B-Mini-V6" (at 10.16 -5.715 0) (effects (font (size 1.27 1.27))))(property "Footprint" "KeyBoards:LED_WS2812B-Mini-V6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/dcdd06829203d6b8ea1111ef8ac67cca.pdf?productCode=C52941386" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "WS2812B-Mini-V6_0_1" (rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))(symbol "WS2812B-Mini-V6_1_1" (pin input line (at -7.62 0 0) (length 2.54) (name "DIN" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))(pin output line (at 7.62 0 180) (length 2.54) (name "DOUT" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin power_in line (at 0 7.62 270) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin power_in line (at 0 -7.62 90) (length 2.54) (name "VSS" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))))(embedded_fonts no))
+)

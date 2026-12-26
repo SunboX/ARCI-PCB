@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Front microphone jack board")
-		(date "2026-12-25")
-		(rev "A")
+		(date "2026-12-26")
+		(rev "B")
 		(comment 1 "J1 pin n = J2 pin n. Names = Kenwood pinout.")
 		(comment 2 "Pin 4 must not touch pin 6 or the shield.")
 	)
@@ -1473,7 +1473,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3179089 (RJHSE3381A1, with LEDs)"
+		(property "LCSC" "C599436"
 			(at 50.8 88.9 0)
 			(hide yes)
 			(effects
@@ -1482,7 +1482,7 @@
 				)
 			)
 		)
-		(property "Note" "RJ45 to the operator"
+		(property "Note" "RJ45 to the operator, no LEDs, hand fit, DigiKey 664-RJHSE3380-ND"
 			(at 50.8 88.9 0)
 			(hide yes)
 			(effects

@@ -1,0 +1,1 @@
+DRAFT - NOT FOR ORDER. KeyL rev D, 26 Dec 2026. Do not order before the LED WS2812B-Mini-V6 has worked on the bench at 3.3 V with the data signal of the main board.

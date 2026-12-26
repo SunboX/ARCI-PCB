@@ -1,4 +1,161 @@
-(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "e3a400f4-a3f8-5bb2-a09f-636eb6751788") (paper "A3") (title_block (title "Key board left (KeyL), 2x5 box header") (date "2026-12-25") (rev "C") (comment 1 "160 gf switches. For the 254 mm case, bosses 6.4 mm or less") (comment 2 "Print the outline 1:1 before ordering")) (lib_symbols (symbol "KeyBoards:TL3301SPF160QG"
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "e3a400f4-a3f8-5bb2-a09f-636eb6751788") (paper "A3") (title_block (title "Key board left (KeyL), 2x5 box header") (date "2026-12-26") (rev "D DRAFT") (comment 1 "160 gf switches. For the 254 mm case, bosses 6.4 mm or less") (comment 2 "Print the outline 1:1 before ordering")(comment 3 "DRAFT, NOT FOR ORDER. First: bench test of D11 at 3.3 V")) (lib_symbols
+(symbol "Device:C_Small"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 1.778 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Small"
+			(at 0.254 -2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "capacitor cap"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_Small_0_1"
+			(polyline
+				(pts
+					(xy -1.524 0.508) (xy 1.524 0.508)
+				)
+				(stroke
+					(width 0.3048)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.524 -0.508) (xy 1.524 -0.508)
+				)
+				(stroke
+					(width 0.3048)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_Small_1_1"
+			(pin passive line
+				(at 0 2.54 270)
+				(length 2.032)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 2.032)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "KeyBoards:WS2812B-Mini-V6" (pin_names (offset 0.254)) (exclude_from_sim no) (in_bom yes) (on_board yes)(property "Reference" "D" (at 5.08 5.715 0) (effects (font (size 1.27 1.27))))(property "Value" "WS2812B-Mini-V6" (at 10.16 -5.715 0) (effects (font (size 1.27 1.27))))(property "Footprint" "KeyBoards:LED_WS2812B-Mini-V6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/dcdd06829203d6b8ea1111ef8ac67cca.pdf?productCode=C52941386" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "WS2812B-Mini-V6_0_1" (rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))(symbol "WS2812B-Mini-V6_1_1" (pin input line (at -7.62 0 0) (length 2.54) (name "DIN" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))(pin output line (at 7.62 0 180) (length 2.54) (name "DOUT" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin power_in line (at 0 7.62 270) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin power_in line (at 0 -7.62 90) (length 2.54) (name "VSS" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))))(embedded_fonts no)) (symbol "KeyBoards:TL3301SPF160QG"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1036,207 +1193,7 @@
 		)
 		(embedded_fonts no)
 	)
-(symbol "Device:LED"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 1.016)
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		
-		
-		(property "Reference" "D"
-			(at 0 2.54 0)
-			
-			
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 0 -2.54 0)
-			
-			
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			
-			
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			
-			
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 0 0 0)
-			
-			
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 0 0 0)
-			
-			
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "LED diode"
-			(at 0 0 0)
-			
-			
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
-			(at 0 0 0)
-			
-			
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "LED_0_1"
-			(polyline
-				(pts
-					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.27 0) (xy 1.27 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.27 -1.27) (xy -1.27 1.27)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "LED_1_1"
-			(pin passive line
-				(at -3.81 0 0)
-				(length 2.54)
-				(name "K"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 3.81 0 180)
-				(length 2.54)
-				(name "A"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
+
 (symbol "Mechanical:MountingHole"
 		(pin_names
 			(offset 1.016)
@@ -1856,7 +1813,7 @@
 (label "Row 5" (at 233.68 38.1 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "dc136728-b9b4-58aa-b648-4fb4b5cb9cec"))
 (wire (pts (xy 210.82 40.64) (xy 200.66 40.64)) (stroke (width 0) (type default)) (uuid "ae77bb89-f87f-5636-8e5a-bf4d38e5beb6"))
 (label "Row 4" (at 200.66 40.64 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a8ba1209-e1bd-5e93-ade0-2e6e68c7bc37"))
-(no_connect (at 223.52 40.64) (uuid "5ad9406c-90fb-5076-ae1b-c180faa3f97f"))
+
 (wire (pts (xy 210.82 43.18) (xy 200.66 43.18)) (stroke (width 0) (type default)) (uuid "a7f09ae2-fc1b-5d27-94aa-e3cd4281af95"))
 (label "Row 3" (at 200.66 43.18 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5cc3abab-97c3-5dfd-98e1-febf0cd4d520"))
 (wire (pts (xy 223.52 43.18) (xy 241.3 43.18)) (stroke (width 0) (type default)) (uuid "c74a682b-6c94-575e-a952-dda7dbed7030"))
@@ -1877,14 +1834,14 @@
 (symbol (lib_id "power:+3.3V") (at 215.9 71.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "87962186-7976-565b-b8cc-60377568e40e")(property "Reference" "#PWR04" (at 215.9 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3.3V" (at 215.9 66.04 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 215.9 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "5447a54c-d88e-5d1e-8b61-c33b74cd24c4"))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "#PWR04") (unit 1)))))
 (wire (pts (xy 215.9 76.2) (xy 215.9 80.01)) (stroke (width 0) (type default)) (uuid "c1fc79da-0efe-5a99-bb96-b9c7f85b4ee6"))
 (label "Col 2" (at 215.9 80.01 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6dfea8dd-c49f-52f7-b6ec-5754911d89d4"))
-(symbol (lib_id "Device:LED") (at 220.98 101.6 180) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9185122b-cdfb-5c0c-abec-10a687d1e729")(property "Reference" "D10" (at 220.98 97.79 0) (effects (font (size 1.27 1.27))))(property "Value" "Green 3mm" (at 220.98 105.41 0) (effects (font (size 1.27 1.27))))(property "Footprint" "KeyBoards:LED_D3.0mm_KeyBoard" (at 220.98 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "b1317206-b5cb-5460-937f-9bf6480ea7a7"))(pin "2" (uuid "1883daf7-fc11-544f-9270-effc68bd418b"))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "D10") (unit 1)))))
-(symbol (lib_id "Device:R_Small") (at 210.82 101.6 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8aa4e89e-0b95-5f1a-8063-cb20da802f9d")(property "Reference" "R3" (at 210.82 97.79 0) (effects (font (size 1.27 1.27))))(property "Value" "330" (at 210.82 105.41 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 210.82 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "6ebf3eab-ae65-5fca-8a16-3a8c7ffcf442"))(pin "2" (uuid "6f1f6688-def0-58a7-977c-08a61cfe4eec"))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "R3") (unit 1)))))
-(wire (pts (xy 213.36 101.6) (xy 217.17 101.6)) (stroke (width 0) (type default)) (uuid "68581c62-28ed-5203-8786-5547855b0a50"))
-(wire (pts (xy 208.28 101.6) (xy 204.47 101.6)) (stroke (width 0) (type default)) (uuid "e108465a-19ce-5899-bd05-780a33519949"))
-(symbol (lib_id "power:+3.3V") (at 204.47 101.6 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "364f166e-d19b-5ec1-bbab-1e9ee2159d1c")(property "Reference" "#PWR05" (at 204.47 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3.3V" (at 204.47 96.52 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 204.47 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "d310efed-4d00-5cdb-bf4d-dba606e66056"))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "#PWR05") (unit 1)))))
-(wire (pts (xy 224.79 101.6) (xy 228.6 101.6)) (stroke (width 0) (type default)) (uuid "6e7f9c28-1315-59d1-9ec9-8bec111472b6"))
-(wire (pts (xy 228.6 101.6) (xy 228.6 104.14)) (stroke (width 0) (type default)) (uuid "17c28856-c99e-522e-a505-cd18884d999f"))
-(symbol (lib_id "power:GND") (at 228.6 104.14 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "34ea259d-2f28-549c-b4ad-190e8b0407b5")(property "Reference" "#PWR06" (at 228.6 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 228.6 109.22 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 228.6 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "5bb5b84e-f5b8-5e47-8bb9-523fe766d027"))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "#PWR06") (unit 1)))))
+
+
+
+
+
+
+
+
 (symbol (lib_id "power:+3.3V") (at 203.2 124.46 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d94c1aaa-78a5-501a-ba5e-153ce4eeb465")(property "Reference" "#PWR07" (at 203.2 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3.3V" (at 203.2 119.38 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 203.2 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "5b2f98fc-926d-5723-8f52-96142b00c54e"))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "#PWR07") (unit 1)))))
 (wire (pts (xy 203.2 124.46) (xy 210.82 124.46)) (stroke (width 0) (type default)) (uuid "1e83c33b-e1f9-513c-98e1-74e5a1778236"))
 (symbol (lib_id "power:PWR_FLAG") (at 210.82 124.46 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0dc494bf-cdc3-50ba-9277-7ed2b42a780f")(property "Reference" "#FLG08" (at 210.82 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "PWR_FLAG" (at 210.82 119.38 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 210.82 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "2db571eb-58e4-562d-aea5-7766e4d4a96a"))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "#FLG08") (unit 1)))))
@@ -1895,5 +1852,19 @@
 (symbol (lib_id "Mechanical:MountingHole") (at 213.36 142.24 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "10d8e70e-f3ba-51b3-ab5f-722d456ace3d")(property "Reference" "H2" (at 213.36 137.16 0) (effects (font (size 1.27 1.27))))(property "Value" "MountingHole" (at 213.36 147.32 0) (effects (font (size 1.27 1.27))))(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 213.36 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "H2") (unit 1)))))
 (symbol (lib_id "Mechanical:MountingHole") (at 228.6 142.24 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "266c78c0-cca4-59bd-b5e1-4b85c8a645fc")(property "Reference" "H3" (at 228.6 137.16 0) (effects (font (size 1.27 1.27))))(property "Value" "MountingHole" (at 228.6 147.32 0) (effects (font (size 1.27 1.27))))(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 228.6 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "H3") (unit 1)))))
 (symbol (lib_id "Mechanical:MountingHole") (at 243.84 142.24 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "00d38ff6-8283-58d0-af8b-ebeee196ec82")(property "Reference" "H4" (at 243.84 137.16 0) (effects (font (size 1.27 1.27))))(property "Value" "MountingHole" (at 243.84 147.32 0) (effects (font (size 1.27 1.27))))(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 243.84 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "H4") (unit 1)))))
-(text "Goes ONLY to J7 on the main board, straight 1:1 10-wire ribbon. Pin 4 is not connected on both boards." (exclude_from_sim no) (at 182.88 25.4 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "95ad115a-fa26-5961-a220-f1f11e3a7a10"))
+(text "Goes ONLY to J7 on the main board, straight 1:1 10-wire ribbon. Pin 4 = LED data, needs one wire on the main board: J14 pin 2 to J7 pin 4." (exclude_from_sim no) (at 182.88 25.4 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "95ad115a-fa26-5961-a220-f1f11e3a7a10"))
+(wire (pts (xy 223.52 40.64) (xy 236.22 40.64)) (stroke (width 0) (type default)) (uuid "9e0d0c3b-7cf7-525e-9aec-b4ba3e2e3685"))
+(label "LED data" (at 236.22 40.64 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "5594fe87-b293-58ed-9de9-09d26b0043fd"))
+(symbol (lib_id "Device:R_Small") (at 210.82 101.6 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1392d4eb-89ab-5de9-97af-3d73beda8948")(property "Reference" "R4" (at 210.82 97.79 0) (effects (font (size 1.27 1.27))))(property "Value" "330" (at 210.82 105.41 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 210.82 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "LCSC" "C17630" (at 210.82 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "e17d6ad7-3fe3-57a4-98de-555a05037790"))(pin "2" (uuid "f225c8a1-15d2-5905-ae3b-09f86d31e4f4"))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "R4") (unit 1)))))
+(wire (pts (xy 208.28 101.6) (xy 195.58 101.6)) (stroke (width 0) (type default)) (uuid "3e9ce46c-bc28-539e-949d-ea0a4129d317"))
+(label "LED data" (at 195.58 101.6 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "28ae0761-862b-5db1-9649-651a26545b19"))
+(wire (pts (xy 213.36 101.6) (xy 217.17 101.6)) (stroke (width 0) (type default)) (uuid "7d8a50f8-6dfd-52a9-925d-31bffd37ca5f"))
+(symbol (lib_id "KeyBoards:WS2812B-Mini-V6") (at 224.79 101.6 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "932fba1e-89c0-53cb-b99f-3a081ac5a227")(property "Reference" "D11" (at 231.14 95.885 0) (effects (font (size 1.27 1.27))))(property "Value" "WS2812B-Mini-V6" (at 234.95 107.95 0) (effects (font (size 1.27 1.27))))(property "Footprint" "KeyBoards:LED_WS2812B-Mini-V6" (at 224.79 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "LCSC" "C52941386" (at 224.79 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "3cbc7429-196d-5c14-be46-9dfcfab1fb01"))(pin "2" (uuid "bd787eaa-1b97-5828-84c8-d1d46485c296"))(pin "3" (uuid "f4bac4b9-d406-53e3-9ba5-00e94a72ddf4"))(pin "4" (uuid "f40674a1-6892-52cd-a5e8-8ffe1d0b6593"))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "D11") (unit 1)))))
+(no_connect (at 232.41 101.6) (uuid "4c0100ec-5e59-5f7f-b148-5ce1b2eafdd3"))
+(symbol (lib_id "power:+3.3V") (at 224.79 93.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "81beccc3-6649-5c6d-b970-3bba2de13f08")(property "Reference" "#PWR05" (at 224.79 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3.3V" (at 224.79 88.9 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 224.79 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "ec0ed30a-1fcd-51f4-a6a1-d93764aa0fcd"))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "#PWR05") (unit 1)))))
+(symbol (lib_id "power:GND") (at 224.79 109.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c39d6ec7-90c3-502a-8deb-a61e9e47f175")(property "Reference" "#PWR06" (at 224.79 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 224.79 114.3 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 224.79 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "68a22d67-752e-5a14-872d-b5b9a2887377"))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "#PWR06") (unit 1)))))
+(symbol (lib_id "Device:C_Small") (at 250.19 101.6 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c20e48ca-6de1-5e7c-a5e9-5cff1ee6be0a")(property "Reference" "C1" (at 255.27 100.33 0) (effects (font (size 1.27 1.27))))(property "Value" "100nF" (at 255.27 102.87 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (at 250.19 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "LCSC" "C28233" (at 250.19 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "7ae02f8b-6474-5a92-8df2-0fa0dd3a6da0"))(pin "2" (uuid "7201d0e3-a5fe-561f-8cf7-b664c2626452"))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "C1") (unit 1)))))
+(symbol (lib_id "power:+3.3V") (at 250.19 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f6740ff0-0a58-5a7b-84f9-5f94a65f57f0")(property "Reference" "#PWR11" (at 250.19 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3.3V" (at 250.19 93.98 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 250.19 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "5dbb8577-16d6-5637-9481-bc2c2e204f82"))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "#PWR11") (unit 1)))))
+(symbol (lib_id "power:GND") (at 250.19 104.14 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "65784249-2839-50b6-a319-f8ddf6d814a0")(property "Reference" "#PWR12" (at 250.19 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 250.19 109.22 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 250.19 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "8b2ecc34-5e9c-52bb-a859-215fea429d53"))(instances (project "KeyL" (path "/e3a400f4-a3f8-5bb2-a09f-636eb6751788" (reference "#PWR12") (unit 1)))))
+(text "Shows the same colour as D4 on the main board. Works only with the wire J14 pin 2 to J7 pin 4 on the main board." (exclude_from_sim no) (at 182.88 83.82 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "33f77f49-464c-5a44-8214-c1ddaad420e1"))
 (sheet_instances (path "/" (page "1"))) (embedded_fonts no))
