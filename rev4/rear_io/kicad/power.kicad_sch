@@ -6,9 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "Rear connector board: 5 V")
-		(date "2026-12-25")
-		(rev "1")
-		(comment 1 "Made by src/build.py. Change the script, not this file.")
+		(date "2026-12-27")
+		(rev "2")
+		(comment 1 "Rev 2 DRAFT, NOT FOR ORDER. This file is the source, not the old script.")
 		(comment 2 "150 x 25 x 1.6 mm, 4 layers, all parts on top")
 	)
 	(lib_symbols
@@ -2868,7 +2868,7 @@
 		)
 		(uuid "400ddfd3-ec36-567b-90c7-9600d6bd8074")
 	)
-	(text "Notes\n1. U3 takes the 5 V socket when it is above about 4.0 V (3.7 to 4.3), else the PC.\n    MODE is tied to VIN1 (priority mode). U3 blocks current back to both sockets.\n2. U4 to U6 are TPS2553: enable is active HIGH. (The TPS2552 is active low: do not swap.)\n3. R12, R13, R14 set the current limits. R12 and R13 together: 2.38 A at most, U3 may carry 2.5 A.\n4. FAULT outputs are not used and stay open.\n5. The 5 V input must never see more than 6 V. Only use a USB-C supply.\n6. J102: one 5.1k for each CC pin. Data pins stay open.\n7. Start current of C5 through U3: about 0.7 A for 1.7 ms.\n8. C3 must be a low resistance type (polymer). It stops the ringing when a cable is plugged in.\n9. A PC port alone is too weak for the big (P4) display: then always use the 5 V socket."
+	(text "Notes\n1. U3 takes the 5 V socket when it is above about 4.0 V (3.7 to 4.3), else the PC.\n    MODE is tied to VIN1 (priority mode). U3 blocks current back to both sockets.\n2. U4 to U6 are TPS2553: enable is active HIGH. (The TPS2552 is active low: do not swap.)\n3. R12, R13, R14 set the current limits. R12 and R13 together: 2.38 A at most, U3 may carry 2.5 A.\n    With the spare port (R14) the limits add up to 3.24 A: keep the real load of all three under 2.5 A.\n4. FAULT outputs are not used and stay open.\n5. The 5 V input must never see more than 6 V. Only use a USB-C supply.\n6. J102: one 5.1k for each CC pin. Data pins stay open.\n7. Start current of C5 through U3: about 0.7 A for 1.7 ms.\n8. C3 must be a low resistance type (polymer). It stops the ringing when a cable is plugged in.\n9. A PC port alone is too weak for the big (P4) display: then always use the 5 V socket."
 		(exclude_from_sim no)
 		(at 13.462 152.4 0)
 		(effects
@@ -2902,7 +2902,7 @@
 		)
 		(uuid "7446a4a4-ce6d-570b-a366-24777497ce07")
 	)
-	(text "Limiter 3, spare, not fitted: 0.52 A"
+	(text "Limiter 3, spare port: 0.79 A (0.72 to 0.86)"
 		(exclude_from_sim no)
 		(at 198.12 95.504 0)
 		(effects
@@ -5574,7 +5574,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "40170bac-6623-5646-95f7-7a4841a0c705")
 		(property "Reference" "C12"
 			(at 269.113 114.427 0)
@@ -6209,7 +6209,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "62c05e55-2237-5ba3-b945-b01a553038b7")
 		(property "Reference" "R14"
 			(at 222.631 124.587 0)
@@ -6222,7 +6222,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "49.9k"
+		(property "Value" "33k"
 			(at 222.631 126.873 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6244,7 +6244,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C23184.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C4216.pdf"
 			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -6266,7 +6266,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23184"
+		(property "LCSC" "C4216"
 			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -6288,7 +6288,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF4992T5E"
+		(property "MPN" "0603WAF3302T5E"
 			(at 220.98 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -6861,7 +6861,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "84b6431c-e2d2-5869-a617-08be18ea0816")
 		(property "Reference" "U6"
 			(at 238.76 107.696 0)
@@ -8996,7 +8996,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "c45ada21-46d9-5acf-86b1-1d92dafd2e03")
 		(property "Reference" "C11"
 			(at 205.613 106.807 0)
@@ -9881,7 +9881,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "e92c4165-d0e7-53c4-8c84-bc67def142f9")
 		(property "Reference" "R11"
 			(at 222.631 106.807 0)

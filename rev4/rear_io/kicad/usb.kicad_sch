@@ -6,9 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "Rear connector board: USB")
-		(date "2026-12-25")
-		(rev "1")
-		(comment 1 "Made by src/build.py. Change the script, not this file.")
+		(date "2026-12-27")
+		(rev "2")
+		(comment 1 "Rev 2 DRAFT, NOT FOR ORDER. This file is the source, not the old script.")
 		(comment 2 "150 x 25 x 1.6 mm, 4 layers, all parts on top")
 	)
 	(lib_symbols
@@ -3291,7 +3291,7 @@
 		)
 		(uuid "493b93f0-a3f9-5b58-a9c8-59093b60e027")
 	)
-	(text "spare port (not fitted)"
+	(text "spare port for a later module"
 		(exclude_from_sim no)
 		(at 231.14 51.816 0)
 		(effects
@@ -6179,7 +6179,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "5baae1db-239e-5158-83b1-093ead312b70")
 		(property "Reference" "H4"
 			(at 269.748 59.944 0)

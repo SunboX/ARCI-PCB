@@ -6,9 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "Rear connector board")
-		(date "2026-12-25")
-		(rev "1")
-		(comment 1 "Made by src/build.py. Change the script, not this file.")
+		(date "2026-12-27")
+		(rev "2")
+		(comment 1 "Rev 2 DRAFT, NOT FOR ORDER. This file is the source, not the old script.")
 		(comment 2 "150 x 25 x 1.6 mm, 4 layers, all parts on top")
 	)
 	(lib_symbols
@@ -134,9 +134,9 @@
 		)
 		(uuid "0b76c566-9412-5293-a81d-ee8d61741f0b")
 	)
-	(text "Not fitted in version 1 (marked with a cross in the drawing)"
+	(text "Not fitted (marked with a cross in the drawing)"
 		(exclude_from_sim no)
-		(at 17.78 101.6 0)
+		(at 17.78 104.14 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -156,6 +156,17 @@
 			(justify left top)
 		)
 		(uuid "11edf440-328b-5bd5-8c81-b42cef7a973b")
+	)
+	(text "PTT foot switch: pin 1 = PTT, pin 2 = ground of the radio unit"
+		(exclude_from_sim no)
+		(at 170.18 127.508 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "1227e3b2-5578-559c-bdc8-30fd94fe3f83")
 	)
 	(text "R29"
 		(exclude_from_sim no)
@@ -178,17 +189,6 @@
 			(justify left top)
 		)
 		(uuid "1c42598f-cb63-57e9-b9c1-f5df88ee0230")
-	)
-	(text "spare USB port"
-		(exclude_from_sim no)
-		(at 55.88 105.156 0)
-		(effects
-			(font
-				(size 1.4 1.4)
-			)
-			(justify left top)
-		)
-		(uuid "1dca6fe0-20c5-5e08-b48d-c71160d0613c")
 	)
 	(text "Nets that go from sheet to sheet: VBUS_PC, 5V_MAIN, 5V_DISP, 5V_SPARE, GND, SPK_HOT_J, SPK_RET_J. All other nets stay on one sheet."
 		(exclude_from_sim no)
@@ -267,6 +267,17 @@
 		)
 		(uuid "3b9cff85-4186-5210-b0bb-f89f6a607803")
 	)
+	(text "H4"
+		(exclude_from_sim no)
+		(at 160.02 130.302 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "3d4a7c7a-4ee7-5b35-8748-68b571819d8f")
+	)
 	(text "front microphone board"
 		(exclude_from_sim no)
 		(at 170.18 121.92 0)
@@ -312,16 +323,16 @@
 		)
 		(uuid "466ea4ce-f04c-5205-9e10-93201c4c9886")
 	)
-	(text "H4, U6, C11, C12, R11, R14"
+	(text "H10"
 		(exclude_from_sim no)
-		(at 17.78 105.156 0)
+		(at 160.02 127.508 0)
 		(effects
 			(font
-				(size 1.4 1.4)
+				(size 1.5 1.5)
 			)
 			(justify left top)
 		)
-		(uuid "4ac43888-033b-5206-8d6a-313604a715b4")
+		(uuid "512d4ad8-b43b-574f-9350-d18954c0d919")
 	)
 	(text "main board J11: serial"
 		(exclude_from_sim no)
@@ -355,6 +366,28 @@
 			(justify left top)
 		)
 		(uuid "619d1694-7055-5493-827e-b00ea12baeeb")
+	)
+	(text "H9"
+		(exclude_from_sim no)
+		(at 160.02 124.714 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "662303fd-db1e-5c24-8048-521f35652f77")
+	)
+	(text "speaker link: two caps, 1-2 and 3-4, or a later module"
+		(exclude_from_sim no)
+		(at 170.18 124.714 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "672a9ca3-0ff6-5dbe-943e-7eba1a3b0528")
 	)
 	(text "4.  C13 and C14 close to U1 pin 12, C28 to U11. C15 and C16 close to pin 13. C6 close to U3, C7 to U4, C9 to U5."
 		(exclude_from_sim no)
@@ -512,6 +545,17 @@
 			(justify left top)
 		)
 		(uuid "db2ec384-734e-5f70-9274-caf74fb6cfc7")
+	)
+	(text "spare USB port, with 5 V, for a later module"
+		(exclude_from_sim no)
+		(at 170.18 130.302 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "f21b4b2d-a868-5946-8b7b-dc7b5d0c9d49")
 	)
 	(text "H5"
 		(exclude_from_sim no)

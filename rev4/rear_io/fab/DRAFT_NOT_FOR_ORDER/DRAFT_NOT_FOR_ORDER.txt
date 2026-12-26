@@ -1,0 +1,1 @@
+DRAFT, NOT FOR ORDER. Rear board rev 2, 27 Dec 2026. New since rev 1: H9 (speaker link), H10 with D6 (PTT), spare port H4 fitted. Not reviewed yet. Rev 1 was never ordered; its files are in the git history.

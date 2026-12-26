@@ -4,6 +4,7 @@ U2,pin 1 bottom left,JLC footprint seen
 U3,pin 1 bottom right,JLC footprint seen
 U4,pin 1 bottom left,likely
 U5,pin 1 bottom right,likely
+U6,pin 1 bottom right,"check in the preview: same rule as U5, new in rev 2"
 U7,pin 1 top left,"JLC footprint name seen, JLC has changed it before"
 U8,pin 1 bottom right,likely
 U9,pin 1 top left,likely
@@ -17,3 +18,6 @@ D2,cathode bar at the right,NOT KNOWN: look
 D3,cathode (minus) at the right,JLC footprint name seen
 "D4, D5","any way round, both directions are equal",-
 Y1,long side level; half a turn does not matter,likely
+D6,"any way round, both directions are equal","check in the preview: same rule as D4, new in rev 2"
+"R11, R14",lying; half a turn does not matter,check in the preview: new in rev 2
+"C11, C12",standing; half a turn does not matter,check in the preview: new in rev 2
