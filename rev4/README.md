@@ -12,6 +12,8 @@ Open the `.kicad_pro` file in KiCad 10, or look at the PDF. In KiCad, press Alt+
 | Knob board, rev C draft, knobs 30 apart. **Paper test first** | 2 | 21 x 103.7 | [enc3_v30.kicad_pro](encoders_V30/kicad/enc3_v30.kicad_pro) | [PDF](encoders_V30/pdf/enc3_v30_revC_DRAFT_schematic.pdf) | [STEP](encoders_V30/step/enc3_v30_revC_DRAFT.step) |
 | Mic board, front, rev C draft | 2 | 37.4 x 23.1 with its two ears | [mic_jack.kicad_pro](mic/kicad/mic_jack.kicad_pro) | [PDF](mic/pdf/mic_jack_schematic_DRAFT.pdf) | [STEP](mic/step/mic_jack_revC_DRAFT.step) |
 
+**Optional audio board, draft B:** hand mic, PTT and key straight to the display board. 53 x 25 mm. The parts are placed, but there are no tracks yet. See [DESIGN.md](audio/DESIGN.md), [audio.kicad_pro](audio/kicad/audio.kicad_pro), the [schematic](audio/pdf/audio_schematic_DRAFT.pdf) and the [picture](pictures/board_audio_3d.png).
+
 The STEP files of the present drafts are not in git yet, because they contain 3D models from part makers. See [TODO.md](../TODO.md).
 
 The F1 to F6 board stays as it is. The main board gets one short wire for the status light, see [MAIN_BOARD_WIRE.md](KeyL/MAIN_BOARD_WIRE.md).
