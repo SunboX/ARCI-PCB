@@ -7,8 +7,8 @@
 	(title_block
 		(title "Rear connector board: microphone and speaker")
 		(date "2026-12-27")
-		(rev "2")
-		(comment 1 "Rev 2 DRAFT, NOT FOR ORDER. This file is the source, not the old script.")
+		(rev "4")
+		(comment 1 "Rev 4 DRAFT, NOT FOR ORDER. This file is the source, not the old script.")
 		(comment 2 "150 x 25 x 1.6 mm, 4 layers, all parts on top")
 	)
 	(lib_symbols
@@ -2487,6 +2487,338 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "rear_io:PHD_02x04"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 1.27 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_02x04_Odd_Even"
+				(at 1.27 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Two row header, odd pins in one row, even pins in the other"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "JST*PHD*2x04*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PHD_02x04_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 3.81 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 5.207)
+					(end 2.54 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 2.667)
+					(end 2.54 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 5.08 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "to the front microphone board, same plug there, 1 to 1"
 		(exclude_from_sim no)
@@ -2499,7 +2831,7 @@
 		)
 		(uuid "1c622d4e-ad5f-5d0b-8adf-8f8144035b0f")
 	)
-	(text "SPEAKER LINK\ncaps on 1-2 and 3-4"
+	(text "SPEAKER LINK: two jumper caps,\n1-2 and 3-4"
 		(exclude_from_sim no)
 		(at 109.22 106.5 0)
 		(effects
@@ -2555,7 +2887,7 @@
 		)
 		(uuid "9185b43a-afdb-57ea-9bfd-c5ee03e29717")
 	)
-	(text "Notes\n1. No plug: both switches in J106 are closed and the speaker plays.\n2. Plug in: the speaker is cut and both ears get the signal through R27 (82 ohm).\n3. SPK_RET and the sleeve of the phones jack are not ground. R28 (link to GND) stays empty. It is on the radio side of H9.\n4. C27 (cable screen to GND) stays empty in version 1.\n5. MIC1 to MIC8 only pass through. Keep these tracks away from USB and 5 V.\n6. Never drive the phones jack from a bridge amplifier.\n7. H7 is a PH plug, the 5 V plugs are XH: they cannot be mixed up.\n8. DANGER: the 6-pin RJ12 plug also fits into J105. Then 8 V from the radio unit comes to MIC3.\n    Mark both jacks and use cables of different colour.\n9. H9: normal use with two jumper caps, 1-2 and 3-4. A cap on 1-3 or 2-4 shorts the speaker line only.\n    With a module: take both caps off. Module in = 1, 3 (from the radio), module out = 2, 4 (to speaker, phones).\n10. H10: contact of a foot switch (PTT). D6 keeps static away. Never connect a voltage here:\n    the radio unit itself has 8 to 9 V on pin 1."
+	(text "Notes\n1. No plug: both switches in J106 are closed and the speaker plays.\n2. Plug in: the speaker is cut and both ears get the signal through R27 (82 ohm).\n3. SPK_RET and the sleeve of the phones jack are not ground. R28 (link to GND) stays empty. It is on the radio side of H9.\n4. C27 (cable screen to GND) stays empty in version 1.\n5. MIC1 to MIC8 only pass through. Keep these tracks away from USB and 5 V.\n6. Never drive the phones jack from a bridge amplifier.\n7. H7 is a PH plug, the 5 V plugs are XH: they cannot be mixed up.\n8. DANGER: the 6-pin RJ12 plug also fits into J105. Then 8 V from the radio unit comes to MIC3.\n    Mark both jacks and use cables of different colour.\n9. H9: two jumper caps, 1-2 and 3-4. Caps on 1-3 and 2-4: sound with + and - swapped. No cap position shorts the radio unit.\n    With a module: both caps off. Module in = 1, 4 (from the radio), module out = 2, 3 (to speaker, phones).\n10. H10, Kenwood order: 1 = PTT, 2 = its ground (MIC6, not GND). Foot switch: contact only. D6 limits the voltage between the two.\n    Never connect a voltage here: the radio unit itself has 8 to 9 V on pin 1, and maybe on pin 7.\n    Never use the radio unit (J105) and an audio board on H10 at the same time."
 		(exclude_from_sim no)
 		(at 13.462 153.67 0)
 		(effects
@@ -2577,9 +2909,9 @@
 		)
 		(uuid "b7b8f7d2-9c22-57ab-8c7c-8d0d61d30582")
 	)
-	(text "PTT foot switch, contact only. Tip = 1, sleeve = 2"
+	(text "H10: PTT foot switch on pins 1 and 2 (tip = 1, sleeve = 2, contact only),\nor all wires to a later audio board. NOT 1 to 1 with H8:\n1 PTT, 2 its ground, 3 microphone, 4 microphone return,\n5 = MIC1 (DOWN), 6 = MIC2, 7 = MIC7 (8 V), 8 = MIC8 (UP)"
 		(exclude_from_sim no)
-		(at 203.2 76.2 0)
+		(at 203.2 64.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2588,7 +2920,7 @@
 		)
 		(uuid "c3ffb012-efd8-5b0b-91b5-b51fec4297e6")
 	)
-	(text "RJ45 to radio unit MIC. Print on the panel: MIC 8-PIN, NOT LAN"
+	(text "RJ45 to radio unit MIC. Print on the panel: MIC"
 		(exclude_from_sim no)
 		(at 13.462 32.004 0)
 		(effects
@@ -2633,12 +2965,6 @@
 		(uuid "fc7cd42f-1605-5750-b1f0-f4688a245473")
 	)
 	(junction
-		(at 215.9 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "16a487b8-8557-568e-a45c-fb0ec0773b0f")
-	)
-	(junction
 		(at 78.74 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2662,18 +2988,6 @@
 		(color 0 0 0 0)
 		(uuid "b465d028-0ce6-5ded-ba2c-3dab2ae577a2")
 	)
-	(junction
-		(at 99.06 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ed5dad8e-0bb9-5ccf-9cdb-dfcb27c467ec")
-	)
-	(junction
-		(at 215.9 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fc824e17-8d73-5977-85fe-c0337d540fe4")
-	)
 	(no_connect
 		(at 27.94 45.72)
 		(uuid "064404a6-45ad-5938-8016-7a2b9859cb4b")
@@ -2692,13 +3006,163 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 91.44) (xy 226.06 88.9)
+			(xy 236.22 81.28) (xy 246.38 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00e1439a-0009-5754-821b-4d595ca7309b")
+		(uuid "ef010c66-dd93-4a13-8924-e1beac56d08c")
+	)
+	(label "MIC5"
+		(at 236.22 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0ef992fe-d70a-4021-9346-ddc68105a222")
+	)
+	(wire
+		(pts
+			(xy 259.08 81.28) (xy 269.24 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3f79ea2-3134-42a8-8749-3f8ee23420dc")
+	)
+	(label "MIC6"
+		(at 269.24 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f147ef16-a587-4a0f-8dc1-715f08c9b470")
+	)
+	(wire
+		(pts
+			(xy 236.22 83.82) (xy 246.38 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "336e6d25-2fe3-49ad-b30a-bc7ff273f319")
+	)
+	(label "MIC3"
+		(at 236.22 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7bab0b92-449c-4cdb-b7be-5d73e44af56a")
+	)
+	(wire
+		(pts
+			(xy 259.08 83.82) (xy 269.24 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "433888ce-c0e1-425e-b011-75cab20df290")
+	)
+	(label "MIC4"
+		(at 269.24 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b762552f-effe-46d3-bfa5-45180b72e9ca")
+	)
+	(wire
+		(pts
+			(xy 236.22 86.36) (xy 246.38 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0173dd7-229b-4822-8a71-d6630a6ff80d")
+	)
+	(label "MIC1"
+		(at 236.22 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "716781ec-7507-4862-9a04-fd39b93ab439")
+	)
+	(wire
+		(pts
+			(xy 259.08 86.36) (xy 269.24 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ecabe77-9740-4598-8a30-73ccfa67010f")
+	)
+	(label "MIC2"
+		(at 269.24 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "118dd0d3-03eb-483e-a04a-3bfffe76b2d6")
+	)
+	(wire
+		(pts
+			(xy 236.22 88.9) (xy 246.38 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7388c5c8-4b28-41d2-ae97-12a519c711e2")
+	)
+	(label "MIC7"
+		(at 236.22 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6a66d1e8-b554-43c5-950b-f415358158ba")
+	)
+	(wire
+		(pts
+			(xy 259.08 88.9) (xy 269.24 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ceda222-6242-45f0-8cc9-7551b384ead5")
+	)
+	(label "MIC8"
+		(at 269.24 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e9567ad1-d2a8-4c5f-9eed-5ebde880b07c")
 	)
 	(wire
 		(pts
@@ -2849,16 +3313,6 @@
 			(type default)
 		)
 		(uuid "4b7b3684-f46a-5093-a2fd-776f175cd0df")
-	)
-	(wire
-		(pts
-			(xy 226.06 83.82) (xy 226.06 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ba31564-a7b5-54a8-93ff-d1bd3e849084")
 	)
 	(wire
 		(pts
@@ -3052,23 +3506,13 @@
 	)
 	(wire
 		(pts
-			(xy 127 114.3) (xy 170.18 114.3)
+			(xy 142.24 114.3) (xy 170.18 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9a5bb410-0891-5e59-8019-7e066225eb05")
-	)
-	(wire
-		(pts
-			(xy 215.9 83.82) (xy 226.06 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c973487-6644-521d-a9bf-695e6e55bbda")
 	)
 	(wire
 		(pts
@@ -3162,16 +3606,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 91.44) (xy 226.06 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc8a4bf4-2bb8-5927-85fb-470b90797a9d")
-	)
-	(wire
-		(pts
 			(xy 48.26 60.96) (xy 63.5 60.96)
 		)
 		(stroke
@@ -3179,16 +3613,6 @@
 			(type default)
 		)
 		(uuid "e1ce2590-6f1f-5ef8-9db5-66ff3c53ee3e")
-	)
-	(wire
-		(pts
-			(xy 99.06 114.3) (xy 106.68 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e52dadf7-16ed-5d40-878e-a4463d8d39f0")
 	)
 	(wire
 		(pts
@@ -3371,7 +3795,27 @@
 		(uuid "5f335700-16ab-5456-bce0-6a135a1ccf88")
 	)
 	(label "SPK_RET"
-		(at 139.7 114.3 0)
+		(at 106.68 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c1f0a7d2-3b64-5e19-9a55-0d6e2b7f4a31")
+	)
+	(label "SPK_RET_RRC"
+		(at 127 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c1f0a7d2-3b64-5e19-9a55-0d6e2b7f4a32")
+	)
+	(label "SPK_RET"
+		(at 142.24 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3759,7 +4203,7 @@
 				)
 			)
 		)
-		(property "Rating" "pin header, with two 2.54 mm jumper caps (LCSC C100114) on 1-2 and 3-4"
+		(property "Rating" "2 jumper caps, 1-2 and 3-4"
 			(at 116.84 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4163,8 +4607,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 231.14 86.36 0)
+		(lib_id "rear_io:PHD_02x04")
+		(at 251.46 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4174,29 +4618,27 @@
 		(dnp no)
 		(uuid "4aa8a246-10ea-5640-bd85-0fd0da690805")
 		(property "Reference" "H10"
-			(at 233.7 86.36 0)
+			(at 252.73000000000002 75.692 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "1x2 2.54"
-			(at 233.7 88.9 0)
+		(property "Value" "PHD 2x4"
+			(at 252.73000000000002 77.851 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 231.14 86.36 0)
+		(property "Footprint" "rear_io:JST_PHD_B8B-PHDSS_2x04_P2.00mm_Vertical"
+			(at 251.46 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4206,8 +4648,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C492401.pdf"
-			(at 231.14 86.36 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C157975.pdf"
+			(at 251.46 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4217,8 +4659,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 231.14 86.36 0)
+		(property "Description" "Two row header, odd pins in one row, even pins in the other"
+			(at 251.46 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4228,8 +4670,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C492401"
-			(at 231.14 86.36 0)
+		(property "LCSC" "C157975"
+			(at 251.46 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4239,8 +4681,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XFCN"
-			(at 231.14 86.36 0)
+		(property "Manufacturer" "JST"
+			(at 251.46 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4250,8 +4692,8 @@
 				)
 			)
 		)
-		(property "MPN" "PZ254V-11-02P"
-			(at 231.14 86.36 0)
+		(property "MPN" "B8B-PHDSS(LF)(SN)"
+			(at 251.46 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4261,8 +4703,8 @@
 				)
 			)
 		)
-		(property "Rating" "plain pin header for the PTT lead"
-			(at 231.14 86.36 0)
+		(property "Rating" "2.0 mm two-row header: PTT lead, or lead to a later audio board"
+			(at 251.46 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4277,6 +4719,24 @@
 		)
 		(pin "2"
 			(uuid "b81bfed5-5d39-5f48-9d4f-ad1f63aea541")
+		)
+		(pin "3"
+			(uuid "6b71c493-ab14-43e3-b970-e2266fec67b4")
+		)
+		(pin "4"
+			(uuid "db0c12a5-898e-4dd2-b71f-09376470abb7")
+		)
+		(pin "5"
+			(uuid "47387d5a-f71b-478e-bdcf-6acd55b38ded")
+		)
+		(pin "6"
+			(uuid "e05c83b9-2265-42db-b3cd-349399b252e5")
+		)
+		(pin "7"
+			(uuid "6fe4e627-63ae-49b1-b814-dfe5b5ba0f7a")
+		)
+		(pin "8"
+			(uuid "6569855d-b4eb-420b-b930-f11195e2b334")
 		)
 		(instances
 			(project "rear_io"

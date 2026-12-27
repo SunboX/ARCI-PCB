@@ -1,4 +1,4 @@
-(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "e3a400f4-a3f8-5bb2-a09f-636eb6751788") (paper "A3") (title_block (title "Key board left (KeyL), 2x5 box header") (date "2026-12-26") (rev "D DRAFT") (comment 1 "160 gf switches. For the 254 mm case, bosses 6.4 mm or less") (comment 2 "Print the outline 1:1 before ordering")(comment 3 "DRAFT, NOT FOR ORDER. First: bench test of D11 at 3.3 V")) (lib_symbols
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "e3a400f4-a3f8-5bb2-a09f-636eb6751788") (paper "A3") (title_block (title "Key board left (KeyL), 2x5 box header") (date "2026-12-27") (rev "E DRAFT") (comment 1 "160 gf switches. For the 254 mm case, bosses 6.4 mm or less") (comment 2 "Print the outline 1:1 before ordering")(comment 3 "DRAFT, NOT FOR ORDER. First: bench test of D11 at 3.3 V")) (lib_symbols
 (symbol "Device:C_Small"
 		(pin_numbers
 			(hide yes)

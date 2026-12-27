@@ -4,7 +4,7 @@ U2,pin 1 bottom left,JLC footprint seen
 U3,pin 1 bottom right,JLC footprint seen
 U4,pin 1 bottom left,likely
 U5,pin 1 bottom right,likely
-U6,pin 1 bottom right,"check in the preview: same rule as U5, new in rev 2"
+U6,pin 1 bottom right,"likely, same rule as U5"
 U7,pin 1 top left,"JLC footprint name seen, JLC has changed it before"
 U8,pin 1 bottom right,likely
 U9,pin 1 top left,likely
@@ -13,11 +13,11 @@ U11,pin 1 bottom right,likely
 "J101, J102","opening at the top edge, contacts at the bottom, shell ends 0.9 mm outside the board",JLC footprint seen
 C3,PLUS at the top (black bar at the bottom),NOT KNOWN: look
 C5,PLUS at the left (black bar at the right),"likely, look"
-D1,cathode bar at the left,NOT KNOWN: look
-D2,cathode bar at the right,NOT KNOWN: look
+D1,cathode bar at the left,"JLC library part seen, look"
+D2,cathode bar at the right,"JLC library part seen, look"
 D3,cathode (minus) at the right,JLC footprint name seen
 "D4, D5","any way round, both directions are equal",-
 Y1,long side level; half a turn does not matter,likely
-D6,"any way round, both directions are equal","check in the preview: same rule as D4, new in rev 2"
-"R11, R14",lying; half a turn does not matter,check in the preview: new in rev 2
-"C11, C12",standing; half a turn does not matter,check in the preview: new in rev 2
+D6,"any way round, both directions are equal",-
+"R12, R13, R14",half a turn does not matter,"the VALUES matter: R12 43k, R13 18k, R14 110k"
+"H9, H10","must stay empty, they are not in the lists",soldered by hand

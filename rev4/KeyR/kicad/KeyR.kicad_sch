@@ -1,4 +1,4 @@
-(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "df02b6fa-15e1-529c-ba33-d47903d1a00d") (paper "A3") (title_block (title "Key board right (KeyR), 2x5 box header") (date "2026-12-25") (rev "C") (comment 1 "160 gf switches. For the 254 mm case, bosses 6.4 mm or less") (comment 2 "Print the outline 1:1 before ordering")) (lib_symbols (symbol "KeyBoards:TL3301SPF160QG"
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "df02b6fa-15e1-529c-ba33-d47903d1a00d") (paper "A3") (title_block (title "Key board right (KeyR), 2x5 box header") (date "2026-12-27") (rev "D DRAFT") (comment 1 "160 gf switches. For the 254 mm case, bosses 6.4 mm or less") (comment 2 "Print the outline 1:1 before ordering")) (lib_symbols (symbol "KeyBoards:TL3301SPF160QG"
 			(pin_names
 				(offset 1.016)
 			)

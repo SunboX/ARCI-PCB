@@ -11,6 +11,13 @@ Collect changes here. They are not worth a new board on their own.
 - [ ] **D4.** Check the direction of the status LED: the footprint and the ordered part agree only if D4 is fitted turned 180 degrees.
 - [ ] **J11 names.** The net names `UART1 RX` and `UART1 TX` at J11 are swapped compared with the firmware. Correct the names, not the pins.
 
+# To do later: firmware for the Rev 4 boards (ARCI repository)
+
+Noted 27 Dec 2026. The owner decided: no firmware changes now. Ask before you make them.
+
+- [ ] **Status LED setting.** In `main/StatusLed.cpp`, line 25, change `LED_MODEL_WS2812` to `LED_MODEL_SK6812`. The new LED on KeyL rev E asks for a low time of 0.58 to 1 us in a "1" bit, and the present setting gives 0.3 us. It may work without the change. Do this before LED test 0.7 in the build guide: otherwise a wrong colour does not tell you if the cause is the 3.3 V supply or the timing.
+- [ ] **Knob push filter.** Add a debounce of about 20 ms to the push switches of AF/RF and SHIFT/WIDTH. MULTI already has it. Without it, one push can count as two. This matters more with knob board rev B, because its filter is faster than on the older board.
+
 # To do: before the next push to GitHub
 
 The owner has agreed to remove the maker's 3D models of the keys. Not done yet.

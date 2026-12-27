@@ -7,8 +7,8 @@
 	(title_block
 		(title "Rear connector board: USB")
 		(date "2026-12-27")
-		(rev "2")
-		(comment 1 "Rev 2 DRAFT, NOT FOR ORDER. This file is the source, not the old script.")
+		(rev "4")
+		(comment 1 "Rev 4 DRAFT, NOT FOR ORDER. This file is the source, not the old script.")
 		(comment 2 "150 x 25 x 1.6 mm, 4 layers, all parts on top")
 	)
 	(lib_symbols

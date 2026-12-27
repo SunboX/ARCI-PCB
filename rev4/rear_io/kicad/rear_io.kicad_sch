@@ -7,8 +7,8 @@
 	(title_block
 		(title "Rear connector board")
 		(date "2026-12-27")
-		(rev "2")
-		(comment 1 "Rev 2 DRAFT, NOT FOR ORDER. This file is the source, not the old script.")
+		(rev "4")
+		(comment 1 "Rev 4 DRAFT, NOT FOR ORDER. This file is the source, not the old script.")
 		(comment 2 "150 x 25 x 1.6 mm, 4 layers, all parts on top")
 	)
 	(lib_symbols
@@ -157,7 +157,7 @@
 		)
 		(uuid "11edf440-328b-5bd5-8c81-b42cef7a973b")
 	)
-	(text "PTT foot switch: pin 1 = PTT, pin 2 = ground of the radio unit"
+	(text "8-pin plug, Kenwood order: PTT foot switch on pins 1 and 2, or a later audio board"
 		(exclude_from_sim no)
 		(at 170.18 127.508 0)
 		(effects
@@ -378,7 +378,7 @@
 		)
 		(uuid "662303fd-db1e-5c24-8048-521f35652f77")
 	)
-	(text "speaker link: two caps, 1-2 and 3-4, or a later module"
+	(text "speaker link: two jumper caps, 1-2 and 3-4, or a later module"
 		(exclude_from_sim no)
 		(at 170.18 124.714 0)
 		(effects
@@ -546,7 +546,7 @@
 		)
 		(uuid "db2ec384-734e-5f70-9274-caf74fb6cfc7")
 	)
-	(text "spare USB port, with 5 V, for a later module"
+	(text "spare USB port, 5 V 0.2 A, inside use only"
 		(exclude_from_sim no)
 		(at 170.18 130.302 0)
 		(effects
