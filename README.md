@@ -9,7 +9,7 @@ Try to avoid using global labels everywhere in KiCad, it will fool you and the D
 
 The PCB is a 4 layer board that is designed to piggy back on the Sunton ESP32-8048S050C 5" display.
 
-The firmware is called ARCI, which emulates a Kenwood TS‑590S. It's purpose is to serve as a CAT command router, interface and middleman between the radio (or RemoteRig) and a PC or control interface. 
+The firmware is called ARCI, which emulates a Kenwood TS‑590SG. It's purpose is to serve as a CAT command router, interface and middleman between the radio (or RemoteRig) and a PC or control interface. 
 In my specific case it's used as an interface between a RemoteRig RRC-1258 and my computer where the PCB is hooked up to buttons and encoders for VFO control, AF/RF gain, band selection etc.
 
 ![ARCI](docs/ARCI-board-render.jpg)
