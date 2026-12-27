@@ -2887,7 +2887,7 @@
 		)
 		(uuid "9185b43a-afdb-57ea-9bfd-c5ee03e29717")
 	)
-	(text "Notes\n1. No plug: both switches in J106 are closed and the speaker plays.\n2. Plug in: the speaker is cut and both ears get the signal through R27 (82 ohm).\n3. SPK_RET and the sleeve of the phones jack are not ground. R28 (link to GND) stays empty. It is on the radio side of H9.\n4. C27 (cable screen to GND) stays empty in version 1.\n5. MIC1 to MIC8 only pass through. Keep these tracks away from USB and 5 V.\n6. Never drive the phones jack from a bridge amplifier.\n7. H7 is a PH plug, the 5 V plugs are XH: they cannot be mixed up.\n8. DANGER: the 6-pin RJ12 plug also fits into J105. Then 8 V from the radio unit comes to MIC3.\n    Mark both jacks and use cables of different colour.\n9. H9: two jumper caps, 1-2 and 3-4. Caps on 1-3 and 2-4: sound with + and - swapped. No cap position shorts the radio unit.\n    With a module: both caps off. Module in = 1, 4 (from the radio), module out = 2, 3 (to speaker, phones).\n10. H10, Kenwood order: 1 = PTT, 2 = its ground (MIC6, not GND). Foot switch: contact only. D6 limits the voltage between the two.\n    Never connect a voltage here: the radio unit itself has 8 to 9 V on pin 1, and maybe on pin 7.\n    Never use the radio unit (J105) and an audio board on H10 at the same time."
+	(text "Notes\n1. No plug: both switches in J106 are closed and the speaker plays.\n2. Plug in: the speaker is cut and both ears get the signal through R27 (100 ohm).\n3. SPK_RET and the sleeve of the phones jack are not ground. R28 (link to GND) stays empty. It is on the radio side of H9.\n4. C27 (cable screen to GND) stays empty in version 1.\n5. MIC1 to MIC8 only pass through. Keep these tracks away from USB and 5 V.\n6. Never drive the phones jack from a bridge amplifier.\n7. H7 is a PH plug, the 5 V plugs are XH: they cannot be mixed up.\n8. DANGER: the 6-pin RJ12 plug also fits into J105. Then 8 V from the radio unit comes to MIC3.\n    Mark both jacks and use cables of different colour.\n9. H9: two jumper caps, 1-2 and 3-4. Caps on 1-3 and 2-4: sound with + and - swapped. No cap position shorts the radio unit.\n    With a module: both caps off. Module in = 1, 4 (from the radio), module out = 2, 3 (to speaker, phones).\n10. H10, Kenwood order: 1 = PTT, 2 = its ground (MIC6, not GND). Foot switch: contact only. D6 limits the voltage between the two.\n    Never connect a voltage here: the radio unit itself has 8 to 9 V on pin 1, and maybe on pin 7.\n    Never use the radio unit (J105) and an audio board on H10 at the same time."
 		(exclude_from_sim no)
 		(at 13.462 153.67 0)
 		(effects
@@ -5026,7 +5026,7 @@
 				)
 			)
 		)
-		(property "Value" "82R"
+		(property "Value" "100R"
 			(at 139.446 129.413 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5047,7 +5047,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2933761.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17901.pdf"
 			(at 134.62 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -5069,7 +5069,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2933761"
+		(property "LCSC" "C17901"
 			(at 134.62 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -5080,7 +5080,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 134.62 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -5091,7 +5091,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC1206F82R0TS"
+		(property "MPN" "1206W4F1000T5E"
 			(at 134.62 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -5600,7 +5600,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C163508.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1588.pdf"
 			(at 78.74 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5622,7 +5622,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C163508"
+		(property "LCSC" "C1588"
 			(at 78.74 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5644,7 +5644,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C102JB8NNNC"
+		(property "MPN" "CL10B102KB8NNNC"
 			(at 78.74 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5655,7 +5655,7 @@
 				)
 			)
 		)
-		(property "Rating" "50 V C0G"
+		(property "Rating" "50 V X7R"
 			(at 78.74 123.19 0)
 			(hide yes)
 			(show_name no)

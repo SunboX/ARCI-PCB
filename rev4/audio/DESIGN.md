@@ -17,6 +17,8 @@ The text from section 1 on was written for draft A. Where it is different, this 
 | Board size | 53 x 25 mm, two M2.5 holes |
 | Price and part count | Not calculated again. The numbers below are for draft A |
 
+**Idea, not done: J2 as a 2x10 box header with 2.0 mm pitch.** Then the lead can be half of a ready-made ribbon cable, with no crimping at J2. The 2.0 mm ribbon plug from Samtec (TCSD) is 5.1 mm high, 7.9 mm with strain relief. The JST PHD pair used now is 8.8 mm high. Two things are open: the total height of one chosen header and plug pair, and about 2 mm more width, so the parts beside J2 must move. Decide this before the tracks are drawn.
+
 Still to do: tracks, a printed holder, the noise test, a test of the MC-59 key pad pulses, and a new price.
 
 Tags: **[D]** data sheet or maker page. **[F]** read from the project files. **[C]** calculated. **[A]** assumed. **[N]** not verified. Numbers like [D3] point to the source list at the end.

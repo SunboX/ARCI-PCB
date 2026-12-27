@@ -2833,7 +2833,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "2  5 V supply: 5 V socket first, PC as reserve, three current limiters"
+	(text "2  5 V supply: 5 V socket first, PC as reserve, two current limiters (a third is spare)"
 		(exclude_from_sim no)
 		(at 13.462 13.462 0)
 		(effects
@@ -2868,7 +2868,7 @@
 		)
 		(uuid "400ddfd3-ec36-567b-90c7-9600d6bd8074")
 	)
-	(text "Notes\n1. U3 takes the 5 V socket when it is above about 4.0 V (3.7 to 4.3), else the PC.\n    MODE is tied to VIN1 (priority mode). U3 blocks current back to both sockets.\n2. U4 to U6 are TPS2553: enable is active HIGH. (The TPS2552 is active low: do not swap.)\n3. R12, R13, R14 set the current limits. All three together: 2.49 A at most, with 1 % resistors.\n    U3 may carry 2.5 A. Never make one of them smaller without making another one larger.\n4. FAULT outputs are not used and stay open.\n5. The 5 V input must never see more than 6 V. Only use a USB-C supply.\n6. J102: one 5.1k for each CC pin. Data pins stay open.\n7. Start current of C5 through U3: about 0.7 A for 1.7 ms.\n8. C3 must be a low resistance type (polymer). It stops the ringing when a cable is plugged in.\n9. A PC port alone is too weak for the big (P4) display: then always use the 5 V socket."
+	(text "Notes\n1. U3 takes the 5 V socket when it is above about 4.0 V (3.7 to 4.3), else the PC.\n    MODE is tied to VIN1 (priority mode). U3 blocks current back to both sockets.\n2. U4 to U6 are TPS2553: enable is active HIGH. (The TPS2552 is active low: do not swap.)\n3. R12 and R13 set the current limits. Together: 2.2 A at most, with 1 % resistors. U3 may carry 2.5 A.\n    Limiter 3 (U6, R11, R14, C11, C12) is not fitted. With it: 2.49 A. Never make R12, R13 or R14 smaller.\n4. FAULT outputs are not used and stay open.\n5. The 5 V input must never see more than 6 V. Only use a USB-C supply.\n6. J102: one 5.1k for each CC pin. Data pins stay open.\n7. Start current of C5 through U3: about 0.7 A for 1.7 ms.\n8. C3 must be a low resistance type (polymer). It stops the ringing when a cable is plugged in.\n9. A PC port alone is too weak for the big (P4) display: then always use the 5 V socket."
 		(exclude_from_sim no)
 		(at 13.462 152.4 0)
 		(effects
@@ -2902,7 +2902,7 @@
 		)
 		(uuid "7446a4a4-ce6d-570b-a366-24777497ce07")
 	)
-	(text "Limiter 3, spare port: 0.24 A (0.21 to 0.28)"
+	(text "Limiter 3, spare port: not fitted, H4 gives no 5 V"
 		(exclude_from_sim no)
 		(at 198.12 95.504 0)
 		(effects
@@ -5574,7 +5574,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "40170bac-6623-5646-95f7-7a4841a0c705")
 		(property "Reference" "C12"
 			(at 269.113 114.427 0)
@@ -6209,7 +6209,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "62c05e55-2237-5ba3-b945-b01a553038b7")
 		(property "Reference" "R14"
 			(at 222.631 124.587 0)
@@ -6861,7 +6861,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "84b6431c-e2d2-5869-a617-08be18ea0816")
 		(property "Reference" "U6"
 			(at 238.76 107.696 0)
@@ -8148,7 +8148,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C5246552.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C494513.pdf"
 			(at 109.22 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -8170,7 +8170,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5246552"
+		(property "LCSC" "C494513"
 			(at 109.22 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -8181,7 +8181,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Honor"
+		(property "Manufacturer" "APAQ"
 			(at 109.22 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -8192,7 +8192,7 @@
 				)
 			)
 		)
-		(property "MPN" "HV1V476M0605PZ"
+		(property "MPN" "350AVCA470M0606E38"
 			(at 109.22 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -8203,7 +8203,7 @@
 				)
 			)
 		)
-		(property "Rating" "polymer 35 V, 58 mohm, pad 1 = plus"
+		(property "Rating" "polymer 35 V, 38 mohm, pad 1 = plus"
 			(at 109.22 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -8552,7 +8552,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C72494.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2833309.pdf"
 			(at 190.5 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8574,7 +8574,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72494"
+		(property "LCSC" "C2833309"
 			(at 190.5 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8585,7 +8585,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "ROQANG"
+		(property "Manufacturer" "KNSCHA"
 			(at 190.5 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8596,7 +8596,7 @@
 				)
 			)
 		)
-		(property "MPN" "RVT1A221M0605"
+		(property "MPN" "RVT220UF10V67RV0037"
 			(at 190.5 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8996,7 +8996,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "c45ada21-46d9-5acf-86b1-1d92dafd2e03")
 		(property "Reference" "C11"
 			(at 205.613 106.807 0)
@@ -9881,7 +9881,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e92c4165-d0e7-53c4-8c84-bc67def142f9")
 		(property "Reference" "R11"
 			(at 222.631 106.807 0)

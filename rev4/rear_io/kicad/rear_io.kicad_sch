@@ -168,7 +168,7 @@
 		)
 		(uuid "1227e3b2-5578-559c-bdc8-30fd94fe3f83")
 	)
-	(text "R29"
+	(text "U6"
 		(exclude_from_sim no)
 		(at 17.78 113.538 0)
 		(effects
@@ -245,7 +245,7 @@
 		)
 		(uuid "380db910-7296-5c8f-8bc0-84b5a87dd34b")
 	)
-	(text "transmit on COM1"
+	(text "5 V for H4, with R11, R14, C11, C12"
 		(exclude_from_sim no)
 		(at 55.88 113.538 0)
 		(effects
@@ -467,7 +467,7 @@
 		)
 		(uuid "94e51796-8707-5821-b667-a1d95d67cda5")
 	)
-	(text "5 V socket, source switch,\nthree current limiters"
+	(text "5 V socket, source switch,\ntwo current limiters, one spare"
 		(exclude_from_sim no)
 		(at 88.9 38.1 0)
 		(effects
@@ -546,7 +546,7 @@
 		)
 		(uuid "db2ec384-734e-5f70-9274-caf74fb6cfc7")
 	)
-	(text "spare USB port, 5 V 0.2 A, inside use only"
+	(text "spare USB port, data only: pin 1 has no 5 V"
 		(exclude_from_sim no)
 		(at 170.18 130.302 0)
 		(effects

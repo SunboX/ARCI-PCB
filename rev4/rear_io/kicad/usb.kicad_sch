@@ -3291,7 +3291,7 @@
 		)
 		(uuid "493b93f0-a3f9-5b58-a9c8-59093b60e027")
 	)
-	(text "spare port for a later module"
+	(text "spare port for a later module, data only"
 		(exclude_from_sim no)
 		(at 231.14 51.816 0)
 		(effects
@@ -3313,7 +3313,7 @@
 		)
 		(uuid "6ee15177-aa79-5203-9044-87fdca0c59d6")
 	)
-	(text "Notes\n1. The hub gets its 5 V only from the PC. Without a PC it is off.\n2. U11: the main board and the display can be powered while the PC is off. Their D+ pull-ups\n    then leak into the hub. R30 and R31 switch U11 on above 3.7 V and off below 2.1 V of PC\n    voltage, so nothing flows back to the PC. They also pull the PC socket down. Loss: about 10 mV.\n3. VBUS_PC to GND: C1 4.7u + C2 1u + C28 0.1u = 5.8 uF. USB limit: 10 uF. C13 and C5 sit behind\n    the slow start of U11 and U3. R33 (1 ohm) with C1 stops the ringing when a cable is plugged in.\n4. Hub reset (pin 9) has its own pull-up inside. Y1: load capacitors are inside the hub.\n5. R1 and R2: one 5.1k for each CC pin. Never join CC1 and CC2.\n6. D+ and D- of each pair: 90 ohm, side by side, same length.\n7. H2 pin 1 stays open: J1 and J2 share one 5 V net on the main board.\n8. H1 to H4: 1 = 5 V, 2 = D-, 3 = D+, 4 = GND."
+	(text "Notes\n1. The hub gets its 5 V only from the PC. Without a PC it is off.\n2. U11: the main board and the display can be powered while the PC is off. Their D+ pull-ups\n    then leak into the hub. R30 and R31 switch U11 on above 3.7 V and off below 2.1 V of PC\n    voltage, so nothing flows back to the PC. They also pull the PC socket down. Loss: about 10 mV.\n3. VBUS_PC to GND: C1 4.7u + C2 1u + C28 0.1u = 5.8 uF. USB limit: 10 uF. C13 and C5 sit behind\n    the slow start of U11 and U3. R33 (1 ohm) with C1 stops the ringing when a cable is plugged in.\n4. Hub reset (pin 9) has its own pull-up inside. Y1: load capacitors are inside the hub.\n5. R1 and R2: one 5.1k for each CC pin. Never join CC1 and CC2.\n6. D+ and D- of each pair: 90 ohm, side by side, same length.\n7. H2 pin 1 stays open: J1 and J2 share one 5 V net on the main board.\n8. H1 to H4: 1 = 5 V, 2 = D-, 3 = D+, 4 = GND. H4 pin 1 has no 5 V: its limiter is not fitted."
 		(exclude_from_sim no)
 		(at 13.462 116.84 0)
 		(effects
@@ -5644,7 +5644,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2907004.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C22936.pdf"
 			(at 106.68 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5666,7 +5666,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2907004"
+		(property "LCSC" "C22936"
 			(at 106.68 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5677,7 +5677,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 106.68 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5688,7 +5688,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0603F1R00TS"
+		(property "MPN" "0603WAF100KT5E"
 			(at 106.68 26.67 0)
 			(hide yes)
 			(show_name no)

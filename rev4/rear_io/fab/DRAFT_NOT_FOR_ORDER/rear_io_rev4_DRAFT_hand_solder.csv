@@ -1,5 +1,5 @@
 Designator,Qty per board,Part,Maker,MPN,LCSC Part #,Note
-"H1,H2,H3,H4",4,XH 4-pin,JST,B4B-XH-A(LF)(SN),C144395,"2.5 mm header, 3 A"
+"H1,H2,H3,H4",4,XH 4-pin,JST,B4B-XH-A(LF)(SN),C144395,"2.5 mm header, 3 A. H4 has no 5 V"
 H5,1,XH 2-pin,JST,B2B-XH-A(LF)(SN),C158012,"2.5 mm header, 3 A"
 H6,1,XH 3-pin,JST,B3B-XH-A(LF)(SN),C144394,"2.5 mm header, 3 A"
 H7,1,PH 2-pin,JST,B2B-PH-K-S(LF)(SN),C131337,"2.0 mm header, 2 A"
@@ -8,8 +8,8 @@ H9,1,2x2 2.54,XFCN,PZ254V-12-4P,C492419,"pin header. Cut the pins: at most 1.4 m
 (on H9),2,jumper cap 2.54 mm,,,C100114,"one on pins 1-2, one on pins 3-4"
 H10,1,PHD 2x4,JST,B8B-PHDSS(LF)(SN),C157975,"2.0 mm two-row header for the PTT lead: 1 = PTT, 2 = MIC GND. Cut the pins: at most 1.4 mm below the board, solder included"
 J103,1,DS1133-S60BPX,Connfly,DS1133-S60BPX,C77859,6P6C jack
-J104,1,DS1037-09M,Connfly,DS1037-09MNAKT74-0CC,C75750,"DE-9 male, right angle"
+J104,1,DS1037-09M,Connfly,DS1037-09MNAKT74-0CC,C75750,"DE-9 male, right angle. Only with COM1, leave it out for COM0 only"
 J105,1,DS1128-09,Connfly,DS1128-09-S8B8X,C86578,"8P8C shielded, LEDs not used"
 J106,1,SJ1-3525NG,Same Sky,SJ1-3525NG,C4991936,"3.5 mm stereo jack, 2 switches, 1 A 12 V"
 JP1,1,1x3 2.54,XFCN,PZ254V-11-03P,C2937625,"pin header, with one 2.54 mm jumper cap (LCSC C100114)"
-(on JP1),1,jumper cap 2.54 mm,,,C100114,push it on pins 1-2 (COM1) or 2-3 (COM0)
+(on JP1),1,jumper cap 2.54 mm,,,C100114,push it on pins 2-3 (COM0) or 1-2 (COM1)

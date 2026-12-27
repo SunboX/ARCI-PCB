@@ -25,7 +25,7 @@ The left key board has a status LED (WS2812B-Mini-V6) left of POWER. Test one lo
 | Name on the rear plate | Type | Goes to |
 |---|---|---|
 | RADIO 6-PIN | RJ12, 6 pins. The only RJ12 in the unit | COM0 of the RRC-1258 |
-| COM1 | DE-9 | COM1 of the RRC-1258 |
+| COM1, option | DE-9 | COM port of a TS-590, or COM1 of the RRC-1258. Not needed when all goes over COM0 |
 | MIC | RJ45. Not a network socket: never connect it to a network switch | MIC of the RRC-1258 |
 | MIC, on the front | RJ45 | your microphone, Kenwood pin order only |
 
@@ -41,8 +41,12 @@ An RJ12 plug also goes into any RJ45 socket. So never put the COM0 cable into a 
 - **H10, PTT:** 8-pin JST PHD header with all eight microphone wires. Now only pins 1 and 2 are used, for a PTT switch in parallel with the PTT of the microphone: pin 1 is PTT (MIC5), pin 2 is the microphone ground (MIC6), not GND. D6 limits a static voltage between the two lines. The other pins are for a later audio board. **The pin order is not the same as at H8**, see the table.
 - **Never use the RRC-1258 and an audio board on H10 at the same time.**
 - **H9, speaker link:** 2x2 header. Put one jumper cap on pins 1-2 and one on pins 3-4. Without the caps the speaker is silent. Caps on 1-3 and 2-4 swap + and - of the speaker. For a later module take both caps off: module input = pins 1 and 4 (from the radio), output = pins 2 and 3 (to the speaker and phones).
-- **H4, spare 5 V USB port:** now fitted, for use inside the case only, with a limit of about 0.2 A.
-- **5 V limits:** main board 0.55 to 0.67 A (R12 43k), display 1.34 to 1.52 A (R13 18k), H4 0.21 to 0.28 A (R14 110k). Together at most 2.49 A, so the source switch U3 stays under its 2.5 A. Never make one of these resistors smaller without making another one larger.
+- **H4, spare USB port:** data only, for use inside the case. Pin 1 has no 5 V, because its limiter (U6, R11, R14, C11, C12) is not fitted. A module there needs its own 5 V.
+- **5 V limits:** main board 0.55 to 0.67 A (R12 43k), display 1.34 to 1.52 A (R13 18k). Together at most about 2.2 A, so the source switch U3 stays under its 2.5 A. With the third limiter fitted it would be 2.49 A. Never make one of these resistors smaller.
+- **COM1 (RS-232) is an option:** J104, U10 and C21 to C25. The factory lists come in two pairs: the normal ones without COM1, and `WITH_COM1`. JP1: 2-3 = answers from COM0, 1-2 = answers from COM1.
+- **R29 and R34, both 0 ohm, are fitted:** R29 sends the commands to COM1. R34 is new and holds RTS (pin 7) on, or a TS-590 does not answer. Not tried with a real radio yet.
+- **Warning for an RRC-1258 in mode 7** (commands on COM0, answers on COM1): take R29 off, or leave wire 3 of the cable open. In this mode the RRC also passes on what arrives on COM1, so the radio would get each command twice.
+- **Soldered by hand:** only the plugs and jacks with pins through the board. JLCPCB fits all surface-mount parts, the two USB-C jacks too.
 
 | H10 pin | MIC contact | Use |
 |---|---|---|
@@ -64,7 +68,7 @@ H9 is under the plug of the F-key board, with 16.5 mm free height. The caps fit.
 ![Left keys](pictures/board_KeyL_top.png)
 ![Right keys](pictures/board_KeyR_top.png)
 
-Both key boards fit in the 3D model of the case.
+Both key boards fit in the 3D model of the case. The GND areas on the front and back are joined by extra vias: 8 on KeyR, 9 on KeyL.
 
 ## Knob board
 

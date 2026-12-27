@@ -1,1 +1,1 @@
-DRAFT - NOT FOR ORDER. KeyL rev E, 27 Dec 2026. Do not order before the LED WS2812B-Mini-V6 has worked on the bench at 3.3 V with the data signal of the main board.
+DRAFT - NOT FOR ORDER. KeyL rev E, 27 Dec 2026. Later the same day: 7 vias added between the two GND areas, nothing else changed. Do not order before the LED WS2812B-Mini-V6 has worked on the bench at 3.3 V with the data signal of the main board.
