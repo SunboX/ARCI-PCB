@@ -1,0 +1,18 @@
+DRAFT, NOT FOR ORDER. Simple rear board, rev 4S, 28 Dec 2026. Not released by the owner. Nothing has been ordered or built.
+
+Board: 92.5 x 27.1 x 1.6 mm over all (92.5 x 25 mm and two USB tabs of 11.2 x 2.1 mm), 4 layers, stack-up JLC04161H-7628, 1 oz outside, 0.5 oz inside. All parts on top. Economic assembly.
+Tell the factory: J101 and J102 reach 0.9 mm outside the edge of their tabs. The rear edge has tabs and notches: mill it, no V-cut there. Inner corners of the tabs: radius 1.0 mm.
+
+There are two pairs of lists. Use ONE pair:
+1. STANDARD: rear_io_simple_DRAFT_bom_jlc.csv + ..._DRAFT_cpl_jlc.csv: with the 5V socket J102 and the switch U3. R41 and R42 stay EMPTY.
+2. Cheaper option: rear_io_simple_DRAFT_ONE_CABLE_bom_jlc.csv + ..._ONE_CABLE_cpl_jlc.csv: PC socket only. R41 and R42 fitted. J102, U3, F2, D2, D3, C3 to C6, R3, R4, R6, R7, R8 stay EMPTY.
+The gerber file is the same for both.
+NEVER fit R41 or R42 together with U3 and J102. That joins the PC and the 5 V supply directly.
+
+R37 and R39 stay empty in both pairs of lists.
+
+RELEASE CONDITION: in the placement preview, with the rear edge at the top, pin 1 must be at the white triangle:
+U2 bottom left, U12 bottom left, U13 top left. The angle in the lists is NOT confirmed for this part (C7420376).
+Half a turn: U2 nearly shorts the 5 V of the PC port, U12 gives PTT all the time, U13 gives DOT and DASH all the time.
+Look at every other part too, see rear_io_simple_DRAFT_preview_check.csv.
+Stock of the jack C4991936 was only 61 pieces on 28 Dec 2026. Buy the parts of the hand-solder list first.

@@ -1,0 +1,8 @@
+(footprint "WireLink_P5.00mm" (version 20250114) (generator "own") (layer "F.Cu") (descr "Bare wire over the cut line, 5 mm between the holes, soldered by hand. Pin 1 = core side") (attr through_hole)
+(property "Reference" "REF**" (at 0 -1.9 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+(property "Value" "VAL" (at 0 1.9 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+(pad "1" thru_hole oval (at -2.5 0) (size 1.6 1.5) (drill 0.9) (layers "*.Cu" "*.Mask"))
+(pad "2" thru_hole oval (at 2.5 0) (size 1.6 1.5) (drill 0.9) (layers "*.Cu" "*.Mask"))
+(fp_rect (start -3.4 -0.85) (end 3.4 0.85) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+(fp_line (start -2.5 0) (end 2.5 0) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+)

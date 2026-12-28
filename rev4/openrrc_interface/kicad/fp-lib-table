@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "openrrc_interface")(type "KiCad")(uri "${KIPRJMOD}/openrrc_interface.pretty")(options "")(descr "Footprints of this board"))
+)

@@ -1,0 +1,5 @@
+Designator,Qty per board,Part,Maker,MPN,LCSC Part #,Note
+"H1,H2,H3,H4",4,XH 4-pin,JST,B4B-XH-A(LF)(SN),C144395,"2.5 mm header, 3 A. H2 and H4 have no 5 V"
+H5,1,XH 2-pin,JST,B2B-XH-A(LF)(SN),C158012,"2.5 mm header, 3 A"
+H11,1,XH 5-pin,JST,B5B-XH-A(LF)(SN),C157991,"2.5 mm header, to the expansion header of the display"
+"J107,J108",2,SJ1-3525NG,Same Sky,SJ1-3525NG,C4991936,"3.5 mm stereo jack with 2 switches. The same jack for PTT and KEY"

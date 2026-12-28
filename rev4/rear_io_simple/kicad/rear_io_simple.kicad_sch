@@ -1,0 +1,862 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e570bce5-07e8-5b8d-8bfe-7c1818c69a0e")
+	(paper "A4")
+	(title_block
+		(title "Rear connector board, simple")
+		(date "2026-12-28")
+		(rev "4S")
+		(comment 1 "Rev 4 DRAFT, NOT FOR ORDER. Simple version of rear_io.")
+		(comment 2 "92.5 x 25 mm (27.1 with the USB tabs), 1.6 mm, 4 layers, all parts on top")
+	)
+	(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "H1"
+		(exclude_from_sim no)
+		(at 160.02 105.156 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "7ec9a8d9-98f3-5549-9910-77b5a496680c")
+	)
+	(text "USB-C lead to main board J2, 5 V wire open"
+		(exclude_from_sim no)
+		(at 170.18 107.95 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "bc096823-ceba-5edf-950e-c944981111db")
+	)
+	(text "Two parts lists: never mix them"
+		(exclude_from_sim no)
+		(at 17.78 104.14 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "8e2ab6c7-5951-5ade-b363-2efb097be48a")
+	)
+	(text "Nets that go from sheet to sheet: VBUS_PC, 5V_MAIN, 5V_DISP, GND. All other nets stay on one sheet."
+		(exclude_from_sim no)
+		(at 17.78 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "09318ba8-341c-5b3b-bf9c-d1462b445b7d")
+	)
+	(text "USB-C lead to main board J1, with 5 V"
+		(exclude_from_sim no)
+		(at 170.18 105.156 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "9bfdd423-dab4-5664-ba18-5c11a8d71814")
+	)
+	(text "PC socket, hub, plugs to\nmain board and display"
+		(exclude_from_sim no)
+		(at 20.32 38.1 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "43e8c560-df30-557e-a22d-92c7e017190b")
+	)
+	(text "display panel: 5 V"
+		(exclude_from_sim no)
+		(at 170.18 113.538 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "1217b5bc-e896-55ae-9e71-64dd24e4301d")
+	)
+	(text "3.  5 V tracks at least 1.5 mm wide. USB pairs 90 ohm. No cuts in the ground plane under the hub."
+		(exclude_from_sim no)
+		(at 17.78 141.732 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "93a4ec3d-022e-551f-a995-ca3a18b035fa")
+	)
+	(text "H4"
+		(exclude_from_sim no)
+		(at 160.02 119.126 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "078b62a9-3d37-582c-add2-f35a75db4ac8")
+	)
+	(text "Rear connector board, simple"
+		(exclude_from_sim no)
+		(at 13.462 13.462 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "d11b9e52-e0a4-58af-94a2-033df0bcdeec")
+	)
+	(text "H3"
+		(exclude_from_sim no)
+		(at 160.02 110.744 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "144b892b-69c2-5902-afa8-7c340fb66d81")
+	)
+	(text "1.  R41 and R42: fit BOTH or NONE, never with U3. One alone is only rated 2 A."
+		(exclude_from_sim no)
+		(at 17.78 136.144 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "add34131-aaa8-5640-b46b-14be46e1c9ae")
+	)
+	(text "4.  C13 and C14 close to U1 pin 12, C28 to U11. C15 and C16 close to pin 13. C6 close to U3, C7 to U4, C9 to U5."
+		(exclude_from_sim no)
+		(at 17.78 144.526 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "fa4b6c45-9e18-5614-837a-73a746a59d9c")
+	)
+	(text "2.  The LED maker calls the plus end \"1\". KiCad pad 1 is the cathode. Check the LED in the assembly preview."
+		(exclude_from_sim no)
+		(at 17.78 138.938 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "1091fe79-df51-56bd-a339-9af889bca627")
+	)
+	(text "Leads inside the case"
+		(exclude_from_sim no)
+		(at 160.02 101.6 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "1a625eb8-b856-54de-87ed-00699581d51f")
+	)
+	(text "5 V socket, source switch,\ntwo current limiters"
+		(exclude_from_sim no)
+		(at 88.9 38.1 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "660b944f-5192-58ae-9b32-0012b61b3a48")
+	)
+	(text "H2"
+		(exclude_from_sim no)
+		(at 160.02 107.95 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "ee855793-5b5a-56c2-829b-2f7089f0ebb1")
+	)
+	(text "USB-C lead to the display, with 5 V"
+		(exclude_from_sim no)
+		(at 170.18 110.744 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "ab12d249-002f-503a-a60b-4a3ab3629cd9")
+	)
+	(text "PTT and KEY jacks,\nplug to the display"
+		(exclude_from_sim no)
+		(at 157.48 38.1 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "3774aa3e-3e62-5e6a-ad99-953b4c645762")
+	)
+	(text "Mounting holes, M2.5, no copper"
+		(exclude_from_sim no)
+		(at 17.78 78.74 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "6cd65a43-2444-56c0-adba-5344c666191d")
+	)
+	(text "Rules for the layout"
+		(exclude_from_sim no)
+		(at 17.78 132.08 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "90e21e4f-adb7-5be2-8d6a-ef26a13a5da4")
+	)
+	(text "spare USB port (P4 native USB), data only, 5 V wire open"
+		(exclude_from_sim no)
+		(at 170.18 119.126 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "a4bc7f51-5fe9-52c1-a598-38c40be8efd8")
+	)
+	(text "H5"
+		(exclude_from_sim no)
+		(at 160.02 113.538 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "5ae102a6-c1b6-57d7-9e0c-25f5da5369fc")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 25.4 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f5fc7704-722e-5ab0-8006-bae0ec53b84c")
+		(property "Reference" "MH1"
+			(at 28.956 87.884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2.5"
+			(at 28.956 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 25.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 25.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "hole 2.7 mm"
+			(at 25.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "rear_io_simple"
+				(path "/e570bce5-07e8-5b8d-8bfe-7c1818c69a0e"
+					(reference "MH1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 86.36 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c53a2aec-4827-5c0a-bc1e-5eaee8c2b677")
+		(property "Reference" "MH3"
+			(at 89.916 87.884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2.5"
+			(at 89.916 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 86.36 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 86.36 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "hole 2.7 mm"
+			(at 86.36 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "rear_io_simple"
+				(path "/e570bce5-07e8-5b8d-8bfe-7c1818c69a0e"
+					(reference "MH3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 116.84 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "90b726ef-f2b6-53e4-a820-58c7d631b963")
+		(property "Reference" "MH4"
+			(at 120.396 87.884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2.5"
+			(at 120.396 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 116.84 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 116.84 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "hole 2.7 mm"
+			(at 116.84 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "rear_io_simple"
+				(path "/e570bce5-07e8-5b8d-8bfe-7c1818c69a0e"
+					(reference "MH4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 86.36 30.48)
+		(size 58.42 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "070a25a5-e509-5ccb-be09-c83d23da0a41")
+		(property "Sheetname" "POWER"
+			(at 86.36 29.718 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 86.36 61.722 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rear_io_simple"
+				(path "/e570bce5-07e8-5b8d-8bfe-7c1818c69a0e"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 154.94 30.48)
+		(size 58.42 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "538ca79e-e8b7-5110-84a6-2cf4fea7617b")
+		(property "Sheetname" "CONTACTS"
+			(at 154.94 29.718 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "contacts.kicad_sch"
+			(at 154.94 61.722 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rear_io_simple"
+				(path "/e570bce5-07e8-5b8d-8bfe-7c1818c69a0e"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 30.48)
+		(size 58.42 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7c8f8239-9448-5209-acb0-c8c25950c9b3")
+		(property "Sheetname" "USB"
+			(at 17.78 29.718 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb.kicad_sch"
+			(at 17.78 61.722 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rear_io_simple"
+				(path "/e570bce5-07e8-5b8d-8bfe-7c1818c69a0e"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "Standard"
+		(exclude_from_sim no)
+		(at 17.78 107.95 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "e46f6388-62d8-59ca-8337-8630f6b855bb")
+	)
+	(text "J102, U3, F2, D2, D3, C3, C4, C5, C6, R3, R4, R6, R7, R8 fitted. R41 and R42 empty"
+		(exclude_from_sim no)
+		(at 35.56 107.95 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "5037de40-e3bb-571e-9df3-a06c86b33065")
+	)
+	(text "ONE_CABLE"
+		(exclude_from_sim no)
+		(at 17.78 110.744 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "68449d9e-db12-58e9-8dfc-fb71ab416dbe")
+	)
+	(text "cheaper, the other way round: R41 and R42 fitted, the rest empty"
+		(exclude_from_sim no)
+		(at 35.56 110.744 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "ceb4100d-0bb5-53fe-a8d2-be218d26be8b")
+	)
+	(text "Both"
+		(exclude_from_sim no)
+		(at 17.78 113.538 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "8f495d31-877f-572e-96c6-b6c8b58fdfea")
+	)
+	(text "R37 and R39 always empty: the display has its own pull-ups"
+		(exclude_from_sim no)
+		(at 35.56 113.538 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "b56a446b-d3a3-59ca-a61f-55d49612c0d2")
+	)
+	(text "H11"
+		(exclude_from_sim no)
+		(at 160.02 116.332 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "adcb6996-da56-5035-90f8-83380329cab8")
+	)
+	(text "display (P4) expansion header: 3.3 V, PTT, DOT, DASH, GND"
+		(exclude_from_sim no)
+		(at 170.18 116.332 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "80d5bf0f-0e1e-54c8-b4b5-7b752ff72061")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
