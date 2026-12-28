@@ -5,6 +5,13 @@
 
 **Draft B of 28 Dec 2026, not for order. Nobody has built or powered it.** All numbers are from data sheets and calculation. Nothing is measured.
 
+**What may be built first:** only the core (section A), once the open points under "Not verified" are closed. **The standalone build with section B is not released.** The reasons:
+
+- The current of the radio panel is not known.
+- The current for the panel goes through the USB plug and the power path of the P4 board. What that path can carry is not checked.
+- A short in the panel or its cable can restart the P4.
+- If the feedback of U102 opens, nothing else holds the panel voltage down. See "Panel supply".
+
 Together with a bought ESP32-P4 board (Waveshare ESP32-P4-WIFI6 or ESP32-P4-ETH, "the P4") this board does the job of a small RRC-1258: hand mic, PTT, key, and the supply and serial line for a radio front panel. It is one board, 53 x 82 x 1.6 mm, 2 layers, in two sections:
 
 | Section | Size | What is on it | Used in |
@@ -14,17 +21,43 @@ Together with a bought ESP32-P4 board (Waveshare ESP32-P4-WIFI6 or ESP32-P4-ETH,
 
 The 1 mm between the sections is lost when you cut. **No copper crosses the cut line.** The sections are joined only by ten short bare wires that you solder yourself, LK1 to LK10.
 
+Changed after the review of draft B: two empty places for I2C pull-ups, R19 and R20, and this text. No other part has moved or changed.
+
 Changed since draft A: the mic socket J103 was turned the wrong way and is now right. DOT and DASH have their own pull-ups. J3 pin 1 is not connected any more. The mic socket has static protection for MIC, UP and DOWN. The output capacitor of the 8 V step-up sits next to its diode.
+
+## Plan: a separate small board for ARCI
+
+Decided on 28 Dec 2026, not started. ARCI gets its own 53 x 25 mm board with only the core (section A). Then nothing has to be sawn. This board becomes the standalone design. Until the small board exists, the sawing text below is still valid.
+
+Why: the uncut board is about 30 mm too long for the planned place in the case (it hits three plugs on ARCI-SMT). The small board fits there in the CAD model. It costs the same as this board with only the core fitted: about 41 USD for 2 and 50 USD for 5, calculated, not quoted.
+
+Order of work:
+
+1. Signal and noise check of the layout, first of all the 8 V step-up (U5) close to the codec (U1). Correct it here.
+2. Make the small board from the corrected core: same outline, holes, plug positions and part names. Leave out LK1 to LK10. Own project, checks and factory files.
+3. Check what JLCPCB asks for when it assembles a board this small with parts near the edge.
+4. Design a printed holder for it. The CAD model has none, and no screw or post on ARCI-SMT lines up with its holes. Draw the leads of J1, J2 and J3 at the same time. There is 3.8 mm from J1 and J2 to the cover, and 4.6 mm from J3.
+5. Independent review and a 1:1 paper print before any order.
+
+After that, a change to the core must be made in both designs.
 
 ## Two ways to use it
 
-**In ARCI.** Cut the board at the printed line and keep the core. Holes, plug positions and size are those of the audio board draft B (`rev4/audio`). J1 takes the lead from the front mic board. J3 takes a 1 to 1 lead from H11 on `rear_io_simple`. J2 goes to the P4. Do not fit LK1 to LK10. No pin rows or sockets on the P4: solder the wires into its holes. **The pin order of J2 is not the one of that draft.** Use the table below.
+**In ARCI.** Saw the board along the printed line and keep the core. Holes, plug positions and size are those of the audio board draft B (`rev4/audio`). J1 takes the lead from the front mic board. J3 takes a 1 to 1 lead from H11 on `rear_io_simple`. J2 goes to the P4. Do not fit LK1 to LK10. No pin rows or sockets on the P4: solder the wires into its holes. **The pin order of J2 is not the one of that draft.** Use the table below.
 
 **Standalone.** Do not cut. Solder ten bare wires, 0.6 to 0.8 mm, into LK1 to LK10, 5 mm straight across. Fit J101 to J105. J1 and J3 can stay empty. There are four M2.5 holes. The P4 sits beside the board on its own standoffs, joined by leads A and B. Here you may use sockets on the P4. Keep both leads 200 mm or shorter.
 
 ### Cutting
 
-Score both sides along the dashed line with a sharp knife and a steel ruler, about 10 strokes per side, and snap over a table edge. Or use a fine saw. File to 25.0 mm. Wear a mask: the dust is glass. Do it before you solder the plugs. The nearest copper is 0.4 mm from the edge. The broken edge shows no copper.
+**Never score and snap this board, and do not bend it.** Bending a board with parts on it can crack ceramic capacitors and solder joints, often without a visible mark.
+
+1. Cut before you solder the plugs.
+2. Support the board flat and close to the line on both sides, so that neither half can drop or bend.
+3. Saw along the printed line with a fine saw and light pressure. Stay on the section B side of the line.
+4. File the core to 25.0 mm. The nearest copper is 0.4 mm from that edge, so do not file further.
+5. Wear a dust mask: the dust is glass fibre. Clean all dust off the board and the table.
+
+The cut edge must show no copper.
 
 ## Plugs
 
@@ -117,7 +150,14 @@ The board does not care which pins you use. The firmware decides. This is the on
 | 3.3 V | 36 | 3V3 | 3V3 | | leave hole 37 (3V3_EN) empty |
 | GND | 3, 8, 13, 18, 23, 28, 33, 38 | | | | |
 
-**SDA and SCL must stay on GPIO 7 and 8.** This board has no pull-ups for them. The 2.2k pull-ups are on the P4 board, on those two lines only.
+**SDA and SCL can go to any free pins too, but these two lines need one pair of pull-ups:**
+
+| I2C pins you use | R19 (SDA) and R20 (SCL) on this board |
+|---|---|
+| The pins have pull-ups on the P4 board. On both Waveshare boards that is GPIO 7 and 8, with 2.2k | leave both EMPTY, as delivered |
+| The pins have no pull-ups on the P4 board | fit both, 2.2k, 0603 (LCSC C4190) |
+
+R19 and R20 go to the 3.3 V of the P4 (J2 pin 12). They are in no parts list. On the board they are marked SCL, SDA and "I2C: EMPTY". Do not fit them on top of the 2.2k of the P4 board: both together are 1.1k, which takes 3 mA, all that a normal I2C output has to pull low. 2.2k is good for 400 kHz with this lead, 4.7k only for 100 kHz. The pull-ups inside the P4 are too weak for this. On other pins the codec is on its own I2C port, apart from the P4's own codec, and the firmware must be set for that.
 
 **P4-WIFI6:** DOT, DASH, PTT, serial and I2C are the pins of today's client. GPIO 30 (hole 5) stays free for its straight key input. One other build setting of the client uses 32, 33 and 20 for the key: do not use it with this table.
 
@@ -165,6 +205,7 @@ The table assumes firmware pull-ups on.
 | J2-12, 3.3 V | the codec is dead. DOWN can read pressed. PTT, DOT and DASH stay open and still work |
 | J2-20, 5 V | no mic sound, no 8 V. PTT and key work |
 | J2-14, 15 | the codec does not answer |
+| R19 or R20, when fitted | that I2C line has no pull-up, the codec does not answer |
 | J2-7, 8, 10, 11 | no sound or bad sound |
 | J2-16 | mic voltage stays off |
 | J2-18 | 8 V stays off |
@@ -208,6 +249,7 @@ The table assumes firmware pull-ups on.
 - 0.3 A at 8.85 V takes about 0.65 A from 5 V. 
 - Voltage: 0.6 V x (1 + 150k / R), with R = 12k, with 120k added for each strap.
 - Start: C103 lets the voltage rise at about 1.6 V per ms, so the output capacitors do not hit the limit.
+- **No separate voltage limit.** The MT3608 data sheet lists a switch current limit (4 A), a thermal cut-out and soft start. It names no over-voltage protection. If R103 opens, U102 sees 0 V on its feedback pin and pushes the output up without control. If the feedback pin itself has a bad joint, the data sheet does not say what happens: expect the same. The output can then pass 10 V by far. The chip is made for up to 28 V and its switch pin breaks above 30 V. D103 starts at 13.3 V or more, is made for static and not for steady power, and does not protect the panel. The panel can be destroyed. U101 only limits the current. A separate voltage limit is needed before section B is released, or the owner must accept this risk. The 8 V step-up U5 has the same chip and the same weakness, but U4 limits it to about 0.12 A from 5 V.
 - D103 (SD12C) takes static. It starts at 13.3 V or more. **13.8 V on this plug is not allowed.**
 - D104 and D105 on TX and RX are the same 12 V type. They take static but do not stop a steady 10 V: **10 V on TX or RX may destroy a shifter.** A 5 V type would be a new Extended type (3.07 USD per order more), and its 5 V rating is below a 5 V line at its upper tolerance (5.25 V). So the 12 V type stays.
 
@@ -220,7 +262,7 @@ The table assumes firmware pull-ups on.
 | Core, with 8 V on | 0.05 A | 0.17 A |
 | **Sum** | **about 2.2 A** | **3.1 A** |
 
-Use a **USB-C charger with 5 V 3 A** and a short 3 A cable. A PC port with 0.5 or 0.9 A is not enough. The last column needs a fault or a very hungry panel, and can restart the P4. The current for the panel goes through the P4's USB plug and its transistor. There is no fuse there, and its real limit is not checked.
+Use a **USB-C charger with 5 V 3 A** and a short 3 A cable. A PC port with 0.5 or 0.9 A is not enough. The last column needs a fault or a very hungry panel, and can restart the P4. The current for the panel goes through the P4's USB plug and its transistor. There is no fuse there, and its real limit is not checked. **A short in the panel or its cable can pull the 5 V down and restart the P4.** This is one reason why the standalone build is not released.
 
 ## Radio serial
 
@@ -228,22 +270,30 @@ U104 and U105 (SN74LVC1T45) change 3.3 V to 5 V and back. Idle is high. TX has 2
 
 ### Adapter cable for the TM-V71A
 
-From the service manual. Adapters are cables, not part of this board.
+Adapters are cables, not part of this board. The names below are from the TM-V71A service manual (pages 19, 21, 68 and 73). RemoteRig's numbers are from its manual, cables K13 and K16.
+
+**Do this first, with no power anywhere.** Use the original cable between radio and panel, and a meter that beeps.
+
+1. Take the radio off its supply. Take the original cable off the panel and leave it in the radio.
+2. Find the contact at the free 4-contact end that beeps against the metal of the radio. That is GND. Mark it.
+3. Take the cable out of the radio. Measure which of the 8 contacts belongs to each of the 4 contacts. Write it down.
+4. Compare with both tables. GND must be the third contact from one end of the 8, and the second from one end of the 4. The supply PB is the contact next to GND on the **short** side: 8-contact plug: PR, **PB**, GND. 4-contact plug: **PB**, GND. If this does not fit, stop.
+5. Only then make the adapter. Beep it through again before you plug it in.
 
 **Panel end** (the front panel, 4 contacts):
 
-| J102 | Panel contact | Manual name |
-|---|---|---|
-| 1 VPANEL | supply | PB (10 V in the radio) |
-| 2 GND | GND | GND |
-| 3 TX | data into the panel | RXD |
-| 4 RX | data out of the panel | TXD |
+| J102 | Panel contact | RemoteRig number (K13) | Name in the service manual |
+|---|---|---|---|
+| 1 VPANEL | supply | 1 | PB (10 V in the radio) |
+| 2 GND | GND | 2 | GND |
+| 3 TX | data into the panel | 3 | RXD |
+| 4 RX | data out of the panel | 4 | TXD |
 
-The order in the panel jack is PB, GND, RXD, TXD.
+*Seen from which side?* **The service manual does not show it.** It gives only the order PB, GND, RXD, TXD, with no contact numbers for this jack. RemoteRig's drawing does show a side: hold the **plug** with the latch towards you and the cable down, then its contact 1 is on the right. That is RemoteRig's drawing, not Kenwood's, and nobody has checked it here.
 
 **Radio end** (J952 in the radio, 8 contacts): VPANEL stays **open**, because the radio puts its own 10 V on PB.
 
-| J102 | J952 contact, Kenwood numbers | RemoteRig numbers | Name |
+| J102 | J952 contact, Kenwood numbers | RemoteRig numbers (K16) | Name |
 |---|---|---|---|
 | open | 2 | 7 | PB, 10 V **out** of the radio |
 | 2 GND | 3 | 6 | GND |
@@ -252,9 +302,11 @@ The order in the panel jack is PB, GND, RXD, TXD.
 
 1 PR, 5 PKS, 6 PKD and 8 SQC stay open.
 
-**Warning, pin 1:** RemoteRig draws the plug mirrored (its number = 9 minus Kenwood's number). Turned round, 10 V lands on a data line. First find GND with a continuity meter against the metal of the radio, without power. Then check the 10 V contact.
+*Seen from which side?* The service manual has **no view into the jack**. Page 68 shows the solder pads, seen from above the component side of the radio's circuit board. With the edge that holds the jack on the left, they run from top to bottom: SQC, RXD, PKD, PKS, TXD, GND, PB, PR (8 to 1). The manual does not say how this board sits in the radio or on which side the latch is, so this does not give the side for a plug. RemoteRig's drawing: hold the **plug** with the latch towards you and the cable down, then its contact 1 is on the right and contact 7 (10 V) is the second from the left. Not checked here either.
 
-**Not confirmed:** which end of the panel jack is contact 1, the current of the panel, and that 8.85 V is enough for it (the panel makes its own 5 V, so it should be). Serial speed 57600, 8N1, is from the manuals and not tested.
+**Warning, two ways to count:** RemoteRig's number = 9 minus Kenwood's number. Turned round, 10 V lands on the data line RXD. The mic jack in the same service manual is also counted from the other end: there 1 is UP and 8 is DOWN. J1 and J103 on this board use RemoteRig's way, with 1 = DOWN.
+
+**Not confirmed:** the current of the panel, and that 8.85 V is enough for it (the panel makes its own 5 V, so it should be). Serial speed 57600, 8N1, is from the manuals and not tested.
 
 ## Speaker
 
@@ -285,7 +337,7 @@ JLCPCB's published rules, read in Dec 2026, nothing asked:
 - V-cut lines move the board from Economic to Standard assembly, which costs more.
 - Boards that can be parted by V-cut, milling **or drill holes** count as several designs. That gives an extra charge of unknown size, and a second setup fee.
 
-A row of small holes can therefore cost extra too. So this board has **no holes in the cut line, only a printed line**. By the rules it is then one design at the Economic price. The trade-off: you must score and saw it yourself. If you want holes and accept the risk: 0.8 mm, every 1.2 mm, between x = 2 and 51 mm at y = 25.5 mm.
+A row of small holes can therefore cost extra too. So this board has **no holes in the cut line, only a printed line**. By the rules it is then one design at the Economic price. The trade-off: you must saw it yourself, without bending (see "Cutting"). No holes to break along are planned, because breaking also bends the board.
 
 ## Cost
 
@@ -312,9 +364,9 @@ Most of it is fixed: setup 8.18, stencil 1.53, and 3.07 for each Extended part t
 ## Checks done
 
 - Schematic check (ERC): 0 errors, 0 warnings. Board check with schematic parity (DRC): 0 errors, 0 warnings, nothing unconnected.
-- A pin list written from the tables above and the data sheets, compared with the schematic (395 pins) and the board (399 pads): 0 differences. The 4 extra pads are the unused LED pins of J103.
-- Gerbers in the zip are equal to a fresh export. The copper in them agrees with the netlist: 520 pads and vias, 0 open. Two joins are reported and are wanted: the factory bridges of JP1 and JP3.
-- Part and placement lists agree with the schematic and the board: 67 parts (core), 121 parts (full).
+- A pin list written from the tables above and the data sheets, compared with the schematic (399 pins) and the board (403 pads): 0 differences. The 4 extra pads are the unused LED pins of J103.
+- Gerbers in the zip are equal to a fresh export. The copper in them agrees with the netlist: 526 pads and vias, 0 open. Two joins are reported and are wanted: the factory bridges of JP1 and JP3.
+- Part and placement lists agree with the schematic and the board: 67 parts (core), 121 parts (full). R19 and R20 are in none of them.
 - Direction of the plugs, from the makers' drawings:
   - J103: the front face is 5.4 mm before the two 3.25 mm posts. It is now 0.24 mm outside the board edge.
   - J104, J105: the face is 3.5 mm before pin 1, on the board edge. The nose is 3 mm outside. Contact 5 is the tip, 2 the ring.
@@ -328,7 +380,7 @@ Most of it is fixed: setup 8.18, stencil 1.53, and 3.07 for each Extended part t
 - The pattern of J103 is KiCad's own for this part. The pattern of the jacks PJ-307C is drawn from the data sheet. Print the board 1:1 and try real parts before you order.
 - Fit in the ARCI case with plugs and wires (space 54 x 26 x 14 mm) is not checked in the CAD model.
 - The 3D shapes of the jacks, the RJ45, U1, J1 and J2 are simple own boxes. The others are KiCad's library shapes.
-- 20 part names have no room on the board. They are in `pdf/openrrc_interface_assembly_top.pdf`.
+- 22 part names have no room on the board (R19 and R20 are marked SDA and SCL instead). They are in `pdf/openrrc_interface_assembly_top.pdf`.
 
 ## Files
 

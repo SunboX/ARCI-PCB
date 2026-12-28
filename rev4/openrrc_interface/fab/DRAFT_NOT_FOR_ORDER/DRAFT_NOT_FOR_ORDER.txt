@@ -1,6 +1,8 @@
 DRAFT, NOT FOR ORDER. OpenRRC interface board, draft B, 28 Dec 2026. Not released by the owner. Nothing has been ordered or built.
+The core only is meant to be the first build. The FULL build (with the radio section) is NOT released: panel current unknown, it goes through the P4's USB power path, a panel short can restart the P4, and the panel voltage has no separate limit.
 
-Board: 53 x 82 x 1.6 mm, 2 layers, 1 oz. All parts on top. Economic assembly. One design, one outline. The dashed line is only print: no V-cut, no slots.
+Board: 53 x 82 x 1.6 mm, 2 layers, 1 oz. All parts on top. Economic assembly. One design, one outline. The dashed line is only print: no V-cut, no slots, no holes. Do not score, snap or bend the board. The owner saws it later with a fine saw.
+R19 and R20 (marked I2C: EMPTY) must stay empty. They are in no list.
 J104 and J105 reach 3 mm outside the bottom edge, J103 0.24 mm. They are soldered by hand later.
 
 There are two pairs of lists. Use ONE pair. The gerber file is the same for both.

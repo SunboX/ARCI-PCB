@@ -44,6 +44,15 @@ H11 pin 1 only feeds the pull-up resistor of PTT (R35). Never put 5 V on it. An 
 
 So, by calculation, no single open wire gives PTT or keying. If the pull-ups in the display are off, an open wire can read as anything.
 
+**Condition for the first use with a transmitter.** At every start the display firmware must do this, in this order:
+
+1. Turn on the pull-ups for PTT, DOT and DASH.
+2. Wait at least 5 ms, so the lines can settle. By calculation they need less than 1 ms.
+3. See PTT, DOT and DASH open for 50 ms without a break. If one closes, start the 50 ms again.
+4. Only then allow the radio to transmit.
+
+The same goes after the pull-ups were off for any reason. With a mono plug in KEY, DASH never opens. So the firmware needs a setting for a straight key: then it ignores DASH and waits only for PTT and DOT.
+
 Timing: a line is low about 0.015 ms after a contact closes. After it opens, PTT is high again in 0.07 ms, DOT and DASH in 0.7 ms (45k and 11 nF). That is well inside the 5 ms contact filter that the firmware needs anyway. The radio-frequency filter (1k and 10 nF) is unchanged: 41 dB at 1.8 MHz and 59 dB at 14 MHz in theory. But DOT and DASH now have only 0.07 mA through the contact. Dirty contacts, or a strong transmitter signal on the key lead, can disturb them more easily than PTT.
 
 ## Power: read this before you connect it
@@ -61,20 +70,24 @@ U3 (TPS2116) chooses by itself. The 5V socket comes first.
 | Plugged in | What happens |
 |---|---|
 | Both | The 5 V supply runs the main board and the display. The PC runs only the USB hub, about 0.1 A |
-| PC only | All works. The PC port must then give everything: use a USB-C port with 3 A, or a USB hub with its own power supply. A port that gives only 0.5 or 0.9 A may restart the unit. The LED D3 is on |
+| PC only | All works, if the port is strong enough. It must be rated **5 V 3 A**, see below. The LED D3 is on |
 | 5V only | Main board, display and the contacts work. The hub is off, so there is no USB data |
 | Both, then pull PC | Power stays on, nothing restarts. USB data stops |
 | Both, then pull 5V | Changes to the PC by itself, but **the main board will probably restart**, and the display may |
 | PC only, then plug in 5V | Changes to the 5 V supply. If the supply starts slowly there can be a short dip, and the main board may restart |
 
+**With the PC cable alone, use a USB-C port that is rated 5 V 3 A.** A USB hub with its own power supply is not enough by itself: each port of a hub has its own limit, so look for the rating of that port. This board does not read what the port offers. It takes the current it needs, so a weaker port can be overloaded or switch off, and the unit then restarts or stops.
+
 **The PC is never fed by the 5V socket.** The switch in U3 to the PC is off while the 5V socket is in use (leakage below 1 µA), and it opens one side before it closes the other. The hub has its own switch (U11), straight from the PC socket.
 
-**Why a restart is possible when you pull the 5V plug.** U3 changes over at about 4.0 V (3.7 to 4.3 V with its tolerance), not at once. Then both sides are off for about 8 µs. Calculated at 1.2 A:
+**Why a restart is possible when you pull the 5V plug.** U3 changes over at about 4.0 V (3.6 to 4.4 V with the tolerances of U3, R6 and R7), not at once. Then both sides are off for about 8 µs. Calculated at 1.2 A:
 
-- The 5 V falls to the changeover point in about 0.03 to 0.2 ms.
+- The 5 V falls to the changeover point in about 0.02 to 0.2 ms.
 - In the 8 µs gap it falls 0.1 to 0.5 V more. C5 (220 µF) has up to 1.45 ohm of its own by its data sheet, so it helps less than its size suggests.
 - The lowest point inside the unit is about 3.4 to 4.3 V, for less than 0.2 ms. At a 2.1 A peak it can be below 3 V.
-- The main board needs about 4.7 V and has little stored charge. Its 3.3 V can fall to about 2.2 to 2.9 V. The ESP32-S3 needs 3.0 V.
+- The main board needs about 4.7 V and has little stored charge. Its 3.3 V can fall to about 2.1 to 2.9 V. The ESP32-S3 needs 3.0 V.
+
+The changeover range is calculated: U3 compares 0.92 to 1.08 V (1.00 V typical) with the 5 V behind R6 30k and R7 10k. Lowest: 0.92 x (1 + 29.7/10.1) = 3.63 V. Typical: 4.00 V. Highest: 1.08 x (1 + 30.3/9.9) = 4.39 V. The resistors are 1 % parts.
 
 So stop transmitting before you pull the charger. U3 also stays on a weak 5 V supply until that is below about 4 V, even if the PC would be better.
 
@@ -107,6 +120,8 @@ A supply that gives 5.1 V makes all these 0.1 V better.
 
 The 0.2 A and 0.5 A are estimates, and capacitors help in very short peaks. The dropout at 0.2 A (1.0 V) is an estimate too: the data sheet gives it only for 0.8 A, 1.1 V typical and 1.3 V at most.
 
+**These are cautious estimates.** The owner's finished ARCI, with this same diode and regulator, has run without problems so far. That was with the old inner USB hub, not with this board. So nothing needs to change on the main board now. When this board is tried for the first time, see if ARCI is still stable over Wi-Fi.
+
 **Compared with today:** the inner USB hub feeds the same main board, so the diode and the AMS1117 take the same voltage today. The files do not say which hub it is or how it is powered, so the two ways cannot be compared in volts. This board itself takes about 0.15 V between J102 and H1.
 
 **Other parts on this board would not help much.** The useful change is on the main board: a diode with a lower voltage (the SS12 to SS14 types of the same maker take about 0.2 V less), or a regulator with a lower dropout.
@@ -121,7 +136,7 @@ The 0.2 A and 0.5 A are estimates, and capacitors help in very short peaks. The 
 
 **Never fit R41 or R42 together with U3 and J102.** That joins the PC and the 5 V supply directly. The warning is also printed on both sides of the board.
 
-With `ONE_CABLE` there is no 5V socket. The PC port gives everything, so it must be a 3 A USB-C port or a hub with its own supply. The voltages are about 0.05 V better than in the "Only the PC cable" table, because U3 is not in the way.
+With `ONE_CABLE` there is no 5V socket. The PC port gives everything, so it must be a USB-C port rated 5 V 3 A. A hub with its own power supply is not enough by itself, only the rating of the port counts. The board does not read what the port offers, so a weaker port can be overloaded or switch off. The voltages are about 0.05 V better than in the "Only the PC cable" table, because U3 is not in the way.
 
 ## Power calculation
 
@@ -131,7 +146,7 @@ With `ONE_CABLE` there is no 5V socket. The PC port gives everything, so it must
 | U5, display (R13 15k) | 1.59 to 1.82 A limit | TI recommends up to 1.5 A all the time, so 1.6 A is for peaks only |
 | U3 | 1.2 A expected, 2.1 A peak, 2.44 A with both limits reached | 2.5 A, its **absolute maximum** (4 A for 1 ms). It has no current limit of its own. **Never make R12 or R13 smaller** |
 | Supply in the 5V socket | 2.44 A at worst | 3 A |
-| PC alone | 2.53 A at worst, with the hub | USB-C source 3 A, J101 5 A |
+| PC alone | 2.53 A at worst, with the hub | the port must be rated 5 V 3 A, J101 5 A |
 | F1 and F2, resettable fuses | F2 2.44 A, F1 2.53 A at worst | hold 3.0 A at 23 °C, 2.45 A at 40 °C, 2.15 A at 50 °C, 1.85 A at 60 °C |
 
 **What happens near the limits:**
@@ -161,15 +176,16 @@ USB lines: 0.25 mm tracks with 0.18 mm gap above solid GND, 92 ohm calculated fo
 - Gone: RJ12 and COM0, COM1, the RJ45 socket, the microphone, speaker and phones parts, H6 to H10, JP1, and the never fitted third limiter.
 - New: PTT and KEY jacks (J107, J108), H11, their protection and filters (U12, U13, C29 to C34, R35 to R40), and R41 and R42 for the `ONE_CABLE` version.
 - Moved: H5, U5 with C9, C10, R10 and R13, and the left screw hole. J101 and J102 sit 2.1 mm further out, on two board tabs, and U2 and R1 to R4 moved with them. All else that was kept is in the same place: H1 to H4 and the two other holes.
+- Jack holes: all five slots of J107 and J108 are 0.8 x 1.5 mm, as in the maker's drawing. The big board still has 0.6 mm wide slots for tip, ring and sleeve.
 - Changed parts: R12 is 47k, U2 is SRV05-4, Y1 is C9002 (both cheaper to have fitted), F1 is 3 A, R13 is 15k.
 
 ## Fitting it in the case
 
 - Three 2.7 mm holes. Coordinates from the left rear corner of the board (main edge, not the tabs), seen from above: 3.7 / 8.1 mm, 48.7 / 3.3 mm and 89.3 / 21.8 mm (to the right / toward the front).
 - The jack centres are 2.5 mm above the board, 16.5 and 33.5 mm from the left edge, with a barrel of 6.0 mm. The rear plate needs 6.6 mm holes. Use plugs with a housing of at most 10 mm: the edge of the cover limits it.
-- The faces of the USB-C sockets are level with the outside of the rear plate (0.02 to 0.05 mm inside it by the drawings, before tolerances). So the plate only needs an opening for the socket itself, 8.94 x 3.26 mm plus clearance. The plug body stays outside.
+- The faces of the USB-C sockets are level with the outside of the rear plate (0.02 to 0.06 mm inside it by the drawing; the maker's tolerance is ±0.15 mm, so a real one can also stick out a little). So the plate only needs an opening for the socket itself, 8.94 x 3.26 mm plus clearance. The plug body stays outside.
 - The two USB tabs are 11.2 mm wide, centred on the sockets at 65.5 and 83.5 mm from the left edge, and stick out 2.1 mm. The inner corners have a radius of 1.0 mm.
-- The sockets reach 0.9 mm over the edge of the tabs, as on the big board. The maker's drawing recommends about 0.5 mm. All shell pads and legs are fully on the board, with at least 0.78 mm from pad to edge.
+- The sockets reach about 0.9 mm over the edge of the tabs, as on the big board. From the maker's drawing: 6.28 mm from the plastic pegs to the face, and the peg holes are 5.40 mm from the tab edge, so 6.28 - 5.40 = 0.88 mm. Counted from the front shell legs it is 2.60 - 1.75 = 0.85 mm, from the rear legs 6.77 - 5.93 = 0.84 mm. The drawing recommends 6.28 - 5.79 = 0.49 mm. All shell pads and legs are fully on the board, with at least 0.78 mm from pad to edge.
 - H2: the wires must bend sideways, away from the screwdriver channel.
 - The jack pins stick out about 1.4 mm below the board. The pin length of the JST headers under the board was not read from a drawing. Cut all pins to at most 1.4 mm.
 
@@ -203,5 +219,8 @@ Not checked:
 
 - No real board, current, temperature or USB signal has been tested.
 - **Condition for release: the angle of U2, U12 and U13 in the placement preview.** It is not known if the angle in the factory lists is right for this part. Seen with the rear edge at the top, pin 1 must be at the **bottom left** for U2 and U12 and at the **top left** for U13, at the white triangle. If one is turned by half a turn, U2 nearly shorts the 5 V of the PC port, U12 gives PTT all the time, and U13 gives DOT and DASH all the time. Look at the other parts too.
+- **Condition for release: the polarity of C3 and C5 in the same preview.** The angle in the lists is not confirmed for them either. Seen with the rear edge at the top, C3 must have **plus at the top** (black bar at the bottom) and C5 **plus at the left** (black bar at the right), at the white + on the board. The wrong way round they can fail, get hot or burst. With `ONE_CABLE` both stay empty.
+- **The shell legs of J101 and J102.** They go through the board and there is no solder paste for them in the files. The order note asks the factory to solder them. Look at all four legs of each socket when the boards arrive, and solder them by hand if needed. Without them, only the small contacts hold the socket.
+- **The firmware rule for PTT, DOT and DASH** (see Sockets) must be built and tested before the first use with a transmitter.
 - The new crystal Y1 is good enough by calculation (67 ppm, 500 allowed), but the CH334R data sheet does not say which load it wants.
 - The jack C4991936 had only 61 pieces in stock on 28 Dec 2026.

@@ -35,5 +35,6 @@ U104,74LVC1T45,pin 1 TOP LEFT (white triangle),"likely right (180 added in the l
 U105,74LVC1T45,pin 1 TOP LEFT (white triangle),"likely right (180 added in the list, as is usual for this case), look"
 "L1, L101",10uH,half a turn does not matter,
 "all R, C and FB",,half a turn does not matter,
+"R19, R20",2k2 EMPTY,"must stay EMPTY, they are not in the lists",fit only by the rule in the README
 "J1 to J3, J101 to J105",,"must stay EMPTY, they are not in the lists",soldered by hand
 "LK1 to LK10, JP1 to JP3, TP, MH",,no parts,
