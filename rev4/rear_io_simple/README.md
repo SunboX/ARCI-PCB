@@ -5,7 +5,7 @@
 
 **Rev 4S, released for a first prototype on 29 Dec 2026. Nobody has built or powered it.** All numbers here are from data sheets and calculation, nothing is measured.
 
-This is a cheaper version of the [rear board](../rear_io). It is for a console where the display board (Waveshare ESP32-P4) talks to the radio itself over the network, so there is no RRC-1258 box inside. The PC cable carries the data, and a second USB-C socket takes a 5 V supply. With the PC cable alone it also works. A cheaper version without the second socket uses the same bare board. The board is 92.5 x 25 x 1.6 mm with 4 layers. Two tabs under the USB-C sockets stick out 2.1 mm more, so it is 27.1 mm deep there. The big board is 150 x 25 mm.
+This is a cheaper version of the [rear board](../rear_io). It is for a console where the P4 board (Waveshare ESP32-P4 with a screen) talks to the radio itself over the network, so there is no RRC-1258 box inside. The PC cable carries the data, and a second USB-C socket takes a 5 V supply. With the PC cable alone it also works. A cheaper version without the second socket uses the same bare board. The board is 92.5 x 25 x 1.6 mm with 4 layers. Two tabs under the USB-C sockets stick out 2.1 mm more, so it is 27.1 mm deep there. The big board is 150 x 25 mm.
 
 ## Sockets
 
@@ -15,26 +15,28 @@ On the rear plate, seen on the board from left to right:
 |---|---|---|
 | PTT (J107) | 3.5 mm jack | foot switch: tip and sleeve. The ring is not connected |
 | KEY (J108) | 3.5 mm stereo jack | paddle: tip = dot, ring = dash, sleeve = GND. Straight key: tip and sleeve |
-| PC (J101) | USB-C | data, and power when nothing is in 5V |
-| 5V (J102) | USB-C | 5 V 3 A supply, power only. Not there with the `ONE_CABLE` lists |
+| PC USB (J101) | USB-C | data, and power when nothing is in 5V |
+| 5V 3A CHARGER (J102) | USB-C | 5 V 3 A supply, power only. Called "5V socket" in the text below and on the back of the board. Not there with the `ONE_CABLE` lists |
 
 A mono plug in KEY joins ring and sleeve, so DASH is closed all the time. In straight key mode the firmware must ignore DASH.
 
-Inside the case, all JST XH, 2.5 mm:
+Inside the case, all JST XH, 2.5 mm. The names are the ones printed on the board. ARCI-SMT is the main board of ARCI. The P4 board is the Waveshare ESP32-P4 display board, and the screen is the display panel with its own 5 V lead.
 
-| Pin | H1, main board J1 | H2, main board J2 | H3, display USB-C | H4, spare USB | H5, display panel | H11, display expansion header |
+| Pin | H1, ARCI-SMT J1: 5V + USB | H2, ARCI-SMT J2: USB DATA | H3, P4 BOARD USB-C | H4, SPARE USB: DATA ONLY, NO 5V | H5, SCREEN 5V | H11, P4 PINS: PTT + KEY |
 |---|---|---|---|---|---|---|
-| 1 | 5 V | not connected | 5 V | not connected | 5 V | 3.3 V **from** the display |
+| 1 | 5 V | not connected | 5 V | not connected | 5 V | 3.3 V **from** the P4 board |
 | 2 | D- | D- | D- | D- | GND | PTT |
 | 3 | D+ | D+ | D+ | D+ | | DOT |
 | 4 | GND | GND | GND | GND | | DASH |
 | 5 | | | | | | GND |
 
-H11 pin 1 only feeds the pull-up resistor of PTT (R35). Never put 5 V on it. An open contact gives 3.3 V, a closed one less than 0.1 V. Which pins to use on the display board is not decided yet.
+The name of every pin is printed on the back, at the pin. A "-" there means: not connected. Pin 1 is the square pad, and on the top it is at the printed corner mark. On the top there is no room for a name right at H5, so it is printed in the corner above, next to PTT: "SCREEN 5V, 2-PIN PLUG, H5". H5 is the only plug with 2 pins.
 
-**The display firmware must turn on its own pull-ups for PTT, DOT and DASH** (about 45k in the ESP32-P4), before it reads them. DOT and DASH have no other pull-up: R37 and R39 stay empty in both lists. With them, a broken 3.3 V wire would let a closed DASH pull PTT down, and a mono plug keeps DASH closed all the time.
+H11 pin 1 only feeds the pull-up resistor of PTT (R35). Never put 5 V on it. An open contact gives 3.3 V, a closed one less than 0.1 V. Which pins to use on the P4 board is not decided yet.
 
-| One wire of H11 open | Result, display pull-ups on | With a mono plug in KEY |
+**The P4 firmware must turn on its own pull-ups for PTT, DOT and DASH** (about 45k in the ESP32-P4), before it reads them. DOT and DASH have no other pull-up: R37 and R39 stay empty in both lists. With them, a broken 3.3 V wire would let a closed DASH pull PTT down, and a mono plug keeps DASH closed all the time.
+
+| One wire of H11 open | Result, P4 pull-ups on | With a mono plug in KEY |
 |---|---|---|
 | 1, 3.3 V | all three still work | same, only DASH closed |
 | 2, PTT | the foot switch does nothing | same, only DASH closed |
@@ -42,9 +44,9 @@ H11 pin 1 only feeds the pull-up resistor of PTT (R35). Never put 5 V on it. An 
 | 4, DASH | DASH does nothing | DASH reads open |
 | 5, GND | all still work: GND also comes over H3 | same, only DASH closed |
 
-So, by calculation, no single open wire gives PTT or keying. If the pull-ups in the display are off, an open wire can read as anything.
+So, by calculation, no single open wire gives PTT or keying. If the pull-ups in the P4 board are off, an open wire can read as anything.
 
-**Condition for the first use with a real station.** A false PTT or key on this board keys the **remote** transmitter. So at every start the display firmware must do this, in this order:
+**Condition for the first use with a real station.** A false PTT or key on this board keys the **remote** transmitter. So at every start the P4 firmware must do this, in this order:
 
 1. Turn on the pull-ups for PTT, DOT and DASH.
 2. Wait at least 5 ms, so the lines can settle. By calculation they need less than 1 ms.
@@ -53,15 +55,15 @@ So, by calculation, no single open wire gives PTT or keying. If the pull-ups in 
 
 The same goes after the pull-ups were off for any reason. With a mono plug in KEY, DASH never opens. So the firmware needs a setting for a straight key: then it ignores DASH and waits only for PTT and DOT.
 
-Timing: a line is low about 0.015 ms after a contact closes. After it opens, PTT is high again in 0.07 ms, DOT and DASH in 0.7 ms (45k and 11 nF). That is well inside the 5 ms contact filter that the firmware needs anyway. The filter (1k and 10 nF) is unchanged: 41 dB at 1.8 MHz and 59 dB at 14 MHz in theory. It keeps short spikes and radio noise on the leads out of the display. No radio transmitter stands near this unit: it is only the operator's end of a remote station. DOT and DASH now have only 0.07 mA through the contact, so dirty contacts can disturb them more easily than PTT.
+Timing: a line is low about 0.015 ms after a contact closes. After it opens, PTT is high again in 0.07 ms, DOT and DASH in 0.7 ms (45k and 11 nF). That is well inside the 5 ms contact filter that the firmware needs anyway. The filter (1k and 10 nF) is unchanged: 41 dB at 1.8 MHz and 59 dB at 14 MHz in theory. It keeps short spikes and radio noise on the leads out of the P4 board. No radio transmitter stands near this unit: it is only the operator's end of a remote station. DOT and DASH now have only 0.07 mA through the contact, so dirty contacts can disturb them more easily than PTT.
 
 ## Power: read this before you connect it
 
-**5 V goes in only at the two USB-C sockets of this board, PC and 5V.** You can use both at the same time. Never plug a computer or a charger straight into the main board or the display while this board is connected. U3 and the limiters U4 and U5 stop backward current only when they are switched off, or above a threshold. Below it, current from such a lead can flow back into the PC or the supply (U3: up to 1.4 A typical, 4 A at most). On the main board the 5 V of both USB sockets is one net, so J2 counts too. The warning is printed on the back of the board.
+**5 V goes in only at the two USB-C sockets of this board, PC and 5V.** You can use both at the same time. Never plug a computer or a charger straight into the ARCI-SMT board or the P4 board while this board is connected. U3 and the limiters U4 and U5 stop backward current only when they are switched off, or above a threshold. Below it, current from such a lead can flow back into the PC or the supply (U3: up to 1.4 A typical, 4 A at most). On the ARCI-SMT board the 5 V of both USB sockets is one net, so J2 counts too. The warning is printed on the back of the board.
 
 **What to plug in:** a good USB-C supply, 5 V and 3 A, in 5V, with a short cable made for 3 A. The PC goes in PC. Only 5 V is used: this board never asks for a higher voltage.
 
-**Pulling the 5V charger while the PC is connected will probably restart the main board. Pulling the PC cable does not. This is calculated, not tested.**
+**Pulling the 5V charger while the PC is connected will probably restart the ARCI-SMT board. Pulling the PC cable does not. This is calculated, not tested.**
 
 ### Which source is used
 
@@ -69,12 +71,12 @@ U3 (TPS2116) chooses by itself. The 5V socket comes first.
 
 | Plugged in | What happens |
 |---|---|
-| Both | The 5 V supply runs the main board and the display. The PC runs only the USB hub, about 0.1 A |
+| Both | The 5 V supply runs the ARCI-SMT board and the P4 board. The PC runs only the USB hub, about 0.1 A |
 | PC only | All works, if the port is strong enough. It must be rated **5 V 3 A**, see below. The LED D3 is on |
-| 5V only | Main board, display and the contacts work. The hub is off, so there is no USB data |
+| 5V only | ARCI-SMT, P4 board and the contacts work. The hub is off, so there is no USB data |
 | Both, then pull PC | Power stays on, nothing restarts. USB data stops |
-| Both, then pull 5V | Changes to the PC by itself, but **the main board will probably restart**, and the display may |
-| PC only, then plug in 5V | Changes to the 5 V supply. If the supply starts slowly there can be a short dip, and the main board may restart |
+| Both, then pull 5V | Changes to the PC by itself, but **the ARCI-SMT board will probably restart**, and the P4 board may |
+| PC only, then plug in 5V | Changes to the 5 V supply. If the supply starts slowly there can be a short dip, and the ARCI-SMT board may restart |
 
 **With the PC cable alone, use a USB-C port that is rated 5 V 3 A.** A USB hub with its own power supply is not enough by itself: each port of a hub has its own limit, so look for the rating of that port. This board does not read what the port offers. It takes the current it needs, so a weaker port can be overloaded or switch off, and the unit then restarts or stops.
 
@@ -85,7 +87,7 @@ U3 (TPS2116) chooses by itself. The 5V socket comes first.
 - The 5 V falls to the changeover point in about 0.02 to 0.2 ms.
 - In the 8 µs gap it falls 0.1 to 0.5 V more. C5 (220 µF) has up to 1.45 ohm of its own by its data sheet, so it helps less than its size suggests.
 - The lowest point inside the unit is about 3.4 to 4.3 V, for less than 0.2 ms. At a 2.1 A peak it can be below 3 V.
-- The main board needs about 4.7 V and has little stored charge. Its 3.3 V can fall to about 2.1 to 2.9 V. The ESP32-S3 needs 3.0 V.
+- The ARCI-SMT board needs about 4.7 V and has little stored charge. Its 3.3 V can fall to about 2.1 to 2.9 V. The ESP32-S3 needs 3.0 V.
 
 The changeover range is calculated: U3 compares 0.92 to 1.08 V (1.00 V typical) with the 5 V behind R6 30k and R7 10k. Lowest: 0.92 x (1 + 29.7/10.1) = 3.63 V. Typical: 4.00 V. Highest: 1.08 x (1 + 30.3/9.9) = 4.39 V. The resistors are 1 % parts.
 
@@ -95,7 +97,7 @@ So stop transmitting before you pull the charger. U3 also stays on a weak 5 V su
 
 Calculated from data sheets, nothing is measured. The hub is not in the current of the 5 V supply.
 
-| 5V socket in use | At J102 | H1, main board | H3 and H5, display |
+| 5V socket in use | At J102 | H1, ARCI-SMT | H3 and H5, P4 board and screen |
 |---|---|---|---|
 | Good 5.0 V 3 A supply, short cable (0.1 ohm), 1.2 A | 4.88 V | 4.73 V | 4.61 V |
 | The same, peak of 2.1 A | 4.79 V | 4.52 V | 4.35 V |
@@ -104,27 +106,27 @@ Calculated from data sheets, nothing is measured. The hub is not in the current 
 
 A supply that gives 5.1 V makes all these 0.1 V better.
 
-| Only the PC cable | At J101 | H1, main board | H3 and H5, display | Hub chip U1 |
+| Only the PC cable | At J101 | H1, ARCI-SMT | H3 and H5, P4 board and screen | Hub chip U1 |
 |---|---|---|---|---|
 | 5.0 V port, short good cable, 1.3 A | 4.87 V | 4.71 V | 4.60 V | 4.82 V |
 | Worst allowed port and cable, 1.3 A | 4.42 V | 4.27 V | 4.15 V | 4.37 V |
 
 - The hub chip needs at least 4.5 V by its data sheet. With only a bad PC port and cable, USB may drop out. With the 5 V supply in use, the hub takes so little from the PC that this is no problem.
-- The lowest voltage for the display board is not known here.
-- **The main board has almost no reserve, whatever feeds it.** Its own fuse, bead and diode (SS1150) take about 0.66 V at 0.2 A and 0.77 V at 0.5 A. Its AMS1117 needs about 1.0 to 1.3 V more. To keep the 3.0 V that the ESP32-S3 needs, J1 must get about 4.7 V at 0.2 A and 4.9 V in a 0.5 A Wi-Fi peak, with typical parts.
+- The lowest voltage for the P4 board is not known here.
+- **The ARCI-SMT board has almost no reserve, whatever feeds it.** Its own fuse, bead and diode (SS1150) take about 0.66 V at 0.2 A and 0.77 V at 0.5 A. Its AMS1117 needs about 1.0 to 1.3 V more. To keep the 3.0 V that the ESP32-S3 needs, J1 must get about 4.7 V at 0.2 A and 4.9 V in a 0.5 A Wi-Fi peak, with typical parts.
 
-| Main board, typical AMS1117 | 3.3 V rail at 0.2 A | in a 0.5 A peak |
+| ARCI-SMT, typical AMS1117 | 3.3 V rail at 0.2 A | in a 0.5 A peak |
 |---|---|---|
 | Good 5.0 V 3 A supply in 5V, short cable | 3.1 V | 2.7 V |
 | Worst allowed supply and cable | 2.6 V | 2.3 V |
 
 The 0.2 A and 0.5 A are estimates, and capacitors help in very short peaks. The dropout at 0.2 A (1.0 V) is an estimate too: the data sheet gives it only for 0.8 A, 1.1 V typical and 1.3 V at most.
 
-**These are cautious estimates.** The owner's finished ARCI, with this same diode and regulator, has run without problems so far. That was with the old inner USB hub, not with this board. So nothing needs to change on the main board now. When this board is tried for the first time, see if ARCI is still stable over Wi-Fi.
+**These are cautious estimates.** The owner's finished ARCI, with this same diode and regulator, has run without problems so far. That was with the old inner USB hub, not with this board. So nothing needs to change on the ARCI-SMT board now. When this board is tried for the first time, see if ARCI is still stable over Wi-Fi.
 
-**Compared with today:** the inner USB hub feeds the same main board, so the diode and the AMS1117 take the same voltage today. The files do not say which hub it is or how it is powered, so the two ways cannot be compared in volts. This board itself takes about 0.15 V between J102 and H1.
+**Compared with today:** the inner USB hub feeds the same ARCI-SMT board, so the diode and the AMS1117 take the same voltage today. The files do not say which hub it is or how it is powered, so the two ways cannot be compared in volts. This board itself takes about 0.15 V between J102 and H1.
 
-**Other parts on this board would not help much.** The useful change is on the main board: a diode with a lower voltage (the SS12 to SS14 types of the same maker take about 0.2 V less), or a regulator with a lower dropout.
+**Other parts on this board would not help much.** The useful change is on the ARCI-SMT board: a diode with a lower voltage (the SS12 to SS14 types of the same maker take about 0.2 V less), or a regulator with a lower dropout.
 
 ## Two ways to fit the parts
 
@@ -134,7 +136,7 @@ The 0.2 A and 0.5 A are estimates, and capacitors help in very short peaks. The 
 | R41, R42 | **empty** | fitted, both |
 | R37, R39 | empty | empty |
 
-**Never fit R41 or R42 together with U3 and J102.** That joins the PC and the 5 V supply directly. The warning is also printed on both sides of the board.
+**Never fit R41 or R42 together with U3 and J102.** That joins the PC and the 5 V supply directly. Both sides of the board say that R41 and R42 stay empty. That is for the standard version. Only the `ONE_CABLE` version has them.
 
 With `ONE_CABLE` there is no 5V socket. The PC port gives everything, so it must be a USB-C port rated 5 V 3 A. A hub with its own power supply is not enough by itself, only the rating of the port counts. The board does not read what the port offers, so a weaker port can be overloaded or switch off. The voltages are about 0.05 V better than in the "Only the PC cable" table, because U3 is not in the way.
 
@@ -142,8 +144,8 @@ With `ONE_CABLE` there is no 5V socket. The PC port gives everything, so it must
 
 | Part | Load | Limit |
 |---|---|---|
-| U4, main board (R12 47k) | 0.50 to 0.62 A limit | wire and header 3 A |
-| U5, display (R13 15k) | 1.59 to 1.82 A limit | TI recommends up to 1.5 A all the time, so 1.6 A is for peaks only |
+| U4, ARCI-SMT (R12 47k) | 0.50 to 0.62 A limit | wire and header 3 A |
+| U5, P4 board and screen (R13 15k) | 1.59 to 1.82 A limit | TI recommends up to 1.5 A all the time, so 1.6 A is for peaks only |
 | U3 | 1.2 A expected, 2.1 A peak, 2.44 A with both limits reached | 2.5 A, its **absolute maximum** (4 A for 1 ms). It has no current limit of its own. **Never make R12 or R13 smaller** |
 | Supply in the 5V socket | 2.44 A at worst | 3 A |
 | PC alone | 2.53 A at worst, with the hub | the port must be rated 5 V 3 A, J101 5 A |
@@ -151,21 +153,21 @@ With `ONE_CABLE` there is no 5V socket. The PC port gives everything, so it must
 
 **What happens near the limits:**
 
-- **U4 or U5 at its limit:** it does not switch off. It holds the current, and the voltage at its output falls. If that lasts, it gets hot, switches off at 135 °C or more, cools and tries again. So the display or the main board can restart, but nothing stays off.
+- **U4 or U5 at its limit:** it does not switch off. It holds the current, and the voltage at its output falls. If that lasts, it gets hot, switches off at 135 °C or more, cools and tries again. So the P4 board or the ARCI-SMT board can restart, but nothing stays off.
 - **U3 at 2.44 A:** it takes 0.36 W and gets about 40 °C warmer than the air (standard TI test board). Its own protection acts only at about 170 °C, so it will not trip. The margin to its rating is small, 2.4 %.
-- **Peak of the display panel, about 1.6 A (estimate):** the weakest U5 limits at 1.59 A, so its voltage can dip a little. With 0.5 A for the main board the total is 2.1 A. That trips nothing up to about 45 °C in the case. Above that, a *long* peak could open F1 or F2. A short one does not.
+- **Peak of the screen, about 1.6 A (estimate):** the weakest U5 limits at 1.59 A, so its voltage can dip a little. With 0.5 A for the ARCI-SMT board the total is 2.1 A. That trips nothing up to about 45 °C in the case. Above that, a *long* peak could open F1 or F2. A short one does not.
 
 **Why these resistors** (1 % parts, formulas from the TI data sheet):
 
-| R12 / R13 | Main board, lowest | Display, lowest / typical | Highest total | Below 2.5 A |
+| R12 / R13 | ARCI-SMT, lowest | P4 board and screen, lowest / typical | Highest total | Below 2.5 A |
 |---|---|---|---|---|
 | **47k / 15k, used** | **0.50 A** | **1.59 / 1.70 A** | **2.44 A** | **2.4 %** |
 | 43k / 15k, before | 0.55 A | 1.59 / 1.70 A | 2.495 A | 0.2 % |
 | 47k / 16k | 0.50 A | 1.49 / 1.60 A | 2.33 A | 6.6 % |
 
-The main board gets just the 0.5 A that is estimated for its Wi-Fi peak, with nothing to spare. 16k for R13 is not a Basic part (about 3 dollars more for each order), and the weakest U5 would then limit below the 1.6 A peak.
+The ARCI-SMT board gets just the 0.5 A that is estimated for its Wi-Fi peak, with nothing to spare. 16k for R13 is not a Basic part (about 3 dollars more for each order), and the weakest U5 would then limit below the 1.6 A peak.
 
-Voltage lost from J102 to H3 (copper at 60 °C, highest resistances, cable not included): about 0.26 V at 1.2 A (1 A of it for the display), about 0.50 V with both limits reached. Highest current in one via: 0.64 A from the 5V socket, 0.73 A from the PC alone, both only with both limits reached.
+Voltage lost from J102 to H3 (copper at 60 °C, highest resistances, cable not included): about 0.26 V at 1.2 A (1 A of it for the P4 board), about 0.50 V with both limits reached. Highest current in one via: 0.64 A from the 5V socket, 0.73 A from the PC alone, both only with both limits reached.
 
 Capacitors on the PC input: 5.8 µF, with `ONE_CABLE` 7.8 µF. USB allows 10 µF. C5 and C6 fill slowly through U3: about 0.7 A for 1.7 ms.
 

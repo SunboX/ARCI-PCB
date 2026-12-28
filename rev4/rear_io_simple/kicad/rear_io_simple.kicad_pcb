@@ -163,13 +163,13 @@
 		(descr "D_SOD-123F")
 		(tags "D_SOD-123F")
 		(property "Reference" "D1"
-			(at 3.161 0.0001 0)
+			(at -1 2 0)
 			(layer "F.SilkS")
 			(uuid "fe35964d-d42c-5624-94b0-c068a4534a7b")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.13)
+					(size 1 0.75)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -492,13 +492,13 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R41"
-			(at -3.1 0 0)
+			(at -3.1 0.2 0)
 			(layer "F.SilkS")
 			(uuid "1a8a833f-5269-51aa-886e-d9b1cec78006")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
+					(size 1 0.62)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -892,7 +892,8 @@
 		(tags "capacitor")
 		(property "Reference" "C16"
 			(at 2.2411 0 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
+			(hide yes)
 			(uuid "a5654631-ccfe-5c09-9971-c345371e029a")
 			(effects
 				(font
@@ -2127,7 +2128,8 @@
 		(tags "resistor")
 		(property "Reference" "R4"
 			(at -0.6 -1.4911 90)
-			(layer "F.SilkS")
+			(layer "F.Fab")
+			(hide yes)
 			(uuid "44602ca5-a937-59f2-b77c-539de861f19e")
 			(effects
 				(font
@@ -2656,13 +2658,13 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D3"
-			(at -2.571 -0.0001 0)
+			(at -2.8 0 0)
 			(layer "F.SilkS")
 			(uuid "6c68d2d7-1630-58d1-8c07-1eee672f6b31")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.13)
+					(size 1 0.75)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4466,7 +4468,8 @@
 		(tags "capacitor")
 		(property "Reference" "C7"
 			(at 2.441 0.3001 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
+			(hide yes)
 			(uuid "1e884ab7-2c11-5cae-8393-2db7411421d6")
 			(effects
 				(font
@@ -4864,14 +4867,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U13"
-			(at 0 -2.4 0)
-			(layer "F.Fab")
-			(hide yes)
+			(at 0 2.3 0)
+			(layer "F.SilkS")
 			(uuid "0f7caa62-719b-5b7e-a80f-5cd458ecf449")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
+					(size 1 0.75)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5259,7 +5261,8 @@
 		(tags "capacitor")
 		(property "Reference" "C28"
 			(at 2.2412 -0.3 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
+			(hide yes)
 			(uuid "abeedee9-de7b-51db-8c00-3c3a4af359c1")
 			(effects
 				(font
@@ -5858,7 +5861,8 @@
 		(tags "capacitor")
 		(property "Reference" "C15"
 			(at 3.0419 -0.0001 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
+			(hide yes)
 			(uuid "b57350de-ff98-51a4-9801-4db682ddd256")
 			(effects
 				(font
@@ -6056,13 +6060,13 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R12"
-			(at 2.2412 -0.6 0)
+			(at 2.5 -0.3 0)
 			(layer "F.SilkS")
 			(uuid "d70bdddb-149b-5e84-96f1-3a9b5242c7db")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.13)
+					(size 1 0.75)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6379,7 +6383,8 @@
 		(tags "capacitor")
 		(property "Reference" "C13"
 			(at 2.2412 0 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
+			(hide yes)
 			(uuid "aa53a589-3cf8-5423-b721-fc25c1c3090e")
 			(effects
 				(font
@@ -6577,13 +6582,13 @@
 		(descr "D_SOD-123F")
 		(tags "D_SOD-123F")
 		(property "Reference" "D2"
-			(at -1.0001 2.1109 90)
+			(at -3.55 -0.4 0)
 			(layer "F.SilkS")
 			(uuid "5392e0fc-6517-5c50-90fc-0c06bce15c30")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.13)
+					(size 1 0.75)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7772,14 +7777,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U12"
-			(at 0 -2.4 90)
-			(layer "F.Fab")
-			(hide yes)
+			(at 3.1 -1.33 0)
+			(layer "F.SilkS")
 			(uuid "141a74ed-30ad-5153-a9c1-de6e11e5ec81")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
+					(size 1 0.75)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8166,13 +8170,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U11"
-			(at -2.8112 0 90)
+			(at -3.075 -0.6 90)
 			(layer "F.SilkS")
 			(uuid "5e6650bd-1d30-5799-9b84-8a09eac79dee")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.13)
+					(size 1 0.75)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9588,7 +9592,8 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP1"
 			(at -1.7637 0 90)
-			(layer "F.SilkS")
+			(layer "F.Fab")
+			(hide yes)
 			(uuid "51396584-19db-517f-93af-1ce04afcc4a0")
 			(effects
 				(font
@@ -10102,13 +10107,13 @@
 		(descr "SMD capacitor, aluminum electrolytic, Nichicon, 6.3x5.8mm")
 		(tags "capacitor electrolytic")
 		(property "Reference" "C3"
-			(at 5.4612 0 0)
+			(at -3.85 4.2 0)
 			(layer "F.SilkS")
 			(uuid "2217cb0b-f78f-5cca-9e44-874296d783ca")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.13)
+					(size 1 0.75)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10591,7 +10596,8 @@
 		(tags "capacitor")
 		(property "Reference" "C29"
 			(at 0 -2 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
+			(hide yes)
 			(uuid "73bd363f-642f-5979-a8e3-0bc332469108")
 			(effects
 				(font
@@ -10990,7 +10996,8 @@
 		(tags "resistor")
 		(property "Reference" "R9"
 			(at 2.441 0.3001 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
+			(hide yes)
 			(uuid "c18ef2d3-d1cf-58a3-93ab-7a2b0a631a6a")
 			(effects
 				(font
@@ -11188,14 +11195,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U2"
-			(at -28.95 -59 0)
-			(layer "F.Fab")
-			(hide yes)
+			(at -0.625 -4.6 0)
+			(layer "F.SilkS")
 			(uuid "76294b7d-baf9-5cd1-8e09-3346c8804742")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.13)
+					(size 1 0.75)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11582,13 +11588,13 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R42"
-			(at -3.1 -0.2 0)
+			(at -3.1 0.4 0)
 			(layer "F.SilkS")
 			(uuid "a8b5cedc-5d42-528b-9071-c07b48d20d80")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
+					(size 1 0.62)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14416,13 +14422,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U5"
-			(at 0.1 4.05 0)
+			(at 0.1 4.2 0)
 			(layer "F.SilkS")
 			(uuid "aacee106-6eac-547f-974c-4a8c2224597b")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.13)
+					(size 1 0.75)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15877,7 +15883,8 @@
 		(tags "resistor")
 		(property "Reference" "R33"
 			(at -2.8219 -0.6 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
+			(hide yes)
 			(uuid "fd514aa2-aa06-54d7-9cf8-b7a534e7eed7")
 			(effects
 				(font
@@ -16275,7 +16282,8 @@
 		(descr "SMD3225/4, Crystal, 3.2x2.5mm package, SMD, http://www.txccrystal.com/images/pdf/7m-accuracy.pdf")
 		(property "Reference" "Y1"
 			(at -3.1338 -0.3 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
+			(hide yes)
 			(uuid "6127e25d-6458-59ea-af7d-09c617a80bd3")
 			(effects
 				(font
@@ -17244,13 +17252,13 @@
 		(descr "SMD capacitor, aluminum electrolytic, Panasonic C55, 6.3x5.4mm")
 		(tags "capacitor electrolytic")
 		(property "Reference" "C5"
-			(at 0 -4.3111 0)
+			(at 4.95 -1.95 0)
 			(layer "F.SilkS")
 			(uuid "83dc2469-ca10-5db6-840c-454167ebaf0f")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.13)
+					(size 1 0.75)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -17732,14 +17740,13 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U4"
-			(at -21.7 -67.2 0)
-			(layer "F.Fab")
-			(hide yes)
+			(at -0.3 -2.5 90)
+			(layer "F.SilkS")
 			(uuid "6fbe285a-259d-5fe5-bf11-190cbc5456a0")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.13)
+					(size 1 0.75)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18328,7 +18335,8 @@
 		(tags "fuse")
 		(property "Reference" "F1"
 			(at 3.8538 0 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
+			(hide yes)
 			(uuid "4872c0e4-ac60-5571-a7d2-fe7474b64f05")
 			(effects
 				(font
@@ -18518,6 +18526,16 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(gr_line
+		(start 77.05 17.8)
+		(end 77.05 20.9)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0a9bf3e6-855e-470e-a5bc-d4c77ea60bdc")
 	)
 	(gr_line
 		(start 69.5 17.3)
@@ -18803,555 +18821,926 @@
 		(layer "Edge.Cuts")
 		(uuid "e4412289-3518-5622-a509-6ba0d2426338")
 	)
-	(gr_text "H4 SPARE DATA"
-		(at 90.1 34.98 0)
+	(gr_text "RUNS FROM PC"
+		(at 153.375 41.47 0)
 		(layer "F.SilkS")
-		(uuid "a891ec35-2974-48d4-94fe-7b8a65a37c06")
+		(uuid "a84614fd-76f6-43ef-a6d2-1f98ef2c0f1e")
 		(effects
 			(font
-				(size 0.8 0.7)
-				(thickness 0.12)
+				(size 1 0.62)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "H2 MAIN"
-		(at 120.8 32.5 0)
+	(gr_text "ARCI-SMT J1"
+		(at 136.975 28.755 0)
 		(layer "F.SilkS")
-		(uuid "e22bf1bf-a9ad-4481-9192-3dbd6b30c259")
+		(uuid "13701f20-c79a-47be-a214-94852a8eab8a")
 		(effects
 			(font
-				(size 0.8 0.7)
-				(thickness 0.12)
+				(size 1 0.65)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "H11 P4"
-		(at 72.7 28.4 0)
+	(gr_text "2-PIN PLUG"
+		(at 73.2 20.3 0)
 		(layer "F.SilkS")
-		(uuid "92db7215-7e24-4b5c-bf68-38a91ad14f5a")
+		(uuid "dc7af3b6-af3c-4c4a-838e-9e8a1f4c25b0")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.66)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "H5: PANEL"
-		(at 73.5 21 0)
+	(gr_text "SCREEN 5V"
+		(at 73.4 19.025 0)
 		(layer "F.SilkS")
-		(uuid "5ecbb74b-a484-4147-9eda-42c2232e8bd7")
+		(uuid "d555aa04-2914-4f66-8dfe-5a2fda1107cd")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.66)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "5V"
-		(at 73.5 22.1 0)
+	(gr_text "P4 PINS"
+		(at 73.6 28.6 0)
 		(layer "F.SilkS")
-		(uuid "d2f7f9a1-fd22-4343-837f-2f0fd3695bc3")
+		(uuid "211f6307-fdf9-4dc4-9d1a-2b93571badf9")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.66)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "H3 DISPLAY"
-		(at 98.7 34.98 0)
+	(gr_text "SPARE USB"
+		(at 88.525 35.05 0)
 		(layer "F.SilkS")
-		(uuid "12c8d745-8b96-4bc7-917e-aa3c829efa7a")
+		(uuid "5df67350-2063-4dd4-8cd7-63d9e6ec7788")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.68)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "R41+R42"
-		(at 112.4 18.6 0)
+	(gr_text "D3 ON ="
+		(at 152.575 40.32 0)
 		(layer "F.SilkS")
-		(uuid "ee12b620-689b-4c61-9000-9a4b178c8bf1")
+		(uuid "b7e75d7c-be18-4aad-a56c-8eac9c625d69")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.68)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "OR U3,"
-		(at 112.4 19.9 0)
+	(gr_text "R41 + R42:"
+		(at 112.5 19 0)
 		(layer "F.SilkS")
-		(uuid "0eaa5ed4-1bb0-43b3-abe9-c2431e583c63")
+		(uuid "b52854c5-c5a5-495e-a4f1-46316f48521b")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.7)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "NEVER"
-		(at 112.4 21.2 0)
+	(gr_text "P4 BOARD USB-C H3"
+		(at 99.2 35.075 0)
 		(layer "F.SilkS")
-		(uuid "028d50a6-04af-44a0-99c5-03ae03facfb1")
+		(uuid "ed4c970f-acf4-4b6e-b4ec-e23044e45100")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.72)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "BOTH!"
-		(at 112.4 22.5 0)
+	(gr_text "H5"
+		(at 73.2 21.7 0)
 		(layer "F.SilkS")
-		(uuid "b8ac3dfc-fc43-438b-a831-634c656df866")
+		(uuid "6556384e-304d-417a-90bd-04363cb18752")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.75)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "DATA"
-		(at 120.8 33.7 0)
+	(gr_text "LEAVE"
+		(at 111.7 20.275 0)
 		(layer "F.SilkS")
-		(uuid "f8b20cea-e2b1-46f7-900e-b5591c257484")
+		(uuid "7ac09453-442d-4c00-89dd-9d6103a0a8fd")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.75)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "PC ALONE:"
-		(at 131.4 39.8 0)
+	(gr_text "EMPTY"
+		(at 111.7 21.55 0)
 		(layer "F.SilkS")
-		(uuid "ad666e9f-39cf-4edd-9f96-8edec5f0ae27")
+		(uuid "bb100e7f-dfd1-498b-a874-ceca8fa8f0a7")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.75)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "USB-C 3A"
-		(at 131.4 41.2 0)
+	(gr_text "H1 TO"
+		(at 138.8 27.475 0)
 		(layer "F.SilkS")
-		(uuid "927e66c0-f17c-47a1-911a-9ccf504ece89")
+		(uuid "7121f2fe-e374-418d-8a2c-27194ba57680")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.75)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "PC POWER"
-		(at 153.2 39.8 0)
+	(gr_text "RING = DASH"
+		(at 95.6 24.7 90)
 		(layer "F.SilkS")
-		(uuid "b611e088-77b8-4f74-b184-0529a9c4a724")
+		(uuid "abbd5b65-d887-456a-85a5-f8c5f18340cf")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.75)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "5V"
-		(at 160.3 25.45 0)
+	(gr_text "TIP = DOT"
+		(at 93.5 24.7 90)
 		(layer "F.SilkS")
-		(uuid "86bdd58c-9b9c-4452-b6cc-ca7d15dfa7a5")
+		(uuid "5bb10ea5-2440-4dbf-8dff-fbfc4fb5b5c2")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.8)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "TIP DOT"
-		(at 93.6 24.6 90)
+	(gr_text "PTT"
+		(at 78.6 19 0)
 		(layer "F.SilkS")
-		(uuid "9554f1db-e4d4-4137-b79a-2b25998151a7")
+		(uuid "b00c95b6-6fb4-49b8-b6c3-2ca7f4e93661")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1.3 0.88)
+				(thickness 0.2)
 			)
 		)
 	)
-	(gr_text "RING DASH"
-		(at 95.4 24.6 90)
+	(gr_text "H2 TO"
+		(at 122 31.5 0)
 		(layer "F.SilkS")
-		(uuid "b1c33b6a-fe7a-4629-bc92-7d69c56a08a0")
+		(uuid "7d1ce5b7-045b-46f5-9119-3c2cbd5a008b")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.9)
+				(thickness 0.15)
 			)
 		)
 	)
-	(gr_text "H1 MAIN 5V"
-		(at 147.58 21.5 90)
+	(gr_text "ARCI-SMT"
+		(at 122 32.9 0)
 		(layer "F.SilkS")
-		(uuid "22857c17-ce17-4d80-bb7d-9b481eec30ec")
+		(uuid "cccdbdc8-52b7-4a5b-9990-bfadf2cddd4d")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "J2: DATA"
+		(at 122 34.3 0)
+		(layer "F.SilkS")
+		(uuid "77d4186a-4b77-4ebf-9665-5ff59b1ad021")
+		(effects
+			(font
+				(size 1 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "CHARGER"
+		(at 156.5 26 0)
+		(layer "F.SilkS")
+		(uuid "cea0989e-3c70-4e08-a2ed-a42cbdfe070f")
+		(effects
+			(font
+				(size 1.2 0.9)
+				(thickness 0.2)
+			)
+		)
+	)
+	(gr_text "PC USB"
+		(at 130.1 25.2 0)
+		(layer "F.SilkS")
+		(uuid "04e7dadd-3495-4868-8469-08578e782caa")
+		(effects
+			(font
+				(size 1.2 1)
+				(thickness 0.2)
 			)
 		)
 	)
 	(gr_text "REV 4S"
-		(at 72.9 19 0)
+		(at 130.4 41.175 0)
 		(layer "F.SilkS")
-		(uuid "b8fd4cdb-04e9-42e9-a402-0252e6fb4ecf")
+		(uuid "a73bd017-00f5-40eb-99a2-33d7c76f78e2")
 		(effects
 			(font
-				(size 0.9 0.9)
-				(thickness 0.135)
+				(size 1.2 1)
+				(thickness 0.2)
 			)
 		)
 	)
-	(gr_text "PTT"
-		(at 77.3 19.3 0)
+	(gr_text "5V 3A"
+		(at 156.5 24.5 0)
 		(layer "F.SilkS")
-		(uuid "7b0bfe24-2e57-4ec0-bc1a-9c398b982bdf")
+		(uuid "de728500-aeb3-4106-bfe3-0682092040d5")
 		(effects
 			(font
-				(size 1.1 1.1)
-				(thickness 0.165)
+				(size 1.2 1)
+				(thickness 0.2)
 			)
 		)
 	)
 	(gr_text "KEY"
-		(at 94.5 19.3 0)
+		(at 94.95 19.7 0)
 		(layer "F.SilkS")
-		(uuid "30b3aca8-fa20-49f3-8a79-1cfe2aedde37")
+		(uuid "6bd3fdec-93c3-4f44-8264-89bd3b186a12")
 		(effects
 			(font
-				(size 1.1 1.1)
-				(thickness 0.165)
+				(size 1.3 1)
+				(thickness 0.2)
 			)
-		)
-	)
-	(gr_text "PC"
-		(at 135 16.9 0)
-		(layer "F.SilkS")
-		(uuid "a34a352d-707b-4d3a-9ccd-b186d53e1454")
-		(effects
-			(font
-				(size 1.1 1.1)
-				(thickness 0.165)
-			)
-		)
-	)
-	(gr_text "5V"
-		(at 153 16.9 0)
-		(layer "F.SilkS")
-		(uuid "5cfb3b99-67a0-4531-9bc5-7014c3380bc3")
-		(effects
-			(font
-				(size 1.1 1.1)
-				(thickness 0.165)
-			)
-		)
-	)
-	(gr_text "H4 SPARE DATA"
-		(at 86.6 40.7 0)
-		(layer "B.SilkS")
-		(uuid "e2365d80-84b1-4aef-a73c-b9c0ff0b26cd")
-		(effects
-			(font
-				(size 0.9 0.7)
-				(thickness 0.135)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "TIP DOT, RING DASH"
-		(at 103 28.6 0)
-		(layer "B.SilkS")
-		(uuid "5d54fe29-0061-40c1-b46a-1689a4a0f9e7")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "PC ALONE: USB-C PORT 5V 3A"
-		(at 133 40.8 0)
-		(layer "B.SilkS")
-		(uuid "43f6be67-fb30-4d5a-872f-cc8c63226dbf")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "MAIN BOARD OR DISPLAY"
-		(at 153.9 35.2 0)
-		(layer "B.SilkS")
-		(uuid "17fd27eb-d3de-4f61-9a99-a230f474d539")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "5V: J101, J102 ONLY."
-		(at 154.2 32.6 0)
-		(layer "B.SilkS")
-		(uuid "b60942c3-92f9-4146-9b14-26c6a4c20145")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "NO PC OR CHARGER ON"
-		(at 154.2 33.9 0)
-		(layer "B.SilkS")
-		(uuid "b723bb6c-c9f6-4430-a1c9-7d2b10fd13c0")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
-			)
-			(justify mirror)
 		)
 	)
 	(gr_text "3V3"
-		(at 73 34.9 90)
+		(at 73 33.45 0)
 		(layer "B.SilkS")
-		(uuid "752bc321-b415-43b2-b23e-6d28eb84d656")
+		(uuid "4b534346-728c-4f8b-9c91-4ca5d1e65bab")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.65)
+				(thickness 0.15)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "PTT"
-		(at 75.5 34.9 90)
+		(at 75.5 33.45 0)
 		(layer "B.SilkS")
-		(uuid "d63a4ffd-b16d-4c9a-a56b-943f8e13523d")
+		(uuid "a56c9804-abde-4e85-b818-52a4da4831a3")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.65)
+				(thickness 0.15)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "DOT"
-		(at 78 34.9 90)
+		(at 78 33.45 0)
 		(layer "B.SilkS")
-		(uuid "27b92016-68b3-4adb-8110-034017228b6c")
+		(uuid "69d822f4-b384-42b8-9247-8a328ba0dd14")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.65)
+				(thickness 0.15)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "DASH"
-		(at 80.5 34.9 90)
+		(at 80.5 33.45 0)
 		(layer "B.SilkS")
-		(uuid "472b1b13-433f-4074-ba31-ae6cdabe8152")
+		(uuid "37424d1f-0346-4fe6-a89e-6066b3934919")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 0.65)
+				(thickness 0.15)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "GND"
-		(at 83 34.9 90)
+		(at 83 33.45 0)
 		(layer "B.SilkS")
-		(uuid "84fd580f-aec6-412f-8110-61d6e2e99c04")
+		(uuid "9f894990-a32e-4ba9-964d-02e342c62abf")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "H5 PANEL 5V"
-		(at 75.2 40.7 0)
-		(layer "B.SilkS")
-		(uuid "e6c61e14-0aac-4c88-babe-6f15353aef4a")
-		(effects
-			(font
-				(size 0.9 0.9)
-				(thickness 0.135)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "H11 TO P4"
-		(at 87.8 31.75 0)
-		(layer "B.SilkS")
-		(uuid "0250d750-4d44-490a-b57a-fcc80cbaa778")
-		(effects
-			(font
-				(size 0.9 0.9)
-				(thickness 0.135)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "H3 DISPLAY"
-		(at 98.4 40.7 0)
-		(layer "B.SilkS")
-		(uuid "3685086a-f615-46c1-b5ea-debb353b26cd")
-		(effects
-			(font
-				(size 0.9 0.9)
-				(thickness 0.135)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "H2 MAIN DATA"
-		(at 112.4 31 0)
-		(layer "B.SilkS")
-		(uuid "99ccaa1c-890a-4856-b9f1-53f9f3ea8cdc")
-		(effects
-			(font
-				(size 0.9 0.9)
-				(thickness 0.135)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "FIT R41+R42 OR U3+J102"
-		(at 118.2 26.9 0)
-		(layer "B.SilkS")
-		(uuid "5d9650dd-113d-40cd-a7af-0ca79e1ad0d9")
-		(effects
-			(font
-				(size 0.9 0.9)
-				(thickness 0.135)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "NEVER BOTH"
-		(at 118.2 28.3 0)
-		(layer "B.SilkS")
-		(uuid "bd9115ab-64dc-41db-a811-043f1ffd0011")
-		(effects
-			(font
-				(size 0.9 0.9)
-				(thickness 0.135)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "H1 MAIN 5V"
-		(at 143 31.9 0)
-		(layer "B.SilkS")
-		(uuid "73b2a26f-22bc-4eb6-9ce6-9fb7f5100557")
-		(effects
-			(font
-				(size 0.9 0.9)
-				(thickness 0.135)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "J107 PTT"
-		(at 86 23.6 0)
-		(layer "B.SilkS")
-		(uuid "42b386d4-00c0-44b1-8a00-79392d4a22ca")
-		(effects
-			(font
-				(size 1 1)
+				(size 1 0.65)
 				(thickness 0.15)
 			)
 			(justify mirror)
 		)
 	)
-	(gr_text "J108 KEY"
-		(at 103 23.6 0)
+	(gr_text "3V3 COMES FROM THE P4"
+		(at 76.9 34.82 0)
 		(layer "B.SilkS")
-		(uuid "95ef8d3d-4dff-40cc-a529-910f580f495f")
+		(uuid "7459ed0f-92a6-49c8-a77e-5a5f1d352200")
 		(effects
 			(font
-				(size 1 1)
+				(size 1 0.66)
 				(thickness 0.15)
 			)
 			(justify mirror)
 		)
 	)
-	(gr_text "JLCJLCJLCJLC"
-		(at 130 39.2 0)
+	(gr_text "RING = DASH"
+		(at 109 28.3 0)
 		(layer "B.SilkS")
-		(uuid "6f3a5765-5351-45e1-bf37-c3c321933bb6")
+		(uuid "b5b0886c-90a3-4167-98bc-c39866abb047")
 		(effects
 			(font
-				(size 1 1)
+				(size 1 0.68)
 				(thickness 0.15)
 			)
 			(justify mirror)
 		)
 	)
-	(gr_text "J101 PC"
-		(at 135.6 25.6 0)
+	(gr_text "5V"
+		(at 72.55 40 0)
 		(layer "B.SilkS")
-		(uuid "741db0b1-9e6a-4a30-bb8a-2ebab11f3b4c")
+		(uuid "fb89e3ce-6ebc-466d-8c2d-66b1a2126d8d")
 		(effects
 			(font
-				(size 1 1)
+				(size 1 0.7)
 				(thickness 0.15)
 			)
 			(justify mirror)
 		)
 	)
-	(gr_text "J102 5V"
-		(at 153 26.9 0)
+	(gr_text "GND"
+		(at 75.05 40 0)
 		(layer "B.SilkS")
-		(uuid "04ce4669-a2d4-4183-b35d-8fd2f4dc8b59")
+		(uuid "ffc10055-ac8e-4e41-bae0-c9551d331266")
 		(effects
 			(font
-				(size 1 1)
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "-"
+		(at 81 40 0)
+		(layer "B.SilkS")
+		(uuid "adff1c68-9539-44cb-be6f-679533438f8b")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "D-"
+		(at 83.5 40 0)
+		(layer "B.SilkS")
+		(uuid "e74b2491-d295-472b-a444-cc4b7bd59ec5")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "D+"
+		(at 86 40 0)
+		(layer "B.SilkS")
+		(uuid "e80fa60b-b682-42d5-a62f-75490406645b")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "GND"
+		(at 88.5 40 0)
+		(layer "B.SilkS")
+		(uuid "7223a20b-e93c-4bb2-a1f7-6887fa1f2eb6")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "5V"
+		(at 94.5 40 0)
+		(layer "B.SilkS")
+		(uuid "e35da026-9ce9-4088-93ac-51764124f8e7")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "D-"
+		(at 97 40 0)
+		(layer "B.SilkS")
+		(uuid "b756ed07-daf8-403c-920d-4343b7e84fa3")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "D+"
+		(at 99.5 40 0)
+		(layer "B.SilkS")
+		(uuid "9b6eab43-ec8d-412d-8751-12d6a37e23ea")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "GND"
+		(at 102 40 0)
+		(layer "B.SilkS")
+		(uuid "570532d7-02fa-4f47-980f-4ea57156fe39")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "GND"
+		(at 108 35.2 0)
+		(layer "B.SilkS")
+		(uuid "f9fb0070-608b-471e-8017-e20170ebc8f7")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "D+"
+		(at 110.5 35.2 0)
+		(layer "B.SilkS")
+		(uuid "9ee42741-edbb-4116-b43f-fa696f24b313")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "D-"
+		(at 113 35.2 0)
+		(layer "B.SilkS")
+		(uuid "a490e36c-e4d5-436f-94b4-ff0ec687277a")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "-"
+		(at 115.5 35.2 0)
+		(layer "B.SilkS")
+		(uuid "719865b9-25da-4cb5-a8ee-b6d4abbc0280")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "D+"
+		(at 145.4 23 0)
+		(layer "B.SilkS")
+		(uuid "78e491cc-2c8d-456c-8dc9-ce297e83ce18")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "D-"
+		(at 145.4 25.5 0)
+		(layer "B.SilkS")
+		(uuid "27b6f865-27b9-480a-8dcf-9c139054a7aa")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "5V"
+		(at 145.4 28 0)
+		(layer "B.SilkS")
+		(uuid "9f1fe73f-eaa5-45ca-be42-1c41183ecd2f")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "GND"
+		(at 145.8 20.5 0)
+		(layer "B.SilkS")
+		(uuid "fe463b8b-b35b-4533-bd81-e08a375e3981")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "DATA ONLY, NO 5V"
+		(at 84.75 41.325 0)
+		(layer "B.SilkS")
+		(uuid "d811ef82-a09e-4921-87f8-0956f245a4a6")
+		(effects
+			(font
+				(size 1 0.72)
 				(thickness 0.15)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "SIMPLE, REV 4S 2026-12"
-		(at 133 37.3 0)
+		(at 154.1 35.225 0)
 		(layer "B.SilkS")
-		(uuid "8e3114d3-f7f9-4853-b557-d503d4f2055c")
+		(uuid "51418dcb-cf36-4f86-b06e-1c253de95f31")
 		(effects
 			(font
-				(size 1.1 1.1)
-				(thickness 0.165)
+				(size 1 0.75)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "NEVER PLUG A PC OR CHARGER"
+		(at 128.6 36.075 0)
+		(layer "B.SilkS")
+		(uuid "22c0f1fa-e1a5-4cce-a3e9-68e0bc0a26fb")
+		(effects
+			(font
+				(size 1 0.76)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "BOARDS WITHOUT U3 AND 5V SOCKET."
+		(at 125.6 28.5 0)
+		(layer "B.SilkS")
+		(uuid "623a209c-65a8-46f5-830f-54c5979fe209")
+		(effects
+			(font
+				(size 1 0.78)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "H5"
+		(at 77.1 38.3 0)
+		(layer "B.SilkS")
+		(uuid "777bb829-a287-42ce-98b5-bf6915181961")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "H11"
+		(at 85.325 31.7 0)
+		(layer "B.SilkS")
+		(uuid "3c2f4296-6c4a-4ca0-95a5-97addfcd953c")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "H4"
+		(at 90.3 38.3 0)
+		(layer "B.SilkS")
+		(uuid "29fd4b04-c2e6-490f-98e0-f843bd3a4b6f")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "TIP = DOT"
+		(at 98 28.2 0)
+		(layer "B.SilkS")
+		(uuid "e2f72a82-f7ae-40a0-91a7-5c319fc89408")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "H3"
+		(at 104.1 38.3 0)
+		(layer "B.SilkS")
+		(uuid "18bf0d39-03de-4fd4-a7cc-d2682f279c25")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "H2"
+		(at 106 33.5 0)
+		(layer "B.SilkS")
+		(uuid "493d7d3c-02ed-48d3-8210-28a2774ae154")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "R41 + R42: LEAVE EMPTY. ONLY FOR"
+		(at 125.625 27.225 0)
+		(layer "B.SilkS")
+		(uuid "10c5d94e-6754-4fbd-beed-4b7a4ddffbde")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "INTO ARCI-SMT OR THE P4 BOARD."
+		(at 129.825 37.4 0)
+		(layer "B.SilkS")
+		(uuid "4515a156-e213-411c-8617-3c472c3505d6")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "H1"
+		(at 143.4 29.6 0)
+		(layer "B.SilkS")
+		(uuid "e45ddb2f-d128-4bc9-9fe8-266659f3a469")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.15)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "REAR CONNECTOR BOARD"
-		(at 133 35.3 0)
+		(at 154 31.65 0)
 		(layer "B.SilkS")
-		(uuid "65cda507-2403-4a9c-a358-a5c0d42e88ab")
+		(uuid "65edcb5f-82ca-47a8-8d69-597ed154672c")
 		(effects
 			(font
-				(size 1.3 1.3)
-				(thickness 0.195)
+				(size 1.2 0.8)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "CONNECT POWER ONLY"
+		(at 129.4 33.524999 0)
+		(layer "B.SilkS")
+		(uuid "69686885-b108-4d13-9e45-d5fa395fa2b3")
+		(effects
+			(font
+				(size 1 0.85)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "TO THE PC AND 5V SOCKETS."
+		(at 129.4 34.8 0)
+		(layer "B.SilkS")
+		(uuid "72fe7425-68ef-42e4-989e-dc79c398e3b8")
+		(effects
+			(font
+				(size 1 0.85)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "WITHOUT CHARGER: PC PORT MUST GIVE 5V 3A"
+		(at 139 41.425 0)
+		(layer "B.SilkS")
+		(uuid "1786e1af-bd43-46fa-9bf5-06384614b7dc")
+		(effects
+			(font
+				(size 1.1 0.85)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "CHARGER"
+		(at 153 18.95 0)
+		(layer "B.SilkS")
+		(uuid "dfe32ad4-c15f-4aad-8eb2-52f07b317570")
+		(effects
+			(font
+				(size 1.2 0.85)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SCREEN 5V"
+		(at 74.2 36.3 0)
+		(layer "B.SilkS")
+		(uuid "da5cecee-5f9e-4d85-9444-7f5a0f60c249")
+		(effects
+			(font
+				(size 1.2 0.95)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "P4 PINS: PTT + KEY"
+		(at 78.6 28.85 0)
+		(layer "B.SilkS")
+		(uuid "8322afde-8335-4e10-a539-49cbe59a410f")
+		(effects
+			(font
+				(size 1.2 0.95)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SPARE USB"
+		(at 85 36.3 0)
+		(layer "B.SilkS")
+		(uuid "1e98ab79-97bb-4d5e-82ee-c81fe5871462")
+		(effects
+			(font
+				(size 1.2 0.95)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "P4 BOARD USB-C"
+		(at 98.6 36.3 0)
+		(layer "B.SilkS")
+		(uuid "e191ede6-bca2-48f4-9394-981158c6f418")
+		(effects
+			(font
+				(size 1.2 0.95)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "ARCI-SMT J2: USB DATA"
+		(at 116 31.55 0)
+		(layer "B.SilkS")
+		(uuid "72cdb4ca-104d-4859-8f0f-0ffc74b91828")
+		(effects
+			(font
+				(size 1.2 0.95)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "ARCI-SMT J1:"
+		(at 152.6 27 0)
+		(layer "B.SilkS")
+		(uuid "e23477f6-3c7e-493d-bac3-e82d71c83326")
+		(effects
+			(font
+				(size 1.2 0.95)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "5V + USB"
+		(at 152.6 28.6 0)
+		(layer "B.SilkS")
+		(uuid "f5d3f5d1-6cfa-4bc3-8864-89a7dff51617")
+		(effects
+			(font
+				(size 1.2 0.95)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "JLCJLCJLCJLC"
+		(at 129.975 39.175 0)
+		(layer "B.SilkS")
+		(uuid "d93feaa1-d576-4217-9646-05b4c12f58a5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "5V 3A"
+		(at 153 17.3 0)
+		(layer "B.SilkS")
+		(uuid "848f4f61-aca2-4c1e-bca9-b5d83c896a38")
+		(effects
+			(font
+				(size 1.2 1)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "PC USB"
+		(at 135 18.7 0)
+		(layer "B.SilkS")
+		(uuid "c240af65-b872-4e30-a9f0-1618ce69bf78")
+		(effects
+			(font
+				(size 1.3 1.1)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "PTT"
+		(at 86 23.4 0)
+		(layer "B.SilkS")
+		(uuid "6e7f2261-39b7-4983-8152-a9b5e4ced5f6")
+		(effects
+			(font
+				(size 1.5 1.35)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "KEY"
+		(at 103 23.4 0)
+		(layer "B.SilkS")
+		(uuid "0bc6f1b5-0fb9-46e2-908f-bd2570241d74")
+		(effects
+			(font
+				(size 1.5 1.35)
+				(thickness 0.2)
 			)
 			(justify mirror)
 		)
