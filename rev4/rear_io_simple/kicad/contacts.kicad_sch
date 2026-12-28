@@ -8,7 +8,7 @@
 		(title "Rear connector board, simple: PTT and KEY")
 		(date "2026-12-28")
 		(rev "4S")
-		(comment 1 "Rev 4 DRAFT, NOT FOR ORDER. Simple version of rear_io.")
+		(comment 1 "Rev 4S, first prototype. Simple version of rear_io.")
 		(comment 2 "92.5 x 25 mm (27.1 with the USB tabs), 1.6 mm, 4 layers, all parts on top")
 	)
 	(lib_symbols
@@ -5670,7 +5670,7 @@
 			)
 		)
 	)
-	(text "Notes\n1. H11 is named by function. The pins at the display end are chosen with its firmware.\n2. H11 pin 1 (3.3 V) comes FROM the display. It only feeds R35. Never put 5 V on it.\n    R37 and R39 stay EMPTY in both lists. Fitted, they would join the three lines when the\n    3.3 V wire is open: a closed DASH would then give PTT.\n3. The display firmware must turn on its own pull-ups (about 45k) for PTT, DOT and DASH.\n4. Closed = less than 0.1 V. Open again: PTT 0.07 ms, DOT and DASH 0.7 ms.\n    The firmware still needs its 5 ms contact filter.\n5. 1 nF, 1k and 10 nF keep transmitter signals on the leads out of the display.\n6. PTT: the ring is left open, so mono and stereo plugs work.\n7. KEY: a mono plug joins ring and sleeve, so DASH is closed all the time. In straight key mode the\n    firmware must ignore DASH.\n8. Display off: the lines get no voltage from this board."
+	(text "Notes\n1. H11 is named by function. The pins at the display end are chosen with its firmware.\n2. H11 pin 1 (3.3 V) comes FROM the display. It only feeds R35. Never put 5 V on it.\n    R37 and R39 stay EMPTY in both lists. Fitted, they would join the three lines when the\n    3.3 V wire is open: a closed DASH would then give PTT.\n3. The display firmware must turn on its own pull-ups (about 45k) for PTT, DOT and DASH.\n4. Closed = less than 0.1 V. Open again: PTT 0.07 ms, DOT and DASH 0.7 ms.\n    The firmware still needs its 5 ms contact filter.\n5. 1 nF, 1k and 10 nF keep short spikes and radio noise on the leads out of the display.\n6. PTT: the ring is left open, so mono and stereo plugs work.\n7. KEY: a mono plug joins ring and sleeve, so DASH is closed all the time. In straight key mode the\n    firmware must ignore DASH.\n8. Display off: the lines get no voltage from this board."
 		(exclude_from_sim no)
 		(at 177.8 121.92 0)
 		(effects

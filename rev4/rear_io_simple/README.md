@@ -3,7 +3,7 @@
 ![Top](pictures/board_rear_simple_top.png)
 ![3D view](pictures/board_rear_simple_3d.png)
 
-**Draft of 28 Dec 2026, not for order. Nobody has built or powered it.** All numbers here are from data sheets and calculation, nothing is measured.
+**Rev 4S, released for a first prototype on 29 Dec 2026. Nobody has built or powered it.** All numbers here are from data sheets and calculation, nothing is measured.
 
 This is a cheaper version of the [rear board](../rear_io). It is for a console where the display board (Waveshare ESP32-P4) talks to the radio itself over the network, so there is no RRC-1258 box inside. The PC cable carries the data, and a second USB-C socket takes a 5 V supply. With the PC cable alone it also works. A cheaper version without the second socket uses the same bare board. The board is 92.5 x 25 x 1.6 mm with 4 layers. Two tabs under the USB-C sockets stick out 2.1 mm more, so it is 27.1 mm deep there. The big board is 150 x 25 mm.
 
@@ -44,16 +44,16 @@ H11 pin 1 only feeds the pull-up resistor of PTT (R35). Never put 5 V on it. An 
 
 So, by calculation, no single open wire gives PTT or keying. If the pull-ups in the display are off, an open wire can read as anything.
 
-**Condition for the first use with a transmitter.** At every start the display firmware must do this, in this order:
+**Condition for the first use with a real station.** A false PTT or key on this board keys the **remote** transmitter. So at every start the display firmware must do this, in this order:
 
 1. Turn on the pull-ups for PTT, DOT and DASH.
 2. Wait at least 5 ms, so the lines can settle. By calculation they need less than 1 ms.
 3. See PTT, DOT and DASH open for 50 ms without a break. If one closes, start the 50 ms again.
-4. Only then allow the radio to transmit.
+4. Only then pass PTT and keying on to the remote station.
 
 The same goes after the pull-ups were off for any reason. With a mono plug in KEY, DASH never opens. So the firmware needs a setting for a straight key: then it ignores DASH and waits only for PTT and DOT.
 
-Timing: a line is low about 0.015 ms after a contact closes. After it opens, PTT is high again in 0.07 ms, DOT and DASH in 0.7 ms (45k and 11 nF). That is well inside the 5 ms contact filter that the firmware needs anyway. The radio-frequency filter (1k and 10 nF) is unchanged: 41 dB at 1.8 MHz and 59 dB at 14 MHz in theory. But DOT and DASH now have only 0.07 mA through the contact. Dirty contacts, or a strong transmitter signal on the key lead, can disturb them more easily than PTT.
+Timing: a line is low about 0.015 ms after a contact closes. After it opens, PTT is high again in 0.07 ms, DOT and DASH in 0.7 ms (45k and 11 nF). That is well inside the 5 ms contact filter that the firmware needs anyway. The filter (1k and 10 nF) is unchanged: 41 dB at 1.8 MHz and 59 dB at 14 MHz in theory. It keeps short spikes and radio noise on the leads out of the display. No radio transmitter stands near this unit: it is only the operator's end of a remote station. DOT and DASH now have only 0.07 mA through the contact, so dirty contacts can disturb them more easily than PTT.
 
 ## Power: read this before you connect it
 
@@ -209,7 +209,7 @@ Two layers would make the bare board cheaper, but the USB lines and the 5 V area
 
 - `kicad`: project. `pdf`: schematic, copper layers, assembly drawing. `pictures`: both sides, 3D view, one picture for each copper layer.
 - `step`: `rear_io_simple.step` is the normal version, `rear_io_simple_all_parts.step` also has the parts that stay empty. Not in git: they contain part models from others.
-- `fab/DRAFT_NOT_FOR_ORDER`: gerbers, both pairs of lists, hand-solder list, preview list. Do not upload them before the board is released.
+- `fab`: gerbers, parts and placement lists for JLCPCB, hand-solder list, preview list. Start with `ORDER_NOTES.txt`. `fab/option_one_cable`: the lists for the version without the 5V socket. `pictures/part_directions.png` shows how the parts must look in the JLCPCB preview.
 
 ## Checked, and not checked
 
@@ -218,9 +218,9 @@ Checked in the files: ERC and DRC in KiCad 10 with 0 errors and 0 warnings, sche
 Not checked:
 
 - No real board, current, temperature or USB signal has been tested.
-- **Condition for release: the angle of U2, U12 and U13 in the placement preview.** It is not known if the angle in the factory lists is right for this part. Seen with the rear edge at the top, pin 1 must be at the **bottom left** for U2 and U12 and at the **top left** for U13, at the white triangle. If one is turned by half a turn, U2 nearly shorts the 5 V of the PC port, U12 gives PTT all the time, and U13 gives DOT and DASH all the time. Look at the other parts too.
-- **Condition for release: the polarity of C3 and C5 in the same preview.** The angle in the lists is not confirmed for them either. Seen with the rear edge at the top, C3 must have **plus at the top** (black bar at the bottom) and C5 **plus at the left** (black bar at the right), at the white + on the board. The wrong way round they can fail, get hot or burst. With `ONE_CABLE` both stay empty.
+- **Before you pay: the angle of U2, U12 and U13 in the placement preview.** It is not known if the angle in the factory lists is right for this part. Seen with the rear edge at the top, pin 1 must be at the **bottom left** for U2 and U12 and at the **top left** for U13, at the white triangle. If one is turned by half a turn, U2 nearly shorts the 5 V of the PC port, U12 gives PTT all the time, and U13 gives DOT and DASH all the time. Look at the other parts too.
+- **Before you pay: the polarity of C3 and C5 in the same preview.** The angle in the lists is not confirmed for them either. Seen with the rear edge at the top, C3 must have **plus at the top** (black bar at the bottom) and C5 **plus at the left** (black bar at the right), at the white + on the board. The wrong way round they can fail, get hot or burst. With `ONE_CABLE` both stay empty.
 - **The shell legs of J101 and J102.** They go through the board and there is no solder paste for them in the files. The order note asks the factory to solder them. Look at all four legs of each socket when the boards arrive, and solder them by hand if needed. Without them, only the small contacts hold the socket.
-- **The firmware rule for PTT, DOT and DASH** (see Sockets) must be built and tested before the first use with a transmitter.
-- The new crystal Y1 is good enough by calculation (67 ppm, 500 allowed), but the CH334R data sheet does not say which load it wants.
+- **The firmware rule for PTT, DOT and DASH** (see Sockets) must be built and tested before the first use with a real station: a false PTT or key here keys the remote transmitter.
+- The new crystal Y1 (12 MHz, made for a 20 pF load) is good enough by calculation, not measured. The CH334R data sheet (V2.91, page 26) says that XI and XO have about 16 pF each built in, and advises no capacitors outside. That is right on this board. The two in series, with about 2 pF of tracks and pins, give a load of about 10 pF, so the crystal runs a little fast: about 70 ppm. The crystal data sheet does not give its inner (motional) capacitance, so 4 fF is assumed. With 6 fF and no track capacitance it is about 190 ppm. The crystal's own tolerance adds 30 ppm. USB allows 500 ppm.
 - The jack C4991936 had only 61 pieces in stock on 28 Dec 2026.

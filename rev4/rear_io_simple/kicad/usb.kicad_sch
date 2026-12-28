@@ -8,7 +8,7 @@
 		(title "Rear connector board, simple: USB")
 		(date "2026-12-28")
 		(rev "4S")
-		(comment 1 "Rev 4 DRAFT, NOT FOR ORDER. Simple version of rear_io.")
+		(comment 1 "Rev 4S, first prototype. Simple version of rear_io.")
 		(comment 2 "92.5 x 25 mm (27.1 with the USB tabs), 1.6 mm, 4 layers, all parts on top")
 	)
 	(lib_symbols

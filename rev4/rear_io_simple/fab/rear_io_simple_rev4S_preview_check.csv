@@ -1,7 +1,7 @@
 Part,In the JLC preview (rear edge at the top),How sure is the angle in the file
-U2,pin 1 BOTTOM LEFT (white triangle),"NOT KNOWN. RELEASE CONDITION: do not order before this is right. Half a turn nearly shorts the 5 V of the PC port"
-U12,pin 1 BOTTOM LEFT (white triangle),"NOT KNOWN. RELEASE CONDITION. Half a turn gives PTT all the time"
-U13,pin 1 TOP LEFT (white triangle),"NOT KNOWN. RELEASE CONDITION. Half a turn gives DOT and DASH all the time"
+U2,pin 1 BOTTOM LEFT (white triangle),"NOT KNOWN. CHECK: do not pay before this is right. Half a turn nearly shorts the 5 V of the PC port"
+U12,pin 1 BOTTOM LEFT (white triangle),"NOT KNOWN. CHECK BEFORE YOU PAY. Half a turn gives PTT all the time"
+U13,pin 1 TOP LEFT (white triangle),"NOT KNOWN. CHECK BEFORE YOU PAY. Half a turn gives DOT and DASH all the time"
 U1,pin 1 bottom left,same angle as on the big board
 U3,pin 1 bottom right. Empty in the ONE_CABLE lists,same angle as on the big board
 U4,pin 1 bottom left,"likely, same as on the big board"
@@ -10,8 +10,8 @@ U4,pin 1 bottom left,"likely, same as on the big board"
 D1,cathode bar at the left,look
 D2,cathode bar at the right. Empty in the ONE_CABLE lists,look
 Y1,long side level; half a turn does not matter,"new part number, same case: look"
-C3,PLUS at the top (black bar at the bottom). Empty in the ONE_CABLE lists,NOT KNOWN. RELEASE CONDITION: do not order before this is right
-C5,PLUS at the left (black bar at the right). Empty in the ONE_CABLE lists,NOT KNOWN. RELEASE CONDITION: do not order before this is right
+C3,PLUS at the top (black bar at the bottom). Empty in the ONE_CABLE lists,NOT KNOWN. CHECK: do not pay before this is right
+C5,PLUS at the left (black bar at the right). Empty in the ONE_CABLE lists,NOT KNOWN. CHECK: do not pay before this is right
 D3,cathode (minus) at the right. Empty in the ONE_CABLE lists,look
 "R41, R42","both EMPTY in the normal lists, both fitted in the ONE_CABLE lists",never together with U3 and J102
 "R37, R39","must stay empty, they are not in the lists","never fitted: with them a broken 3.3 V wire can give PTT"
