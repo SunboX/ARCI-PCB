@@ -10,6 +10,14 @@ Collect changes here. They are not worth a new board on their own.
 - [ ] **Status light.** Make the track from J14 pin 2 (GPIO8) to J7 pin 4 on the board. Today it is a wire, see [rev4/KeyL/MAIN_BOARD_WIRE.md](rev4/KeyL/MAIN_BOARD_WIRE.md).
 - [ ] **D4.** Check the direction of the status LED: the footprint and the ordered part agree only if D4 is fitted turned 180 degrees.
 - [ ] **J11 names.** The net names `UART1 RX` and `UART1 TX` at J11 are swapped compared with the firmware. Correct the names, not the pins.
+- [ ] **Protection against wrong connections (J3, J11, J13).** Noted 28 Dec 2026, after a VFO encoder (Nidec RMS20-250-201-1) got warm on J3, probably from a wrong pin order in the plug. Today these connectors go straight to the ESP32-S3 and the 3.3 V supply, with no part in between. The Molex KK housings only stop a plug from being turned around, not a plug that is wired wrongly. Ideas, values to be checked:
+  - **J3 supply:** feed 3.3 V to the connector through a current-limited switch (about 50 mA; the encoder uses 15 mA at most). A normal resettable fuse is slow and may not save the encoder. A series diode is no answer: it lowers the voltage, and it does not help if plus and minus are swapped in the plug.
+  - **J3 pin order:** consider 5 pins, `GND - A - 3.3 V - B - GND`. If the order is reversed, only A and B are swapped, and the knob just turns the other way.
+  - **J3 signals:** a series resistor and ESD protection on A and B.
+  - **UARTs, J11 (radio) and J13 (display):** a series resistor on each RX and TX (330 ohm to 1 kohm is no problem at 57600 baud), and clamping to 3.3 V and GND. This is for two outputs connected together, 5 V signals, and a board without power being fed through its signal pins. Decide if it must also survive RS-232 levels: the radio side uses an RS-232 adapter, so that mistake is possible.
+  - **Print on the board:** signal name at every pin (for example `GND`, `3V3`, `A`, `B`, `RX IN`, `TX OUT`) and a clear pin 1 mark. This costs nothing and prevents most mistakes.
+  - Check the other plugs that carry 3.3 V (J5, J7, J8 and others) and the ARCI-P4 board for the same problem.
+- [ ] **README pin tables.** J3, J11 and J13 were corrected from the ARCI-SMT layout on 28 Dec 2026. The other tables come from an older schematic and J4 and J5 do not match the layout: check all of them before anybody wires from them.
 
 # To do later: firmware for the Rev 4 boards (ARCI repository)
 

@@ -64,12 +64,14 @@ Power:
 
 ### J3 - VFO Encoder
 
-| Pin | Net |
-| --- | --- |
-| 1 | NC/unnamed |
-| 2 | NC/unnamed |
-| 3 | NC/unnamed |
-| 4 | NC/unnamed |
+From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: pin 4 is next to the printed `J3`, pin 1 is at the J16 end. Wire colours are those of the Nidec RMS20-250-201-1. No protection on the board: check the plug before you connect it.
+
+| Pin | Signal | ESP32-S3 | Encoder wire |
+| --- | --- | --- | --- |
+| 1 | +3.3V | - | red |
+| 2 | VFO Enc A | GPIO2 | white |
+| 3 | VFO Enc B | GPIO1 | brown |
+| 4 | GND | - | black |
 
 ### J4 - Encoder Connector
 
@@ -164,11 +166,13 @@ Power:
 
 ### J11 - UART1 (Radio)
 
-| Pin | Net |
-| --- | --- |
-| 1 | UART1 TX |
-| 2 | UART1 RX |
-| 3 | GND |
+From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: pin 3 is next to the printed `J11`. 3.3 V signals, never connect RS-232 to them. The net names in the board file are swapped, the names here are those of the firmware.
+
+| Pin | Signal | ESP32-S3 |
+| --- | --- | --- |
+| 1 | GND | - |
+| 2 | UART1 TX (output) | GPIO17 |
+| 3 | UART1 RX (input) | GPIO18 |
 
 ### J12 - Conn_01x05
 
@@ -182,11 +186,13 @@ Power:
 
 ### J13 - UART2 (Display)
 
-| Pin | Net |
-| --- | --- |
-| 1 | UART2 TX |
-| 2 | UART2 RX |
-| 3 | GND |
+From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: pin 1 is next to the printed `J13`. 3.3 V signals, never connect RS-232 to them.
+
+| Pin | Signal | ESP32-S3 |
+| --- | --- | --- |
+| 1 | GND | - |
+| 2 | UART2 RX (input) | GPIO11 |
+| 3 | UART2 TX (output) | GPIO12 |
 
 ### J14 - Conn_01x06
 
