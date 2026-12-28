@@ -31,7 +31,7 @@ Noted 27 Dec 2026. The owner decided: no firmware changes now. Ask before you ma
 The owner has agreed to remove the maker's 3D models of the keys. Not done yet.
 
 - [ ] Remove `ARCI/Library.pretty/TL1105SPF160Q.step` and `TL3301SPF260QG.step`. Both are public today.
-- [ ] Remove `TL3301SPFxxxxG.stp` from `rev4/KeyL` and `rev4/KeyR`. Check `EC11EBB24C03.stp` in `rev4/encoders_V30` too: it looks like a maker's file.
+- [ ] Remove `TL3301SPFxxxxG.stp` from `rev4/KeyL` and `rev4/KeyR`. Check `EC11EBB24C03.stp` in `rev4/encoders_V30` and `rev4/encoders_V37` too: it looks like a maker's file.
 - [ ] Put own simple models in their place. The owner has remade the key switches somewhere, probably in the Fusion project: find them first. Then correct the model links in the footprints and the boards. `SW_TL3301SPF260QG_With_button.kicad_mod` has a link to a file on drive D.
 - [ ] Export the 3D models that contain them again: `rev4/*/step`, `docs/arci-smt.step`, `docs/arci-smt.glb`, and `rev4/cad/step/4_boards` in ARCI-Enclosure.
 - [ ] The rev4 branches are not pushed: clean their history as well. For the old public history on `master`, ask the owner first.

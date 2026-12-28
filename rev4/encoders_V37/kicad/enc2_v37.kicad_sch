@@ -1,0 +1,1745 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "ea9b115f-a63b-5713-a228-df423549837a")
+	(paper "A3")
+	(title_block (title "Encoder board V37, 2 dual encoders, 37 mm apart") (rev "A") (comment 1 "Heights 40 / 3 mm in the case. Replaces the three-encoder board V30"))
+	(lib_symbols (symbol "enc3:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "enc3:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "enc3:Conn_02x05_Odd_Even"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 1.27 7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x05_Odd_Even"
+			(at 1.27 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_2x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_02x05_Odd_Even_1_1"
+			(rectangle
+				(start -1.27 6.35)
+				(end 3.81 -6.35)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 5.207)
+				(end 2.54 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 2.667)
+				(end 2.54 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 0.127)
+				(end 2.54 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 -2.413)
+				(end 2.54 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 -4.953)
+				(end 2.54 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 5.08 180)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 3.81)
+				(name "Pin_8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -5.08 180)
+				(length 3.81)
+				(name "Pin_10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "enc3:Conn_02x03_Odd_Even"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 1.27 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x03_Odd_Even"
+			(at 1.27 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_2x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_02x03_Odd_Even_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 3.81 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 2.667)
+				(end 2.54 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 0.127)
+				(end 2.54 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 -2.413)
+				(end 2.54 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "enc3:MountingHole_Pad"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 0 4.445 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*Pad*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MountingHole_Pad_0_1"
+			(circle
+				(center 0 1.27)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "MountingHole_Pad_1_1"
+			(pin input line
+				(at 0 -2.54 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "enc3:GND"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "GND_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "enc3:+3.3V"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "+3.3V_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+3.3V_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "enc3:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "enc3:EC11EBB24C03"
+	(pin_names (offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "ENC" (at 5.08 5.08 0) (effects (font (size 1.27 1.27)) (justify left)))
+	(property "Value" "EC11EBB24C03" (at 5.08 -15.24 0) (effects (font (size 1.27 1.27)) (justify left)))
+	(property "Footprint" "Connector_enc3:EC11EBB24C03" (at 5.08 -17.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+	(property "Datasheet" "https://tech.alpsalpine.com/e/products/detail/EC11EBB24C03/" (at 5.08 -20.32 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+	(property "Description" "Double rotary encoder with push switch, two shafts, 15 pulses, through hole" (at 5.08 -22.86 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+	(symbol "EC11EBB24C03_0_1"
+		(rectangle (start 5.08 2.54) (end 20.32 -12.7) (stroke (width 0.254) (type default)) (fill (type background)))
+		(circle (center 12.7 -5.08) (radius 2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+		(circle (center 12.7 -5.08) (radius 1.27) (stroke (width 0.254) (type default)) (fill (type none)))
+	)
+	(symbol "EC11EBB24C03_1_1"
+		(pin passive line (at 0 0 0) (length 5.08) (name "A1" (effects (font (size 1.27 1.27)))) (number "A1" (effects (font (size 1.27 1.27)))))
+		(pin passive line (at 0 -2.54 0) (length 5.08) (name "A2" (effects (font (size 1.27 1.27)))) (number "A2" (effects (font (size 1.27 1.27)))))
+		(pin passive line (at 0 -5.08 0) (length 5.08) (name "B1" (effects (font (size 1.27 1.27)))) (number "B1" (effects (font (size 1.27 1.27)))))
+		(pin passive line (at 0 -7.62 0) (length 5.08) (name "B2" (effects (font (size 1.27 1.27)))) (number "B2" (effects (font (size 1.27 1.27)))))
+		(pin passive line (at 0 -10.16 0) (length 5.08) (name "C1" (effects (font (size 1.27 1.27)))) (number "C1" (effects (font (size 1.27 1.27)))))
+		(pin passive line (at 25.4 0 180) (length 5.08) (name "C2" (effects (font (size 1.27 1.27)))) (number "C2" (effects (font (size 1.27 1.27)))))
+		(pin passive line (at 25.4 -2.54 180) (length 5.08) (name "SW" (effects (font (size 1.27 1.27)))) (number "D1" (effects (font (size 1.27 1.27)))))
+		(pin passive line (at 25.4 -5.08 180) (length 5.08) (name "SW" (effects (font (size 1.27 1.27)))) (number "E1" (effects (font (size 1.27 1.27)))))
+		(pin passive line (at 25.4 -7.62 180) (length 5.08) (name "TAB" (effects (font (size 1.27 1.27)))) (number "MH1" (effects (font (size 1.27 1.27)))))
+		(pin passive line (at 25.4 -10.16 180) (length 5.08) (name "TAB" (effects (font (size 1.27 1.27)))) (number "MH2" (effects (font (size 1.27 1.27)))))
+	)
+	(embedded_fonts no)
+))
+	(text "PLACE 1 (case Z = 40 mm), knob FILTER / MULTI\nENC2: inner shaft and push = SHIFT, ring = WIDTH" (exclude_from_sim no) (at 12.7 20.32 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "edfbd52e-0cf2-50f1-a729-bd8a06866cbe"))
+	(symbol (lib_id "enc3:EC11EBB24C03") (at 58.42 38.1 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fec4dc95-d4a2-58f8-9dec-bd0b91f2d491") (property "Reference" "U1" (at 63.5 33.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "EC11EBB24C03" (at 63.5 53.34 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:EC11EBB24C03" (at 58.42 38.1 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "https://tech.alpsalpine.com/e/products/detail/EC11EBB24C03/" (at 58.42 38.1 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Double rotary encoder with push switch, two shafts, 15 pulses, through hole" (at 58.42 38.1 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "EC11EBB24C03" (at 58.42 38.1 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C470790" (at 58.42 38.1 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "A1" (uuid "8f9b0c30-76d8-5f10-9b9f-ed589982a971")) (pin "A2" (uuid "81080f75-961e-58a0-8584-78643db6c59c")) (pin "B1" (uuid "1c86b3b1-9136-5080-b514-f44603227e15")) (pin "B2" (uuid "ff106082-e4ad-5ed7-a8d9-a7e1ebbf8f3f")) (pin "C1" (uuid "604ea564-158d-5d34-8f32-5dd3fa3a7089")) (pin "C2" (uuid "43d2cd2d-bf96-5e8b-8f4f-bba4aeafab6b")) (pin "D1" (uuid "42b1536c-128f-5b8e-b638-3cf553ba2557")) (pin "E1" (uuid "b4c87efd-8612-55ff-8704-c7abe167ea5e")) (pin "MH1" (uuid "b6de7624-fe21-5b28-be3b-6c74296e94a7")) (pin "MH2" (uuid "8054ea94-d97c-531e-a204-896132dcaa27")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "U1") (unit 1)))))
+	(wire (pts (xy 58.42 38.1) (xy 53.34 38.1)) (stroke (width 0) (type default)) (uuid "a1d9ea04-49da-5331-ba3b-4a76888c3a84"))
+	(label "K_ENC2_A1" (at 53.34 38.1 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "94af0623-70b4-55df-bad1-c14c40fdafb4"))
+	(wire (pts (xy 58.42 40.64) (xy 53.34 40.64)) (stroke (width 0) (type default)) (uuid "b905d70a-5a7f-5bad-993b-f9eca42b2190"))
+	(label "K_ENC2_A2" (at 53.34 40.64 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "54818bbb-cc62-5ba5-9c1f-c0d64469daa2"))
+	(wire (pts (xy 58.42 43.18) (xy 53.34 43.18)) (stroke (width 0) (type default)) (uuid "8b7c0cf7-f948-5528-a071-adc1ea9ac737"))
+	(label "K_ENC2_B1" (at 53.34 43.18 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "bb4c50b3-c9d4-5894-8d36-e1eaf2280c21"))
+	(wire (pts (xy 58.42 45.72) (xy 53.34 45.72)) (stroke (width 0) (type default)) (uuid "f59e5d50-7b6d-5d26-80ee-27f74a7a3ed9"))
+	(label "K_ENC2_B2" (at 53.34 45.72 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "75e1cab2-0009-5d14-ab49-70fe683643eb"))
+	(wire (pts (xy 58.42 48.26) (xy 55.88 48.26)) (stroke (width 0) (type default)) (uuid "30f59abd-1ba7-5384-b6a2-373f88337a5a"))
+	(wire (pts (xy 55.88 48.26) (xy 55.88 50.8)) (stroke (width 0) (type default)) (uuid "e6994e63-c2c1-5b47-8426-97aeb4d2f0f2"))
+	(symbol (lib_id "enc3:GND") (at 55.88 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "250a3df7-9145-5759-950b-bc4e4a5977a9") (property "Reference" "#PWR01" (at 55.88 50.8 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 55.88 54.61 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 55.88 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 55.88 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 55.88 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8395d85a-fc1f-5123-87d5-b71b1b39e85a")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR01") (unit 1)))))
+	(wire (pts (xy 83.82 40.64) (xy 88.9 40.64)) (stroke (width 0) (type default)) (uuid "deb0a9fa-8a52-5c7f-9189-a87e7ec5d9b0"))
+	(label "K_ENC2_D1" (at 88.9 40.64 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9e148055-8e6c-51a3-90d8-010183d7a03a"))
+	(wire (pts (xy 83.82 38.1) (xy 86.36 38.1)) (stroke (width 0) (type default)) (uuid "100a5157-97e9-5981-a4dc-e3dd661a6b71"))
+	(wire (pts (xy 86.36 38.1) (xy 86.36 35.56)) (stroke (width 0) (type default)) (uuid "37fe01ee-9edc-5d53-a3f4-77deb65cf588"))
+	(wire (pts (xy 86.36 35.56) (xy 114.3 35.56)) (stroke (width 0) (type default)) (uuid "16ef4f96-650b-56a6-b532-a128c371817f"))
+	(wire (pts (xy 83.82 43.18) (xy 114.3 43.18)) (stroke (width 0) (type default)) (uuid "5d615ab5-fc08-5537-a540-f8bba49fe6cd"))
+	(junction (at 114.3 43.18) (diameter 0) (color 0 0 0 0) (uuid "5fd6dc60-dfab-5365-ba1b-118fc7b94f04"))
+	(wire (pts (xy 83.82 45.72) (xy 114.3 45.72)) (stroke (width 0) (type default)) (uuid "dd87c655-2738-5722-a6f9-5747887f12c9"))
+	(junction (at 114.3 45.72) (diameter 0) (color 0 0 0 0) (uuid "2b771f4d-7e0d-5788-a16b-f86db94edc84"))
+	(wire (pts (xy 83.82 48.26) (xy 114.3 48.26)) (stroke (width 0) (type default)) (uuid "751c1044-f300-5da4-95ac-96fb717a83f6"))
+	(wire (pts (xy 114.3 35.56) (xy 114.3 43.18)) (stroke (width 0) (type default)) (uuid "176c0267-509c-5e92-8e85-6b2832df7f78"))
+	(wire (pts (xy 114.3 43.18) (xy 114.3 45.72)) (stroke (width 0) (type default)) (uuid "d9e75f72-1e90-5f56-8b17-698358edef3e"))
+	(wire (pts (xy 114.3 45.72) (xy 114.3 48.26)) (stroke (width 0) (type default)) (uuid "869aae9e-31d8-5cfc-8bc2-4f2a4a1f536d"))
+	(symbol (lib_id "enc3:GND") (at 114.3 48.26 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1a40c620-75a7-59ca-ac06-86521e9de284") (property "Reference" "#PWR02" (at 114.3 48.26 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 114.3 52.07 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 114.3 48.26 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 114.3 48.26 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 114.3 48.26 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "15265d0a-4602-5a33-858e-ca906c16de40")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR02") (unit 1)))))
+	(label "K_ENC2_A1" (at 33.02 76.2 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "9ee1f08f-1ca2-5e26-9f05-b02b6a0d4d30"))
+	(wire (pts (xy 33.02 76.2) (xy 38.1 76.2)) (stroke (width 0) (type default)) (uuid "f26ac2cf-5702-5b59-8e79-84c35ec728e2"))
+	(wire (pts (xy 38.1 76.2) (xy 41.91 76.2)) (stroke (width 0) (type default)) (uuid "dadb2e8f-1854-5e59-ace2-420e335fe42f"))
+	(junction (at 38.1 76.2) (diameter 0) (color 0 0 0 0) (uuid "8f9afe8c-ad2e-5bfd-b497-0bf1e940a692"))
+	(symbol (lib_id "enc3:R") (at 38.1 72.39 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8b15f7f9-5c2e-5431-8ed5-be4c38bdc494") (property "Reference" "R101" (at 40.64 71.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.2k" (at 40.64 73.66 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 38.1 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 38.1 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 38.1 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF2201T5E" (at 38.1 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C4190" (at 38.1 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e6bec795-638a-50ec-abe1-a84529b97252")) (pin "2" (uuid "633f52aa-fdc7-5ccb-a576-e7b5255d95d9")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R101") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 38.1 68.58 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bcdbf56d-5cbd-5372-9fc1-89c796736079") (property "Reference" "#PWR03" (at 38.1 68.58 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 38.1 64.77 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 38.1 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 38.1 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 38.1 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1dce6e25-6b04-5ff7-a40b-9c0609513ad8")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR03") (unit 1)))))
+	(symbol (lib_id "enc3:R") (at 45.72 76.2 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "78f5fa3e-0cec-5479-b5bf-d23875a15354") (property "Reference" "R111" (at 43.18 78.74 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1k" (at 43.18 81.28 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 45.72 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 45.72 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 45.72 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF1001T5E" (at 45.72 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C21190" (at 45.72 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "531f0fa5-eac4-5c1d-943d-7290c8b5363f")) (pin "2" (uuid "c1c21a90-4b13-5503-8981-272c28f305d0")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R111") (unit 1)))))
+	(wire (pts (xy 49.53 76.2) (xy 53.34 76.2)) (stroke (width 0) (type default)) (uuid "adcc5fef-6cde-528e-9ec3-aae180d553ae"))
+	(junction (at 53.34 76.2) (diameter 0) (color 0 0 0 0) (uuid "20fa64f2-b26d-5617-86d6-152423bd8e80"))
+	(wire (pts (xy 53.34 76.2) (xy 60.96 76.2)) (stroke (width 0) (type default)) (uuid "b6125a30-9b18-5496-a5f4-457119035412"))
+	(global_label "ENC2_A1" (shape passive) (at 60.96 76.2 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "cdf6bf95-bd8c-5a55-a855-bc3381f15ef9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 60.96 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol (lib_id "enc3:C") (at 53.34 80.01 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2bffb793-32b0-5b60-8776-b0c5f39f8681") (property "Reference" "C11" (at 55.88 78.74 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10nF" (at 55.88 81.28 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:C_0603_1608Metric" (at 53.34 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 53.34 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Unpolarized capacitor" (at 53.34 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603B103K500NT" (at 53.34 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C57112" (at 53.34 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "9a0061c6-ff09-5d58-93ad-b2591115e53b")) (pin "2" (uuid "dfd5e949-a4a6-59db-8251-505f9ea7a285")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "C11") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 53.34 83.82 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1e009eb3-2b93-5c0d-be6b-338e8ad8f60f") (property "Reference" "#PWR04" (at 53.34 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 53.34 87.63 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 53.34 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 53.34 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 53.34 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a968c863-1e2c-5eef-8fab-9202fcabf1f6")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR04") (unit 1)))))
+	(label "K_ENC2_B1" (at 99.06 76.2 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "c5953136-fd2b-5d74-98e6-3507309a05d5"))
+	(wire (pts (xy 99.06 76.2) (xy 104.14 76.2)) (stroke (width 0) (type default)) (uuid "a7c0d8d2-5993-561d-97ed-a6784dcf6cab"))
+	(wire (pts (xy 104.14 76.2) (xy 107.95 76.2)) (stroke (width 0) (type default)) (uuid "85dcfb07-6765-5bad-825e-f12b698a887f"))
+	(junction (at 104.14 76.2) (diameter 0) (color 0 0 0 0) (uuid "565d54b3-cedf-5808-a50e-d340b4347f67"))
+	(symbol (lib_id "enc3:R") (at 104.14 72.39 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6d022f3f-0580-5727-ba95-755a20ca3803") (property "Reference" "R102" (at 106.68 71.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.2k" (at 106.68 73.66 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 104.14 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 104.14 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 104.14 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF2201T5E" (at 104.14 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C4190" (at 104.14 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "2d6cfa3b-15e3-589f-9f3b-5763b85e5e33")) (pin "2" (uuid "a93e881c-3675-589e-ae16-2614deb45089")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R102") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 104.14 68.58 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fe42d789-f117-56ca-aea5-2129917581d9") (property "Reference" "#PWR05" (at 104.14 68.58 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 104.14 64.77 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 104.14 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 104.14 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 104.14 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "fadd664e-8819-5363-b830-7f36f8cee529")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR05") (unit 1)))))
+	(symbol (lib_id "enc3:R") (at 111.76 76.2 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4ed180a7-ddfe-5b31-8384-1a616fab9e97") (property "Reference" "R112" (at 109.22 78.74 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1k" (at 109.22 81.28 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 111.76 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 111.76 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 111.76 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF1001T5E" (at 111.76 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C21190" (at 111.76 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "3b0ca144-3e93-5ac0-b58b-f9269955f676")) (pin "2" (uuid "5fc05149-42a0-5b9e-8548-7f626f77327c")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R112") (unit 1)))))
+	(wire (pts (xy 115.57 76.2) (xy 119.38 76.2)) (stroke (width 0) (type default)) (uuid "5393a14c-7c30-5e5f-8921-f5a628bce9e9"))
+	(junction (at 119.38 76.2) (diameter 0) (color 0 0 0 0) (uuid "287816d7-0080-5f4d-a99d-20d4e1d88d21"))
+	(wire (pts (xy 119.38 76.2) (xy 127 76.2)) (stroke (width 0) (type default)) (uuid "97393be9-769d-5bdc-a23a-f2910cbe366a"))
+	(global_label "ENC2_B1" (shape passive) (at 127 76.2 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3575e97f-ce2d-5e87-8bac-e42661e004bc") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 127 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol (lib_id "enc3:C") (at 119.38 80.01 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "47d54eb2-aa93-5062-bbc3-43a085706c11") (property "Reference" "C12" (at 121.92 78.74 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10nF" (at 121.92 81.28 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:C_0603_1608Metric" (at 119.38 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 119.38 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Unpolarized capacitor" (at 119.38 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603B103K500NT" (at 119.38 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C57112" (at 119.38 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b8f3cdc7-60ec-5e34-a85b-75e7ec6a901a")) (pin "2" (uuid "63254076-3468-5e8f-b688-4b33290a0b13")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "C12") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 119.38 83.82 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f2f831f7-2de8-5148-9a9b-8f77df270b08") (property "Reference" "#PWR06" (at 119.38 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 119.38 87.63 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 119.38 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 119.38 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 119.38 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a7541d7a-09b7-5138-940b-00d1bd766cef")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR06") (unit 1)))))
+	(label "K_ENC2_A2" (at 33.02 101.6 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "839af6b6-561f-588c-95c1-a7bc6baa0873"))
+	(wire (pts (xy 33.02 101.6) (xy 38.1 101.6)) (stroke (width 0) (type default)) (uuid "a745d212-9ce8-5529-8bef-7a088d7a0bf9"))
+	(wire (pts (xy 38.1 101.6) (xy 41.91 101.6)) (stroke (width 0) (type default)) (uuid "0dbb07b0-ad18-527d-bd37-4cba5641ce07"))
+	(junction (at 38.1 101.6) (diameter 0) (color 0 0 0 0) (uuid "f63402c8-b2f2-586e-8571-d0f57f1cfa7c"))
+	(symbol (lib_id "enc3:R") (at 38.1 97.79 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c3a821eb-2da0-523a-a134-5c499c07c395") (property "Reference" "R103" (at 40.64 96.52 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.2k" (at 40.64 99.06 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 38.1 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 38.1 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 38.1 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF2201T5E" (at 38.1 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C4190" (at 38.1 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b859a127-a0bf-553b-a760-043d350a5019")) (pin "2" (uuid "9dee86e5-5b99-5312-a130-58aefdb4e0d9")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R103") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 38.1 93.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7b577bd6-0bee-5be5-964e-a196b69377da") (property "Reference" "#PWR07" (at 38.1 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 38.1 90.17 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 38.1 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 38.1 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 38.1 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "447fa0d3-1a51-51a2-8036-c869f7c7babd")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR07") (unit 1)))))
+	(symbol (lib_id "enc3:R") (at 45.72 101.6 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fe5e1562-fe2e-570e-90e2-5aa725d0ebe3") (property "Reference" "R113" (at 43.18 104.14 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1k" (at 43.18 106.68 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 45.72 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 45.72 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 45.72 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF1001T5E" (at 45.72 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C21190" (at 45.72 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d3ae92b7-a311-5f1f-9e60-b15df1a1071f")) (pin "2" (uuid "06240655-363c-59c1-8864-7fc0ccea2fe8")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R113") (unit 1)))))
+	(wire (pts (xy 49.53 101.6) (xy 53.34 101.6)) (stroke (width 0) (type default)) (uuid "957924e0-cc64-51d4-960b-28db4625e21b"))
+	(junction (at 53.34 101.6) (diameter 0) (color 0 0 0 0) (uuid "5cf0f65b-cf94-5b5a-82f0-cf4ab098783b"))
+	(wire (pts (xy 53.34 101.6) (xy 60.96 101.6)) (stroke (width 0) (type default)) (uuid "058483af-302c-58b9-baf0-472a76428585"))
+	(global_label "ENC2_A2" (shape passive) (at 60.96 101.6 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ded424dd-567c-5d4f-ba8c-d075592fd10e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 60.96 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol (lib_id "enc3:C") (at 53.34 105.41 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "21dca974-b1d7-527f-b948-ddf1f789f9bb") (property "Reference" "C13" (at 55.88 104.14 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10nF" (at 55.88 106.68 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:C_0603_1608Metric" (at 53.34 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 53.34 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Unpolarized capacitor" (at 53.34 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603B103K500NT" (at 53.34 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C57112" (at 53.34 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c6efbd9e-59fc-52b0-acea-5fd471992494")) (pin "2" (uuid "5864dc5b-ffe9-5780-a5c8-6d220b1e9625")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "C13") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 53.34 109.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5ed5481e-3ecd-5a56-b361-bd4a1c8aafd9") (property "Reference" "#PWR08" (at 53.34 109.22 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 53.34 113.03 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 53.34 109.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 53.34 109.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 53.34 109.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "48ee7683-0411-5a36-ac42-69f41d53e006")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR08") (unit 1)))))
+	(label "K_ENC2_B2" (at 99.06 101.6 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ddc77cdc-0daa-58d6-8f41-faa3f49aa781"))
+	(wire (pts (xy 99.06 101.6) (xy 104.14 101.6)) (stroke (width 0) (type default)) (uuid "6988a0b3-3ee6-582b-be06-810f1a9382c1"))
+	(wire (pts (xy 104.14 101.6) (xy 107.95 101.6)) (stroke (width 0) (type default)) (uuid "62c820ec-2aad-5c58-a574-dad607f82d65"))
+	(junction (at 104.14 101.6) (diameter 0) (color 0 0 0 0) (uuid "006faa5b-1db6-5b56-ac00-3b90be3ef075"))
+	(symbol (lib_id "enc3:R") (at 104.14 97.79 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1b459933-3392-55e9-b079-e461f01cbbd8") (property "Reference" "R104" (at 106.68 96.52 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.2k" (at 106.68 99.06 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 104.14 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 104.14 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 104.14 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF2201T5E" (at 104.14 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C4190" (at 104.14 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "7e7267f3-c86e-5110-85cb-112033fcd3e0")) (pin "2" (uuid "e53e6aed-b23e-526e-8aac-7497b4f0df35")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R104") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 104.14 93.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3d8cfdac-8991-50e8-aaca-d9685ef0b91a") (property "Reference" "#PWR09" (at 104.14 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 104.14 90.17 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 104.14 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 104.14 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 104.14 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b0db987b-6c1e-5a6c-8558-2bb947a29868")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR09") (unit 1)))))
+	(symbol (lib_id "enc3:R") (at 111.76 101.6 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "32646e5d-a6f8-5e3d-a97b-6f89b1e5d6a6") (property "Reference" "R114" (at 109.22 104.14 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1k" (at 109.22 106.68 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 111.76 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 111.76 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 111.76 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF1001T5E" (at 111.76 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C21190" (at 111.76 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8b5142e3-c66f-571b-8a6b-30588913e36f")) (pin "2" (uuid "78419c3f-5b97-5bed-8ab4-e770a7a3c112")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R114") (unit 1)))))
+	(wire (pts (xy 115.57 101.6) (xy 119.38 101.6)) (stroke (width 0) (type default)) (uuid "74996640-c097-575f-8330-4c37148610d7"))
+	(junction (at 119.38 101.6) (diameter 0) (color 0 0 0 0) (uuid "02aabbc7-9c9d-52b8-8d56-8cc116970a6b"))
+	(wire (pts (xy 119.38 101.6) (xy 127 101.6)) (stroke (width 0) (type default)) (uuid "6a95a7ba-c946-5727-9c72-d2ac3f408840"))
+	(global_label "ENC2_B2" (shape passive) (at 127 101.6 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "93b5cf93-1e91-541d-bcb4-83c532fe0914") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 127 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol (lib_id "enc3:C") (at 119.38 105.41 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3d9ac276-beb4-5257-b0d2-56bc8da45ebc") (property "Reference" "C14" (at 121.92 104.14 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10nF" (at 121.92 106.68 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:C_0603_1608Metric" (at 119.38 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 119.38 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Unpolarized capacitor" (at 119.38 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603B103K500NT" (at 119.38 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C57112" (at 119.38 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4ba37e44-6e90-5438-9c8a-6dc93a174ccd")) (pin "2" (uuid "7e2b827d-c688-540c-91a3-9c62374a0d7e")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "C14") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 119.38 109.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "eb12e983-f03a-5008-ab2b-49f23388d916") (property "Reference" "#PWR10" (at 119.38 109.22 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 119.38 113.03 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 119.38 109.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 119.38 109.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 119.38 109.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "2e04d6d2-b53e-562a-a9a1-582f6ae25181")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR10") (unit 1)))))
+	(label "K_ENC2_D1" (at 33.02 127 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "37d14287-831c-5dad-a56f-95a0fbe0b98d"))
+	(wire (pts (xy 33.02 127) (xy 38.1 127)) (stroke (width 0) (type default)) (uuid "d52d8fc3-0187-592d-912c-9b94ab7550cc"))
+	(wire (pts (xy 38.1 127) (xy 41.91 127)) (stroke (width 0) (type default)) (uuid "7b8940c0-90e3-55b8-8848-26c1cf88be3f"))
+	(junction (at 38.1 127) (diameter 0) (color 0 0 0 0) (uuid "86e14cbb-e7e1-5b04-8b55-3e2e05424250"))
+	(symbol (lib_id "enc3:R") (at 38.1 123.19 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3460280f-26b5-5876-8527-62598a1167ad") (property "Reference" "R105" (at 40.64 121.92 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.2k" (at 40.64 124.46 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 38.1 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 38.1 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 38.1 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF2201T5E" (at 38.1 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C4190" (at 38.1 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "6cfa7d79-d38b-534c-82a7-994f54a3dfc5")) (pin "2" (uuid "1b06d14a-fbd1-5d60-a4e0-ac9254273472")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R105") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 38.1 119.38 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2187ca19-96f2-5a47-b447-4547e914117c") (property "Reference" "#PWR11" (at 38.1 119.38 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 38.1 115.57 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 38.1 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 38.1 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 38.1 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e0f2b773-6b6f-577e-a909-67fb3210e578")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR11") (unit 1)))))
+	(symbol (lib_id "enc3:R") (at 45.72 127 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7c926de9-7257-5a05-bd82-65762f3bde70") (property "Reference" "R115" (at 43.18 129.54 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1k" (at 43.18 132.08 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 45.72 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 45.72 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 45.72 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF1001T5E" (at 45.72 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C21190" (at 45.72 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "623e7dd1-dc2f-5881-9766-dd7ceae109db")) (pin "2" (uuid "f7b30af7-9fab-5c65-a485-f7f5fcbaedf8")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R115") (unit 1)))))
+	(wire (pts (xy 49.53 127) (xy 53.34 127)) (stroke (width 0) (type default)) (uuid "b2911215-eb32-5d1a-afbd-721412496c01"))
+	(junction (at 53.34 127) (diameter 0) (color 0 0 0 0) (uuid "2456ae9e-9a78-55ff-a11b-2eff863c738c"))
+	(wire (pts (xy 53.34 127) (xy 60.96 127)) (stroke (width 0) (type default)) (uuid "6e6d0620-d13d-56d7-88eb-cdf9fce87fd5"))
+	(global_label "ENC2_D1" (shape passive) (at 60.96 127 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e91bf282-d7d9-5c86-aec6-ffa112910228") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 60.96 127 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol (lib_id "enc3:C") (at 53.34 130.81 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bf8a161a-b5c9-5824-852e-ef9381a7b641") (property "Reference" "C15" (at 55.88 129.54 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "47nF" (at 55.88 132.08 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:C_0603_1608Metric" (at 53.34 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 53.34 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Unpolarized capacitor" (at 53.34 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "CL10B473KB8NNNC" (at 53.34 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C1622" (at 53.34 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1b058bf4-dbd0-5021-a1e9-d7d619c5f913")) (pin "2" (uuid "fd9758ca-ec20-5ae5-812f-a5eb37b60191")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "C15") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 53.34 134.62 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "51fd6132-0fc1-5329-85d1-a134a05a9068") (property "Reference" "#PWR12" (at 53.34 134.62 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 53.34 138.43 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 53.34 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 53.34 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 53.34 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4afa863e-62cc-511b-bbd9-a28b39c7b19c")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR12") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 104.14 123.19 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3403af7a-2ff8-55a3-9ace-a6a5abed4094") (property "Reference" "#PWR13" (at 104.14 123.19 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 104.14 119.38 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 104.14 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 104.14 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 104.14 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1c22504f-a1c3-5bcd-b574-959223a537f7")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR13") (unit 1)))))
+	(symbol (lib_id "enc3:C") (at 104.14 127 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b6587fd5-0eae-5854-8130-2edfa550a77d") (property "Reference" "C16" (at 106.68 125.73 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "47nF" (at 106.68 128.27 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:C_0603_1608Metric" (at 104.14 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 104.14 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Unpolarized capacitor" (at 104.14 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "CL10B473KB8NNNC" (at 104.14 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C1622" (at 104.14 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "2f64bb95-83a4-5e9b-ae4a-94206d31d554")) (pin "2" (uuid "d46099b4-30fb-5dcf-a09a-3f5f8e3c4f49")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "C16") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 104.14 130.81 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ab789f06-2f5b-5046-a5a5-5608c163ffe3") (property "Reference" "#PWR14" (at 104.14 130.81 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 104.14 134.62 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 104.14 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 104.14 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 104.14 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "5fe637dd-f2c5-5478-bcea-40c61f0b07c3")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR14") (unit 1)))))
+	(text "PLACE 2 (case Z = 3 mm), knob AF/RF / MUTE\nENC1: inner shaft and push = AF, ring = RF" (exclude_from_sim no) (at 147.32 20.32 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "ac486dd2-4eb2-5ff8-8424-c8abb20011c1"))
+	(symbol (lib_id "enc3:EC11EBB24C03") (at 193.04 38.1 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "44c7cccc-1849-53bb-b361-431ae3e18036") (property "Reference" "U2" (at 198.12 33.02 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "EC11EBB24C03" (at 198.12 53.34 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:EC11EBB24C03" (at 193.04 38.1 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "https://tech.alpsalpine.com/e/products/detail/EC11EBB24C03/" (at 193.04 38.1 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Double rotary encoder with push switch, two shafts, 15 pulses, through hole" (at 193.04 38.1 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "EC11EBB24C03" (at 193.04 38.1 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C470790" (at 193.04 38.1 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "A1" (uuid "48a8eda4-0b05-5319-bc72-e5bc91ecee87")) (pin "A2" (uuid "af31d3c1-2494-5c3b-a52e-739fad9c4b64")) (pin "B1" (uuid "500fbf15-06cf-5d8c-9de7-f9858981a223")) (pin "B2" (uuid "30a93f05-5f51-5505-92e8-5df5f223c5d7")) (pin "C1" (uuid "9a4ed9b9-d1fc-5e8a-a6fe-bab5efc86656")) (pin "C2" (uuid "253fb24d-c4e1-5086-a5de-6affd0f5452f")) (pin "D1" (uuid "93dc779c-bbcf-5808-9a8c-cb202cf7f48b")) (pin "E1" (uuid "858818c8-75f1-5000-8dcf-3e9d7b8e0766")) (pin "MH1" (uuid "f894ff13-3d5b-533e-add6-08fe47596146")) (pin "MH2" (uuid "a1eabedb-9875-59da-beb0-21809700f247")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "U2") (unit 1)))))
+	(wire (pts (xy 193.04 38.1) (xy 187.96 38.1)) (stroke (width 0) (type default)) (uuid "fea473c3-4b91-5f59-b9d8-e623c25110bc"))
+	(label "K_ENC1_A1" (at 187.96 38.1 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e34e1edc-e526-58d0-b430-f05579e9653a"))
+	(wire (pts (xy 193.04 40.64) (xy 187.96 40.64)) (stroke (width 0) (type default)) (uuid "177e7742-23f2-53e0-b158-da92cc0453ca"))
+	(label "K_ENC1_A2" (at 187.96 40.64 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "39e810b9-5b64-5745-b442-c80e24a9c538"))
+	(wire (pts (xy 193.04 43.18) (xy 187.96 43.18)) (stroke (width 0) (type default)) (uuid "31eae220-a2f5-5981-89e2-a8bb81d2f9fd"))
+	(label "K_ENC1_B1" (at 187.96 43.18 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ec972743-a14e-5716-87ea-ff10bd56f90f"))
+	(wire (pts (xy 193.04 45.72) (xy 187.96 45.72)) (stroke (width 0) (type default)) (uuid "4c939f66-5a82-5536-94ba-0e340e24c623"))
+	(label "K_ENC1_B2" (at 187.96 45.72 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "fe1073d3-94ae-5ec1-a645-f96384271c71"))
+	(wire (pts (xy 193.04 48.26) (xy 190.5 48.26)) (stroke (width 0) (type default)) (uuid "8190631f-2bf9-54b6-8fef-b9165caa545c"))
+	(wire (pts (xy 190.5 48.26) (xy 190.5 50.8)) (stroke (width 0) (type default)) (uuid "847b0c04-bf1c-5727-9dce-491614a5d724"))
+	(symbol (lib_id "enc3:GND") (at 190.5 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e23402df-a791-5241-a47b-74db35f73bdd") (property "Reference" "#PWR15" (at 190.5 50.8 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 190.5 54.61 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 190.5 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 190.5 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 190.5 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "04d56ebe-07c8-5466-bba3-d0e60fc75972")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR15") (unit 1)))))
+	(wire (pts (xy 218.44 40.64) (xy 223.52 40.64)) (stroke (width 0) (type default)) (uuid "6e26ac96-956d-5bb3-882b-bbf3856a15e1"))
+	(label "K_ENC1_D1" (at 223.52 40.64 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4921f739-7308-5b3f-b932-7b8f51c3f3f8"))
+	(wire (pts (xy 218.44 38.1) (xy 220.98 38.1)) (stroke (width 0) (type default)) (uuid "c14305d0-e861-513d-a60e-5bd533eb1f8f"))
+	(wire (pts (xy 220.98 38.1) (xy 220.98 35.56)) (stroke (width 0) (type default)) (uuid "0a50a886-a7af-5a08-9d50-941273dc0dae"))
+	(wire (pts (xy 220.98 35.56) (xy 248.92 35.56)) (stroke (width 0) (type default)) (uuid "639314ed-226b-53e8-a142-42c31084c0d9"))
+	(wire (pts (xy 218.44 43.18) (xy 248.92 43.18)) (stroke (width 0) (type default)) (uuid "258405fc-b3b8-52c0-bab3-7563f6b012ce"))
+	(junction (at 248.92 43.18) (diameter 0) (color 0 0 0 0) (uuid "8e2cf3bd-5716-5aad-a4c2-7b559ca9c9cf"))
+	(wire (pts (xy 218.44 45.72) (xy 248.92 45.72)) (stroke (width 0) (type default)) (uuid "a2b8126c-2e2b-5608-be6a-0adfa2bc593f"))
+	(junction (at 248.92 45.72) (diameter 0) (color 0 0 0 0) (uuid "e020801e-cb94-585c-851a-5c60c0fa2b20"))
+	(wire (pts (xy 218.44 48.26) (xy 248.92 48.26)) (stroke (width 0) (type default)) (uuid "e044a5b2-098e-5a0b-871e-4d062d50347a"))
+	(wire (pts (xy 248.92 35.56) (xy 248.92 43.18)) (stroke (width 0) (type default)) (uuid "0831a066-fd43-5b39-a922-eabb636a4fe7"))
+	(wire (pts (xy 248.92 43.18) (xy 248.92 45.72)) (stroke (width 0) (type default)) (uuid "82f190ef-c291-5417-8232-745f5d1fdf81"))
+	(wire (pts (xy 248.92 45.72) (xy 248.92 48.26)) (stroke (width 0) (type default)) (uuid "49a4236d-2a3f-5844-9ea8-4774dbfd3c46"))
+	(symbol (lib_id "enc3:GND") (at 248.92 48.26 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b6b1b39b-bfb6-5902-b0df-1c34410ab5d2") (property "Reference" "#PWR16" (at 248.92 48.26 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 248.92 52.07 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 248.92 48.26 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 248.92 48.26 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 248.92 48.26 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "fc9e8cc5-d6c6-5e9f-be54-a9bea6ad1910")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR16") (unit 1)))))
+	(label "K_ENC1_A1" (at 167.64 76.2 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "bee1d197-b78b-58dc-84f9-6d3cdf65317e"))
+	(wire (pts (xy 167.64 76.2) (xy 172.72 76.2)) (stroke (width 0) (type default)) (uuid "84e1124d-30b3-53e0-9f1b-7cf1f828e5b9"))
+	(wire (pts (xy 172.72 76.2) (xy 176.53 76.2)) (stroke (width 0) (type default)) (uuid "cb5c09a9-98a9-52c5-aa36-091ae5f2cedc"))
+	(junction (at 172.72 76.2) (diameter 0) (color 0 0 0 0) (uuid "8c29246c-4df0-5994-b6bc-507efd555e90"))
+	(symbol (lib_id "enc3:R") (at 172.72 72.39 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8a00818b-9c35-58b7-9cac-23b02cbe12f8") (property "Reference" "R201" (at 175.26 71.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.2k" (at 175.26 73.66 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 172.72 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 172.72 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 172.72 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF2201T5E" (at 172.72 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C4190" (at 172.72 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4c930b52-d3e4-5cc8-a4f3-1c6378b37450")) (pin "2" (uuid "75d7bf0b-b205-5950-8d67-3d922a72177d")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R201") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 172.72 68.58 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "93b77374-d6e3-521b-9648-313f9724a61b") (property "Reference" "#PWR17" (at 172.72 68.58 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 172.72 64.77 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 172.72 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 172.72 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 172.72 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a528e52b-b995-5bcd-a1da-7414810bbc55")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR17") (unit 1)))))
+	(symbol (lib_id "enc3:R") (at 180.34 76.2 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e5b9c51f-2460-5c18-97b5-d21cee5c3d7f") (property "Reference" "R211" (at 177.8 78.74 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1k" (at 177.8 81.28 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 180.34 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 180.34 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 180.34 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF1001T5E" (at 180.34 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C21190" (at 180.34 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1acc8e54-0a4f-5fa5-98f4-f71f694f8f8d")) (pin "2" (uuid "2e65c02e-c061-5192-afde-9c5f595f215a")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R211") (unit 1)))))
+	(wire (pts (xy 184.15 76.2) (xy 187.96 76.2)) (stroke (width 0) (type default)) (uuid "2d18d9b5-8811-5a06-9eb8-373a80b9b5ef"))
+	(junction (at 187.96 76.2) (diameter 0) (color 0 0 0 0) (uuid "e80c7b09-cdfa-5841-b8db-91e68adfcd5d"))
+	(wire (pts (xy 187.96 76.2) (xy 195.58 76.2)) (stroke (width 0) (type default)) (uuid "53c796c4-4ddd-5dcd-a98d-5dd5c83f4707"))
+	(global_label "ENC1_A1" (shape passive) (at 195.58 76.2 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "92d6abfb-dfc3-5657-a229-ec6ccf93eb4c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol (lib_id "enc3:C") (at 187.96 80.01 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "729072c7-7e0c-564b-becb-a276d0a782ab") (property "Reference" "C21" (at 190.5 78.74 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10nF" (at 190.5 81.28 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:C_0603_1608Metric" (at 187.96 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 187.96 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Unpolarized capacitor" (at 187.96 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603B103K500NT" (at 187.96 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C57112" (at 187.96 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "7d829e7d-5ce1-5c91-b19f-b3959bdf2e71")) (pin "2" (uuid "aaee14f1-8559-5e2e-9b95-8d767f3f05ff")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "C21") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 187.96 83.82 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9c4b9711-4dc7-56b5-904a-6cd853c740b8") (property "Reference" "#PWR18" (at 187.96 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 187.96 87.63 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 187.96 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 187.96 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 187.96 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "55738a58-117c-5e7c-b9e3-144c55a2cd5e")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR18") (unit 1)))))
+	(label "K_ENC1_B1" (at 233.68 76.2 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "fc3d2181-a58b-54f0-93e2-aff260155ea5"))
+	(wire (pts (xy 233.68 76.2) (xy 238.76 76.2)) (stroke (width 0) (type default)) (uuid "113625ec-4851-5928-a6d5-6912788d579e"))
+	(wire (pts (xy 238.76 76.2) (xy 242.57 76.2)) (stroke (width 0) (type default)) (uuid "9142f862-7e2f-5c8e-8902-b76cbf21464f"))
+	(junction (at 238.76 76.2) (diameter 0) (color 0 0 0 0) (uuid "3229315a-def1-5651-9348-7a626ce9d67e"))
+	(symbol (lib_id "enc3:R") (at 238.76 72.39 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1639b0fd-b94e-5e1f-89d7-21344e8f0f61") (property "Reference" "R202" (at 241.3 71.12 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.2k" (at 241.3 73.66 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 238.76 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 238.76 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 238.76 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF2201T5E" (at 238.76 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C4190" (at 238.76 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a320b1b5-292a-5728-b5a7-17239338a3e9")) (pin "2" (uuid "c1737ef8-f8a8-56da-be73-430a4da87314")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R202") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 238.76 68.58 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "10adf28f-ad98-5ca4-9a2e-eb355b5ae012") (property "Reference" "#PWR19" (at 238.76 68.58 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 238.76 64.77 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 238.76 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 238.76 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 238.76 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8967582c-91e0-54c2-af8f-e1c1b4e5a0a7")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR19") (unit 1)))))
+	(symbol (lib_id "enc3:R") (at 246.38 76.2 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8bae47ab-cbe0-591b-bdd8-7fed7e11ce09") (property "Reference" "R212" (at 243.84 78.74 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1k" (at 243.84 81.28 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 246.38 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 246.38 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 246.38 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF1001T5E" (at 246.38 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C21190" (at 246.38 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "16c18ea2-d481-51d3-a813-6f66432b4291")) (pin "2" (uuid "489536ee-2ddb-53b7-b52b-28323a6df673")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R212") (unit 1)))))
+	(wire (pts (xy 250.19 76.2) (xy 254 76.2)) (stroke (width 0) (type default)) (uuid "90687de0-7a52-54d1-8d80-803dbb26bf40"))
+	(junction (at 254 76.2) (diameter 0) (color 0 0 0 0) (uuid "3da1df05-8818-50e1-af7e-15c1f95fedf5"))
+	(wire (pts (xy 254 76.2) (xy 261.62 76.2)) (stroke (width 0) (type default)) (uuid "0dd97a25-5af4-5353-8498-ea887836905b"))
+	(global_label "ENC1_B1" (shape passive) (at 261.62 76.2 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d5674188-bb0c-59be-9bd8-c9573e6dc4be") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 261.62 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol (lib_id "enc3:C") (at 254 80.01 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7d37db77-ed96-51f8-8337-7f9ca165efa3") (property "Reference" "C22" (at 256.54 78.74 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10nF" (at 256.54 81.28 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:C_0603_1608Metric" (at 254 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 254 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Unpolarized capacitor" (at 254 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603B103K500NT" (at 254 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C57112" (at 254 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d7846678-bc4b-516b-89a9-0925b921eb97")) (pin "2" (uuid "3297391b-f5e3-5b38-8d55-3449bb4927c9")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "C22") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 254 83.82 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "81af8c62-3a6f-5318-9a60-729ad12de6be") (property "Reference" "#PWR20" (at 254 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 254 87.63 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 254 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 254 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 254 83.82 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "9a78ac0a-7a50-574e-8a19-7c9272e534b4")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR20") (unit 1)))))
+	(label "K_ENC1_A2" (at 167.64 101.6 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "1b952dd0-308d-533f-9edb-7647152f6864"))
+	(wire (pts (xy 167.64 101.6) (xy 172.72 101.6)) (stroke (width 0) (type default)) (uuid "5ba00529-3906-560f-a833-779a27993a85"))
+	(wire (pts (xy 172.72 101.6) (xy 176.53 101.6)) (stroke (width 0) (type default)) (uuid "4edcac1b-32ea-5452-ad2e-07a0f5b66274"))
+	(junction (at 172.72 101.6) (diameter 0) (color 0 0 0 0) (uuid "3a2f5c4e-a639-52da-ad37-1505d610035c"))
+	(symbol (lib_id "enc3:R") (at 172.72 97.79 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "be0541de-99fe-540c-9e71-575348bd7aa8") (property "Reference" "R203" (at 175.26 96.52 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.2k" (at 175.26 99.06 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 172.72 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 172.72 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 172.72 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF2201T5E" (at 172.72 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C4190" (at 172.72 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "44160ab7-989b-53e2-9a91-9c1f8b7d6745")) (pin "2" (uuid "56ccfcc1-4ff4-5c4f-99a1-b5a87fd78c28")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R203") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 172.72 93.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5da317c2-1186-50d7-a212-3890bcd4249b") (property "Reference" "#PWR21" (at 172.72 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 172.72 90.17 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 172.72 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 172.72 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 172.72 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "25bfabf8-1235-5791-91ed-ba854c01bb4b")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR21") (unit 1)))))
+	(symbol (lib_id "enc3:R") (at 180.34 101.6 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "85ad2070-e87f-5358-aad9-5c7aa3607f29") (property "Reference" "R213" (at 177.8 104.14 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1k" (at 177.8 106.68 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 180.34 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 180.34 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 180.34 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF1001T5E" (at 180.34 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C21190" (at 180.34 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "16f67f89-f2be-5be0-b6fe-a457969bc4c2")) (pin "2" (uuid "a653e8dd-2d52-55b4-9cc7-016171ef398d")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R213") (unit 1)))))
+	(wire (pts (xy 184.15 101.6) (xy 187.96 101.6)) (stroke (width 0) (type default)) (uuid "865c710a-3e87-5a97-8678-4838e8fcde5d"))
+	(junction (at 187.96 101.6) (diameter 0) (color 0 0 0 0) (uuid "c1134e55-956f-591c-8b57-953d10101c2a"))
+	(wire (pts (xy 187.96 101.6) (xy 195.58 101.6)) (stroke (width 0) (type default)) (uuid "34a105c4-6182-5e70-992a-2f5c78e2cf0a"))
+	(global_label "ENC1_A2" (shape passive) (at 195.58 101.6 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6f01398e-799c-5fe3-b1f5-1a2a7a4d4ea6") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol (lib_id "enc3:C") (at 187.96 105.41 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5aa23be9-a480-5fe3-a01f-2534ec9000b1") (property "Reference" "C23" (at 190.5 104.14 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10nF" (at 190.5 106.68 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:C_0603_1608Metric" (at 187.96 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 187.96 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Unpolarized capacitor" (at 187.96 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603B103K500NT" (at 187.96 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C57112" (at 187.96 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8f31af6b-95e4-5175-b8ef-21f21b801039")) (pin "2" (uuid "41e7e3bb-7dfa-5a93-b344-f81159af488a")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "C23") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 187.96 109.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fb2d8d6c-3e66-5c4c-a3b9-9705c54e25c9") (property "Reference" "#PWR22" (at 187.96 109.22 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 187.96 113.03 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 187.96 109.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 187.96 109.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 187.96 109.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "7eb8c13c-8433-5377-a34f-fa0a10ca19c2")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR22") (unit 1)))))
+	(label "K_ENC1_B2" (at 233.68 101.6 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "26f6e262-5c9d-5a0f-a494-6b034f5b71e2"))
+	(wire (pts (xy 233.68 101.6) (xy 238.76 101.6)) (stroke (width 0) (type default)) (uuid "72876a7c-e6c1-5fa0-9043-7effe6ebfab6"))
+	(wire (pts (xy 238.76 101.6) (xy 242.57 101.6)) (stroke (width 0) (type default)) (uuid "aa613f20-f55b-5220-9918-ada2d0e29df8"))
+	(junction (at 238.76 101.6) (diameter 0) (color 0 0 0 0) (uuid "e5fc9ce2-9fcb-517b-89d8-bb9f1c424978"))
+	(symbol (lib_id "enc3:R") (at 238.76 97.79 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "21fc7fd9-c805-56e8-b229-20bd6fb5ee33") (property "Reference" "R204" (at 241.3 96.52 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.2k" (at 241.3 99.06 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 238.76 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 238.76 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 238.76 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF2201T5E" (at 238.76 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C4190" (at 238.76 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e8f85396-a77d-5bd2-8aae-a46a8bfa9a22")) (pin "2" (uuid "9823e6d4-1d35-511b-92fe-00e240f507c6")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R204") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 238.76 93.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2fac997d-b6b3-5e56-9f4b-beb0b634b369") (property "Reference" "#PWR23" (at 238.76 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 238.76 90.17 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 238.76 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 238.76 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 238.76 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d109292d-fb38-52d1-8982-277c11fbf0b9")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR23") (unit 1)))))
+	(symbol (lib_id "enc3:R") (at 246.38 101.6 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1ab0a977-99f4-5f54-bfd0-00170580e9cd") (property "Reference" "R214" (at 243.84 104.14 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1k" (at 243.84 106.68 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 246.38 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 246.38 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 246.38 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF1001T5E" (at 246.38 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C21190" (at 246.38 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "fbefb568-a3d2-50b7-8767-2ad8961ff878")) (pin "2" (uuid "5bb8900a-48f1-5a5d-a32c-c16d17c1d63d")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R214") (unit 1)))))
+	(wire (pts (xy 250.19 101.6) (xy 254 101.6)) (stroke (width 0) (type default)) (uuid "7fc822af-eb79-5c30-aebc-3159b26bb923"))
+	(junction (at 254 101.6) (diameter 0) (color 0 0 0 0) (uuid "697191fc-5145-546b-994b-e8486d9c53e0"))
+	(wire (pts (xy 254 101.6) (xy 261.62 101.6)) (stroke (width 0) (type default)) (uuid "797fb5f8-6767-5789-a9ca-88851d1c05f6"))
+	(global_label "ENC1_B2" (shape passive) (at 261.62 101.6 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2c29e7c5-6b18-59e9-a021-8a41f3a2a6c8") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 261.62 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol (lib_id "enc3:C") (at 254 105.41 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "91dcd0f3-2152-5d22-a4fb-2802bdd0255e") (property "Reference" "C24" (at 256.54 104.14 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "10nF" (at 256.54 106.68 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:C_0603_1608Metric" (at 254 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 254 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Unpolarized capacitor" (at 254 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603B103K500NT" (at 254 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C57112" (at 254 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "49669b96-f84b-550e-af24-6162691a8306")) (pin "2" (uuid "5e7c5ebf-2fc4-5453-a9e1-486fbf67fa75")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "C24") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 254 109.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7efe78ac-a3f7-58cf-94bc-4aa8069c087b") (property "Reference" "#PWR24" (at 254 109.22 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 254 113.03 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 254 109.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 254 109.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 254 109.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "20fe35f7-2993-5b1c-8a74-d7ac50e4d7d8")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR24") (unit 1)))))
+	(label "K_ENC1_D1" (at 167.64 127 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "cedd83d3-fa42-5337-b67c-d80a65465217"))
+	(wire (pts (xy 167.64 127) (xy 172.72 127)) (stroke (width 0) (type default)) (uuid "494a027d-6f18-5471-862e-b9b0ac5477bd"))
+	(wire (pts (xy 172.72 127) (xy 176.53 127)) (stroke (width 0) (type default)) (uuid "9d59a965-34fe-59c2-a3d8-6ae4c6ebd0d1"))
+	(junction (at 172.72 127) (diameter 0) (color 0 0 0 0) (uuid "7febeb8f-ed5b-53c7-b27c-34fd8b9a4303"))
+	(symbol (lib_id "enc3:R") (at 172.72 123.19 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "63ce420c-8c33-5c2b-a04d-2c87e74a44a7") (property "Reference" "R205" (at 175.26 121.92 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.2k" (at 175.26 124.46 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 172.72 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 172.72 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 172.72 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF2201T5E" (at 172.72 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C4190" (at 172.72 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a4d3c66a-47da-58e9-aa68-51cf843c7199")) (pin "2" (uuid "37caded1-bb55-52c3-b615-a8af76015462")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R205") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 172.72 119.38 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "83c87c26-ba65-530f-afa3-632a38ed40cf") (property "Reference" "#PWR25" (at 172.72 119.38 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 172.72 115.57 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 172.72 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 172.72 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 172.72 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "17b0bd5c-1dbc-54b2-8be0-65f2ca0721ee")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR25") (unit 1)))))
+	(symbol (lib_id "enc3:R") (at 180.34 127 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f6078374-4f64-5ec7-b129-41ad704b45b8") (property "Reference" "R215" (at 177.8 129.54 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "1k" (at 177.8 132.08 90) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 180.34 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 180.34 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 180.34 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF1001T5E" (at 180.34 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C21190" (at 180.34 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "7a31a8d2-db13-5e09-a6ae-b6f6df248d9c")) (pin "2" (uuid "1a0ad150-012d-5991-8456-9e7273e24c14")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R215") (unit 1)))))
+	(wire (pts (xy 184.15 127) (xy 187.96 127)) (stroke (width 0) (type default)) (uuid "12eb6a0c-6352-5321-8563-e58d56f705a4"))
+	(junction (at 187.96 127) (diameter 0) (color 0 0 0 0) (uuid "c1ddf98f-9401-5218-8ee7-bbcf619827e8"))
+	(wire (pts (xy 187.96 127) (xy 195.58 127)) (stroke (width 0) (type default)) (uuid "74de690c-7bed-5262-b372-f5ff5b994909"))
+	(global_label "ENC1_D1" (shape passive) (at 195.58 127 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "51caf4e6-7528-5b25-a46b-a503babb31f7") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 195.58 127 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol (lib_id "enc3:C") (at 187.96 130.81 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a8a56cd2-8387-50d7-a529-aa74c6680a73") (property "Reference" "C25" (at 190.5 129.54 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "47nF" (at 190.5 132.08 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:C_0603_1608Metric" (at 187.96 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 187.96 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Unpolarized capacitor" (at 187.96 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "CL10B473KB8NNNC" (at 187.96 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C1622" (at 187.96 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0602df4e-be3f-5356-9946-e38a4de341f2")) (pin "2" (uuid "69b411a9-a306-521a-9fe0-c9444a333c5f")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "C25") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 187.96 134.62 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f37dfb0b-8190-50e6-8efc-3867b59624ee") (property "Reference" "#PWR26" (at 187.96 134.62 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 187.96 138.43 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 187.96 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 187.96 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 187.96 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "cbf2b5d1-5dba-5ce4-af92-c84d6bb49c0a")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR26") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 238.76 123.19 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "93ccd887-262f-52f0-a66f-24d56f50fff7") (property "Reference" "#PWR27" (at 238.76 123.19 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 238.76 119.38 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 238.76 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 238.76 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 238.76 123.19 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "dd6a1ddd-1023-577a-941d-520283fbd523")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR27") (unit 1)))))
+	(symbol (lib_id "enc3:C") (at 238.76 127 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "72f2bd68-dfac-56ae-878a-1b24ae046076") (property "Reference" "C26" (at 241.3 125.73 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "47nF" (at 241.3 128.27 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:C_0603_1608Metric" (at 238.76 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 238.76 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Unpolarized capacitor" (at 238.76 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "CL10B473KB8NNNC" (at 238.76 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C1622" (at 238.76 127 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e056ce23-4fc0-5c0a-81a9-b468bdd6f610")) (pin "2" (uuid "96963ffe-b537-50ad-8c6b-0a75d3311947")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "C26") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 238.76 130.81 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8f4c0cc7-1767-573f-a46f-0789e690fd63") (property "Reference" "#PWR28" (at 238.76 130.81 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 238.76 134.62 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 238.76 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 238.76 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 238.76 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "473efa3c-adf9-5ccc-8fc0-de4919d3e6c0")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR28") (unit 1)))))
+	(symbol (lib_id "enc3:Conn_02x05_Odd_Even") (at 63.5 185.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "20a40a7b-0864-579e-98fd-9f9c0696f28a") (property "Reference" "J4" (at 60.96 175.26 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "ARCI J4" (at 66.04 175.26 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:IDC-Header_2x05_P2.54mm_Vertical" (at 63.5 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 63.5 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)" (at 63.5 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "2.54-2*5P" (at 63.5 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C5665" (at 63.5 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1e654aa0-0f67-50cb-9486-bfae9395bed5")) (pin "2" (uuid "80cd446a-aec5-5e43-9d9a-73830b2ef13e")) (pin "3" (uuid "b80ff5ff-dfe7-5cfe-b8d5-b30468affcc3")) (pin "4" (uuid "c553801d-4177-5f3c-b2ad-3e19b0bf08c4")) (pin "5" (uuid "457ea3c9-5653-513e-933c-4646045f5388")) (pin "6" (uuid "cc7102c8-555a-53de-adea-3418f28e451a")) (pin "7" (uuid "96e79155-d5aa-5d39-a775-f0342494eb68")) (pin "8" (uuid "b7bee01f-6d86-5de4-9638-1efc2fa3352c")) (pin "9" (uuid "ebc9b710-8bf8-5881-9efc-0872a498869e")) (pin "10" (uuid "d802091e-40cc-5595-91ce-72169f20b0d3")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "J4") (unit 1)))))
+	(text "J4: 10-way ribbon 1:1 to ARCI J4\n(ARCI numbers: ENC1 = AF/RF, ENC2 = SHIFT/WIDTH)" (exclude_from_sim no) (at 22.86 157.48 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "35e76d67-213b-578c-a1c3-c73f4958687f"))
+	(wire (pts (xy 58.42 180.34) (xy 53.34 180.34)) (stroke (width 0) (type default)) (uuid "2afb35e3-0f4a-5e70-aec3-9a8d183a5274"))
+	(global_label "ENC1_A1" (shape passive) (at 53.34 180.34 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4b519de9-cf62-5aab-ad27-0d39cc4fbeb4") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 53.34 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(wire (pts (xy 71.12 180.34) (xy 76.2 180.34)) (stroke (width 0) (type default)) (uuid "0941e16c-a9e0-5ad2-8cf0-993d33c567a6"))
+	(global_label "ENC1_A2" (shape passive) (at 76.2 180.34 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "46c71afd-64a0-58da-9236-1550d454a2d5") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 76.2 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(wire (pts (xy 58.42 182.88) (xy 53.34 182.88)) (stroke (width 0) (type default)) (uuid "9a630e5c-8ac0-51ca-831a-8989c18793b7"))
+	(global_label "ENC1_B1" (shape passive) (at 53.34 182.88 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b60c9a9a-0db5-5969-bf6f-8e9010203552") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 53.34 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(wire (pts (xy 71.12 182.88) (xy 76.2 182.88)) (stroke (width 0) (type default)) (uuid "c4ac1590-32d4-5c24-bafb-d9ab28623983"))
+	(global_label "ENC1_B2" (shape passive) (at 76.2 182.88 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "40eb9af3-901f-5c57-8a2a-54082952caef") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 76.2 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(wire (pts (xy 58.42 185.42) (xy 53.34 185.42)) (stroke (width 0) (type default)) (uuid "eabb05fe-ff7a-5da3-8156-1e0da9d91528"))
+	(global_label "ENC1_D1" (shape passive) (at 53.34 185.42 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5299220a-7eca-59bf-a72d-b343c01c1a7b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 53.34 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(wire (pts (xy 71.12 185.42) (xy 76.2 185.42)) (stroke (width 0) (type default)) (uuid "26bb3260-df7a-5a33-9bb2-3efadb011856"))
+	(global_label "ENC2_D1" (shape passive) (at 76.2 185.42 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4749d57f-3bbc-5c2f-acb8-24c06f1b3295") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 76.2 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(wire (pts (xy 58.42 187.96) (xy 53.34 187.96)) (stroke (width 0) (type default)) (uuid "131327cb-a2fc-58a5-97e6-d394ef499659"))
+	(global_label "ENC2_B2" (shape passive) (at 53.34 187.96 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4fd74db9-ecb9-5785-a61a-c0fbeaa8eef6") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 53.34 187.96 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(wire (pts (xy 71.12 187.96) (xy 76.2 187.96)) (stroke (width 0) (type default)) (uuid "d87c3632-810d-53c9-9380-ab0ece3ef555"))
+	(global_label "ENC2_B1" (shape passive) (at 76.2 187.96 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "14d8e0fb-f166-5eea-a2cd-a4f036032d16") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 76.2 187.96 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(wire (pts (xy 58.42 190.5) (xy 53.34 190.5)) (stroke (width 0) (type default)) (uuid "cf84cfed-439b-5552-9a70-0d4e7c200949"))
+	(global_label "ENC2_A2" (shape passive) (at 53.34 190.5 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ee47d39c-da27-5eb4-9165-66e75bcd2c22") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 53.34 190.5 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(wire (pts (xy 71.12 190.5) (xy 76.2 190.5)) (stroke (width 0) (type default)) (uuid "125e4de5-65ee-579d-af59-89f828d7c7e1"))
+	(global_label "ENC2_A1" (shape passive) (at 76.2 190.5 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f4c0cbb9-bf26-512c-b357-1b7a7dc6ba6c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 76.2 190.5 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol (lib_id "enc3:Conn_02x03_Odd_Even") (at 243.84 185.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f333ad33-f651-51b3-b1d7-37e8a8dbb9c2") (property "Reference" "J5" (at 241.3 175.26 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "ARCI J5" (at 246.38 175.26 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:IDC-Header_2x03_P2.54mm_Vertical" (at 243.84 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 243.84 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)" (at 243.84 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "2.54-2*3P" (at 243.84 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C11214" (at 243.84 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "cc92d28d-4f23-50b3-b3a7-5170e1c94949")) (pin "2" (uuid "64d2fea3-153a-59de-a7d9-4d453ab0fcd4")) (pin "3" (uuid "b47f19b9-de1c-5e2a-8f2b-174f7e867d83")) (pin "4" (uuid "e36316ee-19d4-591a-9f52-9ce67952894a")) (pin "5" (uuid "2450f152-b598-5ff4-b645-f7c1b99cfe3f")) (pin "6" (uuid "1e213ed4-13f4-53a5-ae9a-a812d8405918")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "J5") (unit 1)))))
+	(text "J5: 6-way ribbon 1:1 to ARCI J5, ribbon no. 13. GND and 3.3 V.\nThe MULTI lines (A GPIO13, B GPIO14, push GPIO15) have no knob any more." (exclude_from_sim no) (at 203.2 157.48 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "7fb84b70-bafb-5177-a7fc-479093ca36fa"))
+	(wire (pts (xy 238.76 182.88) (xy 213.36 182.88)) (stroke (width 0) (type default)) (uuid "f698d680-3219-548b-ba82-f1574359acf4"))
+	(wire (pts (xy 213.36 182.88) (xy 213.36 185.42)) (stroke (width 0) (type default)) (uuid "eb742a0c-0890-503a-a159-a6cc62128a7c"))
+	(symbol (lib_id "enc3:GND") (at 213.36 185.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8c599ea2-c057-50a3-be92-989bff823106") (property "Reference" "#PWR43" (at 213.36 185.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 213.36 189.23 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 213.36 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 213.36 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 213.36 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "9c120874-40b2-5116-891f-1bbe251394bf")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR43") (unit 1)))))
+	(wire (pts (xy 251.46 182.88) (xy 256.54 182.88)) (stroke (width 0) (type default)) (uuid "440fffd3-5bd6-5732-b516-81d5ad71fd4b"))
+	(global_label "MULTI_PUSH" (shape passive) (at 256.54 182.88 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9cc4f2e9-ac75-5ac5-9b86-5b11746e8236") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 256.54 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(wire (pts (xy 238.76 185.42) (xy 233.68 185.42)) (stroke (width 0) (type default)) (uuid "5256b274-11d8-5bd8-b4b9-f26aeac87b1a"))
+	(global_label "MULTI_A" (shape passive) (at 233.68 185.42 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "42950913-a4b0-5695-8b0b-8944326054cd") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 233.68 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(no_connect (at 251.46 185.42) (uuid "82e0c8e6-9883-55a1-966c-49cbef22d465"))
+	(wire (pts (xy 238.76 187.96) (xy 233.68 187.96)) (stroke (width 0) (type default)) (uuid "07397c4c-6f65-53e5-8e91-0a37b57a9d17"))
+	(global_label "MULTI_B" (shape passive) (at 233.68 187.96 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f8137035-ed55-5a19-93bf-a8933fd42c97") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 233.68 187.96 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(wire (pts (xy 251.46 187.96) (xy 276.86 187.96)) (stroke (width 0) (type default)) (uuid "1a432ee6-1c79-54de-8065-3938c9d812c1"))
+	(wire (pts (xy 276.86 187.96) (xy 276.86 185.42)) (stroke (width 0) (type default)) (uuid "ded2e041-afd0-5a6c-b956-82cb0633e4c3"))
+	(symbol (lib_id "enc3:+3.3V") (at 276.86 185.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ab7af67d-5d45-533c-b1be-31c6f37fb0f3") (property "Reference" "#PWR44" (at 276.86 185.42 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 276.86 181.61 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 276.86 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 276.86 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 276.86 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "595d3596-c010-5006-b1f1-7fafac3fc825")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR44") (unit 1)))))
+	(text "R301 to R303 hold the three unused MULTI lines at 3.3 V,\nso that the ribbon cannot pick up false steps from the transmitter.\nARCI J17 (RIT) stays empty. ARCI J5, J8 and J17 have the same plug: do not swap." (exclude_from_sim no) (at 299.72 157.48 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "a9ff298a-5b63-5ba2-83d8-d38f000bf231"))
+	(symbol (lib_id "enc3:MountingHole_Pad") (at 25.4 236.22 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "b0a87e45-e60a-5a84-8f84-d01072631028") (property "Reference" "H1" (at 27.94 233.68 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "M2.5" (at 27.94 236.22 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:MountingHole_2.9mm_M2.5_Pad_TopBottom" (at 25.4 236.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 25.4 236.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Mounting Hole with connection" (at 25.4 236.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "7246e184-4fbc-5a10-a4b3-c2978f232ae9")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "H1") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 25.4 238.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a949d9de-d2f0-5c88-a007-bc4ee838adae") (property "Reference" "#PWR46" (at 25.4 238.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 25.4 242.57 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 25.4 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 25.4 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 25.4 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c28ba4c4-ced2-5e85-9bab-4401a871eb2a")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR46") (unit 1)))))
+	(symbol (lib_id "enc3:MountingHole_Pad") (at 45.72 236.22 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "fb821915-2338-5afb-99c2-eac3cbe7a464") (property "Reference" "H2" (at 48.26 233.68 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "M2.5" (at 48.26 236.22 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:MountingHole_2.9mm_M2.5_Pad_TopBottom" (at 45.72 236.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 45.72 236.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Mounting Hole with connection" (at 45.72 236.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "965170a6-d957-51bd-ba86-16dab5ac6e4e")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "H2") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 45.72 238.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a8a30f7a-ef18-5739-82a7-02942e431aa5") (property "Reference" "#PWR47" (at 45.72 238.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 45.72 242.57 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 45.72 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 45.72 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 45.72 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "847735d7-fa78-5113-bce3-52693229b91b")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR47") (unit 1)))))
+	(symbol (lib_id "enc3:MountingHole_Pad") (at 66.04 236.22 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "3d7171df-ff27-5764-9203-8a2710ffa3df") (property "Reference" "H3" (at 68.58 233.68 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "M2.5" (at 68.58 236.22 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:MountingHole_2.9mm_M2.5_Pad_TopBottom" (at 66.04 236.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 66.04 236.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Mounting Hole with connection" (at 66.04 236.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8f7a2c94-53fe-58db-a46e-c93370aae115")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "H3") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 66.04 238.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "05cc7923-0ac7-55a9-86b7-46055636eb66") (property "Reference" "#PWR48" (at 66.04 238.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 66.04 242.57 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 66.04 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 66.04 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 66.04 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8c299113-ad5b-59dc-ad8c-7ccbaf45d29f")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR48") (unit 1)))))
+	(symbol (lib_id "enc3:MountingHole_Pad") (at 86.36 236.22 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "25a92777-f8b8-54bd-86e9-fb2f7756d9ce") (property "Reference" "H4" (at 88.9 233.68 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "M2.5" (at 88.9 236.22 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:MountingHole_2.9mm_M2.5_Pad_TopBottom" (at 86.36 236.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 86.36 236.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Mounting Hole with connection" (at 86.36 236.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "87ce0ad6-b6dc-5720-86e3-2aa5fbf04327")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "H4") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 86.36 238.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2f420d64-3c99-540e-b76d-dbf6deaf3b32") (property "Reference" "#PWR49" (at 86.36 238.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 86.36 242.57 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 86.36 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 86.36 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 86.36 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4f707b19-e6b3-57c9-a6db-78bff16bed83")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR49") (unit 1)))))
+	(symbol (lib_id "enc3:PWR_FLAG") (at 160.02 233.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8f7d9cf7-fbca-59cd-b878-088c46ce8a9d") (property "Reference" "#FLG01" (at 160.02 233.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "PWR_FLAG" (at 160.02 229.87 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "" (at 160.02 233.68 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 160.02 233.68 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Special symbol for telling ERC where power comes from" (at 160.02 233.68 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d9eee76f-74e9-5899-8e4b-73eedf34bd65")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#FLG01") (unit 1)))))
+	(wire (pts (xy 160.02 233.68) (xy 152.4 233.68)) (stroke (width 0) (type default)) (uuid "aff85870-5b15-5573-93aa-57a82f5d90a3"))
+	(symbol (lib_id "enc3:+3.3V") (at 152.4 233.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ae413af8-3593-5a9b-a9af-cbfab919f978") (property "Reference" "#PWR52" (at 152.4 233.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 152.4 229.87 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 152.4 233.68 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 152.4 233.68 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 152.4 233.68 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "6f439393-10e3-5df3-8b94-cd81355f4086")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR52") (unit 1)))))
+	(symbol (lib_id "enc3:PWR_FLAG") (at 185.42 233.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7d0b0c2b-a61a-52e1-a6ce-2dfedbd20da5") (property "Reference" "#FLG02" (at 185.42 233.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "PWR_FLAG" (at 185.42 229.87 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Footprint" "" (at 185.42 233.68 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 185.42 233.68 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Special symbol for telling ERC where power comes from" (at 185.42 233.68 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "ddaf838f-f36f-5916-a58b-fb0e179575b5")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#FLG02") (unit 1)))))
+	(symbol (lib_id "enc3:GND") (at 185.42 238.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a8d36379-8db1-5236-a404-911da929f213") (property "Reference" "#PWR53" (at 185.42 238.76 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "GND" (at 185.42 242.57 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 185.42 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 185.42 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 185.42 238.76 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a5fffab4-a473-545a-b852-613666dac50c")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR53") (unit 1)))))
+	(wire (pts (xy 185.42 233.68) (xy 185.42 238.76)) (stroke (width 0) (type default)) (uuid "03b4e79b-9a0d-573a-91c6-7202f9018950"))
+	(text "Filter, all lines: 2.2k pull-up to 3.3 V at the encoder (1.5 mA), 1k in series, 10 nF to GND (push: 47 nF).\nLow level at ARCI at most 0.30 V (PCF8575 limit 0.99 V). Rise to 2.31 V in 0.04 ms (push 0.18 ms), fall to 0.99 V in 0.01 ms.\nAt 60 edges per turn and 5 turns per second the edges are 3.3 ms apart.\nA1/B1 = inner shaft follows from the maker drawing (pins A C B): test it on the unit." (exclude_from_sim no) (at 210.82 226.06 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "a9b60052-3a98-525f-9d98-59b0cba0023a"))
+	(symbol (lib_id "enc3:R") (at 309.88 182.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "39586a6e-cf6f-53d7-b16a-dcdc9994e9b7") (property "Reference" "R301" (at 312.42 181.61 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.2k" (at 312.42 184.15 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 309.88 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 309.88 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 309.88 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF2201T5E" (at 309.88 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C4190" (at 309.88 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "3cc53311-a6c6-5f9a-89ec-c1e102a2cd1c")) (pin "2" (uuid "7fedcffd-c7fb-5979-b6b1-879e221cdde8")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R301") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 309.88 179.07 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e7789b96-dddc-5fe1-9770-fd59b6ebdfb1") (property "Reference" "#PWR31" (at 309.88 179.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 309.88 175.26 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 309.88 179.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 309.88 179.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 309.88 179.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b96ae35e-797b-5f82-a0c9-4b664543d85f")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR31") (unit 1)))))
+	(wire (pts (xy 309.88 186.69) (xy 309.88 190.5)) (stroke (width 0) (type default)) (uuid "b41f9ab7-cfe9-4142-832e-5fc8c540bba9"))
+	(global_label "MULTI_A" (shape passive) (at 309.88 190.5 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "502232fb-a060-4bb7-a1dd-8eb60e1c5b36") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 60.96 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol (lib_id "enc3:R") (at 330.2 182.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9d56cd6e-0f2f-5e17-8cc5-19e0d26bba92") (property "Reference" "R302" (at 332.74 181.61 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.2k" (at 332.74 184.15 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 330.2 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 330.2 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 330.2 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF2201T5E" (at 330.2 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C4190" (at 330.2 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "ca9458f6-357e-5936-a281-ceeb273bf354")) (pin "2" (uuid "237f1055-945c-5f7f-ba08-d257c6432fc2")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R302") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 330.2 179.07 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "aae72a5d-a49c-5e65-8515-98f76a382e64") (property "Reference" "#PWR33" (at 330.2 179.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 330.2 175.26 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 330.2 179.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 330.2 179.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 330.2 179.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b83c1224-73a2-5561-86d3-971cd64187d8")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR33") (unit 1)))))
+	(wire (pts (xy 330.2 186.69) (xy 330.2 190.5)) (stroke (width 0) (type default)) (uuid "b655014d-b63e-42f6-a218-2d8ebf77ec93"))
+	(global_label "MULTI_B" (shape passive) (at 330.2 190.5 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8c387134-6172-47b2-927f-7234a9be19e5") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 60.96 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol (lib_id "enc3:R") (at 350.52 182.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1177ff0f-9ba7-5812-8e80-ee3e00e8e844") (property "Reference" "R303" (at 353.06 181.61 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.2k" (at 353.06 184.15 0) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_enc3:R_0603_1608Metric" (at 350.52 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 350.52 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Resistor" (at 350.52 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "0603WAF2201T5E" (at 350.52 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C4190" (at 350.52 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1001721e-089f-57f6-914c-a68b80029d82")) (pin "2" (uuid "44aef1b1-cc36-52cf-949f-7eee455caa56")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "R303") (unit 1)))))
+	(symbol (lib_id "enc3:+3.3V") (at 350.52 179.07 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "531fc359-9baa-521d-b402-4a734a05678a") (property "Reference" "#PWR35" (at 350.52 179.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes))) (property "Value" "+3.3V" (at 350.52 175.26 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 350.52 179.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 350.52 179.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Power symbol creates a global label with name \"+3.3V\"" (at 350.52 179.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "bbf6247c-d046-54c0-8d0d-52841b553c85")) (instances (project "enc2_v37" (path "/ea9b115f-a63b-5713-a228-df423549837a" (reference "#PWR35") (unit 1)))))
+	(wire (pts (xy 350.52 186.69) (xy 350.52 190.5)) (stroke (width 0) (type default)) (uuid "1631fa88-9cba-4414-b7e8-387ff385e3da"))
+	(global_label "MULTI_PUSH" (shape passive) (at 350.52 190.5 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6c4f5d77-2e1d-4612-b3d8-3d0d19053e72") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 60.96 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(sheet_instances (path "/" (page "1")))
+	(embedded_fonts no)
+)
