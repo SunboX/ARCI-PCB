@@ -37,7 +37,7 @@ I2C stuff:
 
 Power: 
 
-- 3.3 V LDO (AMS1117-3.3) present on the ESP32-S3 module sheet.
+- 3.3 V LDO (TLV1117LV33, input 6 V at most; AMS1117-3.3 on the first boards) present on the ESP32-S3 module sheet.
 - PCB stackup: 4-layer FR-4, 1.56 mm thickness.
 - Board outline: ARCI-SMT is ~137.0 mm x 84.0 mm; ARCI-Breakout is ~136.7 mm x 84.0 mm; meant to piggy back a Sunton ESP32-8048S050C 5" display.
 
