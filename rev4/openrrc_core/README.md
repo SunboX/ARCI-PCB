@@ -9,7 +9,7 @@ This small board goes inside the ARCI case. It takes the hand mic, PTT, UP and D
 
 53 x 25 x 1.6 mm, 2 layers, two M2.5 holes. All small parts are on the top and are fitted by the factory. You solder three plugs.
 
-The circuit is section A of [openrrc_interface](../openrrc_interface/README.md): same part names, values, plugs, holes and positions of plugs. Only the wire links LK1 to LK10 are missing, and nothing has to be sawn. The big README explains the circuit, and this one only what is special here. **The big board is parked and not for ARCI. Make changes to the core here only.**
+The circuit is section A of [openrrc_interface](../openrrc_interface/README.md): same part names, values, plugs, holes and positions of plugs. Two differences: the wire links LK1 to LK10 are missing, so nothing has to be sawn, and this board has [small filters](#filters-on-the-lead-to-the-p4) on the clock and I2C lines. The big README explains the circuit, and this one only what is special here. **The big board is parked and not for ARCI. Make changes to the core here only.**
 
 ## Plugs
 
@@ -50,11 +50,27 @@ Which holes on the P4: see [Suggested P4 pins](../openrrc_interface/README.md#su
 
 **R19 and R20 (SCL, SDA) stay EMPTY** with GPIO 7 and 8 of the Waveshare boards, which have pull-ups. Fit both (2.2k, 0603, LCSC C4190) only when the two I2C pins you use have no pull-ups.
 
+## Filters on the lead to the P4
+
+The [ES8311 user guide](https://files.waveshare.com/wiki/common/ES8311.user.Guide.pdf) asks for 30 pF from the I2S clocks to ground when they are longer than 10 cm, and strongly suggests an R-C filter on both I2C lines. The lead here can be 20 cm. All of these parts are fitted by the factory.
+
+| Line | In series | To ground, on the codec side |
+|---|---|---|
+| MCLK | R7, 100 ohm | C27, 30 pF |
+| BCLK | R8, 100 ohm | C28, 30 pF |
+| WS | R9, 100 ohm | C29, 30 pF |
+| SCL | R25, 33 ohm | C30, 22 pF |
+| SDA | R26, 33 ohm | C31, 22 pF |
+
+By calculation the clock edges at the codec take about 7 ns (100 ohm, 30 pF). At 12.288 MHz half a period is 41 ns. If a scope shows a poor MCLK, take off C27 first.
+
 ## Levels and faults
 
 All contacts close to GND, low = active. Voltages, broken wires and start-up are in the big README: [PTT, DOT and DASH](../openrrc_interface/README.md#ptt-dot-and-dash). Those numbers are for the same circuit and apply here.
 
 **Do not add a clamp to 3.3 V on PTT, DOT, DASH or UP.** DOWN has one (D10), these lines do not, on purpose. If the 3.3 V wire (J2 pin 12) breaks, the 3.3 V on this board falls. A clamp diode would then pull PTT low, and that keys the remote transmitter. D11 to D13 keep the pull-ups apart for the same reason. By calculation, 8 V on the PTT wire gives only about 4.5 mA through R16 (1k) into the P4 pin.
+
+**If the 3.3 V wire (J2 pin 12) is open, the P4 board can lose its own sound too.** U1 then has no digital supply, and its inputs may not go more than 0.3 V above that supply. So it can pull SDA and SCL low. The codec on the P4 board (0x18) is on the same two wires. R25 and R26 are too small to prevent this. This comes from the data sheet limits and is not measured. If both codecs are missing on I2C, look at this wire first.
 
 ## Screws
 
@@ -65,7 +81,7 @@ Two M2.5. No copper except ground is closer than 3.5 mm to the centre of a hole,
 - Set BIAS high and 8V EN low before anything else. Then turn on the pull-ups for PTT, DOT, DASH, UP and DOWN.
 - See PTT, DOT and DASH open for 50 ms after start, before transmit is allowed. Contact filter 5 ms. Stop transmit when the link is lost and after a longest time.
 - Codec ES8311 at address 0x19, only for recording. The codec on the P4 board stays at 0x18.
-- **Use the lowest drive strength for the I2S clocks MCLK, BCLK and WS.** Softer edges put less noise into the mic part.
+- **Use the lowest drive strength for the I2S clocks MCLK, BCLK and WS.** Softer edges put less noise into the mic part. C27 to C29 are behind the resistors on this board, so they do not calm the lead itself.
 - 8V EN on only for a mic that needs it (MC-59).
 
 Nothing in the firmware has been changed.
@@ -101,27 +117,29 @@ From their public pages, read on 29 Dec 2026. Nothing was uploaded or asked.
 
 ## Cost
 
-Calculated from prices of 28 Dec 2026, not quoted. USD, before shipping and tax, with 5 bare boards and the three plugs, without cables: **about 41 for 2 assembled (20 each), about 50 for 5 (10 each).** Of this, 31.20 is fixed: setup 8.18, stencil 1.53 and 7 Extended part types at 3.07 each. Stock: see the [big README](../openrrc_interface/README.md#cost).
+Calculated from prices of 28 Dec 2026, not quoted. USD, before shipping and tax, with 5 bare boards and the three plugs, without cables: **about 41 for 2 assembled (20 each), about 50 for 5 (10 each).** The filter parts C27 to C31, R25 and R26 came later and are not in these numbers. They are Basic parts for about 0.03 per board, plus their solder joints. Of the price, 31.20 is fixed: setup 8.18, stencil 1.53 and 7 Extended part types at 3.07 each. Stock: see the [big README](../openrrc_interface/README.md#cost).
 
 ## Checks done
 
 - Schematic check (ERC) 0 errors, 0 warnings. Board check with schematic parity (DRC) 0 errors, 0 warnings, nothing unconnected.
 - The two ground vias under U1 (ES8311) are 0.5 mm above and below the centre of the chip, between its four solder paste windows: the holes are 0.125 mm clear of the paste. Under a window, an open hole can drain solder away in the oven.
-- Pin list written from the plug tables and data sheets, against schematic and board: 210 pins, 0 differences.
-- Against section A of `openrrc_interface`: 210 pins, 0 differences in nets, values and part numbers. Only LK1 to LK10 are missing. J1, J2, J3 and both holes are in the same places.
-- Gerbers in the zip are equal to a fresh export after the ground copper was filled again. The copper in them agrees with the netlist: 266 pads and vias, 0 open, 0 short.
-- Part and placement lists: 67 parts, 29 kinds, agree with schematic and board. R19 and R20 are not in them.
+- Before the filters were added: pin list written from the plug tables and data sheets, against schematic and board, and against section A of `openrrc_interface`: 210 pins, 0 differences in nets, values and part numbers. Only LK1 to LK10 are missing.
+- After the filters were added: the pin list differs from the one before only at the five filtered lines and the ground pins of C27 to C31. J1, J2, J3 and both holes are in the same places.
+- Gerbers in the zip are equal to a fresh export after the ground copper was filled again. The copper in them agrees with the netlist: 282 pads and vias, 0 open, 0 short.
+- Part and placement lists: 74 parts, 32 kinds, agree with schematic and board. R19 and R20 are not in them.
 - The layer build-up of JLCPCB (1.6 mm, 1 oz, FR-4 with 4.5) is in the board file.
 
 ## Not verified
 
 - Everything that needs a built board: voltages, hiss and whine in the mic sound, heat, static, false keying.
 - **Condition for release: the angle of U1 (ES8311) in the placement preview.** Pin 1 must be top right with J2 at the left. See `preview_check.csv` for all parts.
+- The filters on the clock and I2C lines: look at MCLK, BCLK and SCL at U1 with a scope.
+- On the back, the 3.3 V track of the codec still crosses under BCLK, WS and DOUT (gap in the ground about 1.2 mm). It was not moved: every other way crosses these lines or the mic lines too.
 - 8 V start with the real mic: the supply may not start if the mic draws more than about 20 mA while it starts. Test it with the MC-59. If it hangs, R22 must be lower.
 - PTT, DOT and DASH: measure each to GND before you connect the P4 the first time. With no contact closed there must be no short.
 - Which JLCPCB edge rule applies, see above.
 - The case: no holder is drawn for the board, and the leads are not drawn. Print the board 1:1 and try real plugs before an order.
-- An independent review on 29 Dec 2026 found nothing to change in the circuit or the copper. It was a paper review. A second review on the same day found the two vias under the solder paste of U1. They are moved, see above.
+- An independent review on 29 Dec 2026 found nothing to change in the circuit or the copper. It was a paper review. A second review on the same day found the two vias under the solder paste of U1. They are moved, see above. Later the same day the filters were added, and R7, R8, C10, C21, FB4, TP1, TP2 and one via of BIAS were moved for them. Those reviews did not see this change.
 - D11, D12, D13 and Q1 have no room for a printed name at readable size. They and all R, C and L are in `pdf/openrrc_core_assembly_top.pdf`.
 
 ## Files
