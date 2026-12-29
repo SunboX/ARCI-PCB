@@ -1,0 +1,14 @@
+LCSC Part Number,Manufacturer Part Number,Quantity,Customer Reference,Notes
+C273530,TL3301SPF160QG,30,KeyL S1-S9 + KeyR S1-S12,Key switch. 21 needed. 30 is the price step and also covers F1-F6
+C52941386,WS2812B-MINI-V6,5,KeyL D11 + LED test,Colour LED
+C81598,1N4148W,50,KeyL D1-D9 + KeyR D1-D12,Diode SOD-123
+C17414,0805W8F1002T5E,100,KeyL R1 R2 + KeyR R1 R2 R3,10k 0805
+C17513,0805W8F1001T5E,100,KeyR R4,1k 0805
+C17630,0805W8F3300T5E,100,KeyL R4,330 ohm 0805. Only for the LED
+C28233,CL21B104KCFNNNE,10,KeyL C1 + LED test,100 nF 0805. Only for the LED
+C119313,MF1/4W-330Ω±1% T,50,LED wire and LED test,330 ohm with legs. Only for the LED
+C5665,2.54-2*5P,5,KeyL J1 + KeyR J2 + knob board J4,Box header 2x5 2.54 mm
+C11214,2.54-2*3P,5,Knob board J5,Box header 2x3 2.54 mm
+C4991936,SJ1-3525NG,2,Rear board J107 J108,3.5 mm jack. Low stock
+C5363455,1.25-4P DT 200mm 28AWG,5,Cable 21 USB sound (Waveshare P1),Plug MX1.25 4-pin with wires. Red = 5 V: do not connect
+C19184196,MX1.25-2P-200-D-A,5,Cable 6 speaker (Waveshare),Plug MX1.25 2-pin with wires

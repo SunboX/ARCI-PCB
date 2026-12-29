@@ -1,31 +1,33 @@
 # Rev 4: the new boards around the main board
 
-**Drafts, 26 Dec 2026. Do not order any of them yet.** None has been ordered or built. All pass the KiCad 10 checks (ERC and DRC). Try the mic board with the real jack and plug before you order.
+**28 Dec 2026. None has been ordered or built.** The key and mic designs have been reviewed. The knob board is new (two encoders): its encoder circuits and its layout have been reviewed, on paper only. Their factory files are in each `fab` folder. The simple rear board (`rear_io_simple`) is released for a first prototype. **The large rear board (`rear_io`), the OpenRRC core board and the OpenRRC interface board are still drafts: do not order them.** All boards in the table pass the KiCad 10 checks (ERC and DRC). Before ordering, check the 1:1 print with a real key cap for both key boards, the paper test, shaft mapping and clamp clearance for the knob board, and the real jack and plug for the mic board. If JLCPCB fits the parts, look at every diode and switch in its placement preview.
 
 > **Connecting ARCI to the ESP32-P4 board (decided 28 Dec 2026):** two separate boards, [rear_io_simple](rear_io_simple/README.md) at the back and [openrrc_core](openrrc_core/README.md) inside the case. Nothing is sawn or snapped.
 >
 > **[openrrc_interface](openrrc_interface/README.md) is the old split board. It is PARKED and not for ARCI.** Do not fix, improve or order it unless a standalone radio panel project (for example TM-V71A) is started. Changes to the mic, PTT and key circuit go into `openrrc_core` only.
 
+**To order boards, use only [ORDER.md](ORDER.md).** It names the files to upload for each board.
+
 Open the `.kicad_pro` file in KiCad 10, or look at the PDF. In KiCad, press Alt+3 in the board window for the 3D view.
 
 | Board | Step | Size, mm | KiCad project | Schematic | 3D model |
 |---|---|---|---|---|---|
-| Rear board, rev 4 draft | 1 | 150 x 25, 4 layers | [rear_io.kicad_pro](rear_io/kicad/rear_io.kicad_pro) | [PDF](rear_io/pdf/rear_io_schematic.pdf) | [STEP](rear_io/step/rear_io.step) |
-| Left keys, rev E draft | 2 | 30 x 62 | [KeyL.kicad_pro](KeyL/kicad/KeyL.kicad_pro) | [PDF](KeyL/pdf/KeyL_revE_DRAFT_schematic.pdf) | [STEP](KeyL/step/KeyL_revE_DRAFT.step) |
-| Right keys, rev D draft | 2 | 45.5 x 54.6 | [KeyR.kicad_pro](KeyR/kicad/KeyR.kicad_pro) | [PDF](KeyR/pdf/KeyR_revD_DRAFT_schematic.pdf) | [STEP](KeyR/step/KeyR_revD_DRAFT.step) |
-| Knob board V37, rev A, 2 knobs 37 apart. **Paper test first** | 2 | 21 x 77.8 | [enc2_v37.kicad_pro](encoders_V37/kicad/enc2_v37.kicad_pro) | [PDF](encoders_V37/pdf/enc2_v37_revA_schematic.pdf) | not in git |
-| Mic board, front, rev C draft | 2 | 37.4 x 23.1 with its two ears | [mic_jack.kicad_pro](mic/kicad/mic_jack.kicad_pro) | [PDF](mic/pdf/mic_jack_schematic_DRAFT.pdf) | [STEP](mic/step/mic_jack_revC_DRAFT.step) |
 | Rear board, simple, rev 4S, for a console without the RRC-1258. See its [README](rear_io_simple/README.md) | 1 | 92.5 x 25, 4 layers | [rear_io_simple.kicad_pro](rear_io_simple/kicad/rear_io_simple.kicad_pro) | [PDF](rear_io_simple/pdf/rear_io_simple_schematic.pdf) | not in git |
+| Rear board, large, rev 4 draft, for the RRC-1258 | 1 | 150 x 25, 4 layers | [rear_io.kicad_pro](rear_io/kicad/rear_io.kicad_pro) | [PDF](rear_io/pdf/rear_io_schematic.pdf) | [STEP](rear_io/step/rear_io.step) |
 | OpenRRC core, rev A, not released: hand mic, PTT and key to the ESP32-P4 board. See its [README](openrrc_core/README.md) | 1 | 53 x 25, 2 layers | [openrrc_core.kicad_pro](openrrc_core/kicad/openrrc_core.kicad_pro) | [PDF](openrrc_core/pdf/openrrc_core_schematic.pdf) | not in git |
-| **PARKED, not for ARCI:** OpenRRC interface, draft, the core plus a radio section. See its [README](openrrc_interface/README.md) | - | 53 x 82, 2 layers | [openrrc_interface.kicad_pro](openrrc_interface/kicad/openrrc_interface.kicad_pro) | [PDF](openrrc_interface/pdf/openrrc_interface_schematic.pdf) | not in git |
+| **PARKED, not for ARCI:** OpenRRC interface, draft C, the core plus a radio section. See its [README](openrrc_interface/README.md) | - | 53 x 82, 2 layers | [openrrc_interface.kicad_pro](openrrc_interface/kicad/openrrc_interface.kicad_pro) | [PDF](openrrc_interface/pdf/openrrc_interface_schematic.pdf) | not in git |
+| Left keys, rev E | 2 | 30 x 62 | [KeyL.kicad_pro](KeyL/kicad/KeyL.kicad_pro) | [PDF](KeyL/pdf/KeyL_revE_schematic.pdf) | not in git |
+| Right keys, rev D | 2 | 45.5 x 54.6 | [KeyR.kicad_pro](KeyR/kicad/KeyR.kicad_pro) | [PDF](KeyR/pdf/KeyR_revD_schematic.pdf) | not in git |
+| Knob board V37, rev A, 2 knobs 37 apart. **Paper test first** | 2 | 21 x 77.8 | [enc2_v37.kicad_pro](encoders_V37/kicad/enc2_v37.kicad_pro) | [PDF](encoders_V37/pdf/enc2_v37_revA_schematic.pdf) | not in git |
+| Mic board, front, rev C | 2 | 37.4 x 23.1 with its two ears | [mic_jack.kicad_pro](mic/kicad/mic_jack.kicad_pro) | [PDF](mic/pdf/mic_jack_schematic.pdf) | not in git |
 
-**Old audio board, do not use:** [audio](audio) (draft B, parts placed, no tracks) is replaced by the OpenRRC core board and is kept only for reference. **Its plug J2 has another pin order than J2 on the core board. Never use a lead made for one of them on the other.**
+**Old audio board, do not use:** [old/audio](old/audio) (draft B, parts placed, no tracks) is replaced by the OpenRRC core board and is kept only for reference. **Its plug J2 has another pin order than J2 on the core board. Never use a lead made for one of them on the other.**
 
-The STEP files of the present drafts are not in git yet, because they contain 3D models from part makers. See [TODO.md](../TODO.md).
+The STEP files of the key, knob and mic boards are not in git yet, because they contain 3D models from part makers. See [TODO.md](../TODO.md).
 
-The F1 to F6 board stays as it is. The main board gets one short wire for the status light, see [MAIN_BOARD_WIRE.md](KeyL/MAIN_BOARD_WIRE.md).
+The F1 to F6 board stays as it is. If you fit the status light, add the wire with a 330 ohm resistor near J14 as shown in [MAIN_BOARD_WIRE.md](KeyL/MAIN_BOARD_WIRE.md).
 
-The left key board has a status LED (WS2812B-Mini-V6) left of POWER. Test one loose LED at 3.3 V and 3.1 V before you order the board.
+The left key board has a place for a WS2812B-Mini-V6 status LED (D11), left of POWER. Fit it by hand only after a loose LED passes the bench test at 3.3 V and 3.1 V with the intended firmware. You can order KeyL with D11 left off. The keys work without it.
 
 ## Sockets
 
@@ -88,7 +90,7 @@ Two double encoders, 37 apart, the same as on the Rev 3 front and the old two-en
 
 It has two plugs. J4 (10 pins) carries both encoders. J5 (6 pins, ribbon 13) carries only GND and 3.3 V. **J17 on the main board stays empty**, and ribbon 14 is not needed. J5, J8 and J17 on the main board have the same plug: do not swap them.
 
-R301, R302 and R303 (2.2k) hold the three unused MULTI lines of J5 at 3.3 V, so that the ribbon cannot pick up false steps from the transmitter.
+R301, R302 and R303 (2.2k) hold the three unused MULTI lines of J5 at 3.3 V, so that the open lines cannot pick up false steps from noise.
 
 **Rev A, not ordered yet.** Each encoder has the same circuit as on the reviewed three-encoder board. The part places and the tracks are new. A separate layout review on 29 Dec 2026 found no errors. Later that day three small parts beside each encoder (C13, R113, R103 and C23, R213, R203) moved 0.9 mm towards the board edge: the push pin D1 is now 1.27 mm from the nearest ground pad (was 0.46), which is easier to solder by hand. Each filter now sits beside its encoder pin, on the way to J4, so no line runs round the board edge any more. Both halves of the board are the same drawing, turned 180 degrees. The factory files are in [fab](encoders_V37/fab). Before ordering:
 
@@ -100,11 +102,11 @@ R301, R302 and R303 (2.2k) hold the three unused MULTI lines of J5 at 3.3 V, so 
 ![Knob board, front](pictures/board_encoders_V37_front.png)
 ![Knob board, back](pictures/board_encoders_V37_back.png)
 
-**Old board, do not order:** [encoders_V30](encoders_V30) has three encoders, 30 apart. It is kept only for reference.
+**Old board, do not order:** [old/encoders_V30](old/encoders_V30) has three encoders, 30 apart. It is kept only for reference.
 
 ## Mic board
 
-**Rev C, draft, not for order. Kenwood pin order only; other radios need an adapter.** New since rev B: plug J2 is 1.1 mm further from the jack, solder jumper JP1 is gone, new tracks, 1 via instead of 16. It fits in the 3D model of the case. The factory files are in [DRAFT_NOT_FOR_ORDER](mic/fab/DRAFT_NOT_FOR_ORDER).
+**Rev C, not ordered yet. Kenwood pin order only; other radios need an adapter.** New since rev B: plug J2 is 1.1 mm further from the jack, solder jumper JP1 is gone, new tracks, 1 via instead of 16. It fits in the 3D model of the case. The factory files are in [fab](mic/fab).
 
 ![Mic board, front](pictures/board_mic_front.png)
 ![Mic board, back](pictures/board_mic_back.png)
@@ -114,4 +116,4 @@ R301, R302 and R303 (2.2k) hold the three unused MULTI lines of J5 at 3.3 V, so 
 - This folder is the only place where these boards are edited. The case, the build guide and the parts list with prices are in [ARCI-Enclosure](https://github.com/stianeklund/ARCI-Enclosure/blob/rev4-proposal/rev4/BUILD.md).
 - The main board is in [../ARCI](../ARCI). Its connectors must fit these boards.
 - When a board is ordered, tag that commit with board and revision, for example `KeyL-rev-D`.
-- Do not upload the `kicad` and `pdf` folders to the factory. Files in `DRAFT_NOT_FOR_ORDER` must not be uploaded at all yet.
+- Do not upload the `kicad` and `pdf` folders or the files in `fab/not_for_upload` to the factory. [ORDER.md](ORDER.md) names the files to upload. Files in `DRAFT_NOT_FOR_ORDER` (rear board) must not be uploaded at all yet.

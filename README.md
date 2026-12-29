@@ -19,7 +19,7 @@ In my specific case it's used as an interface between a RemoteRig RRC-1258 and m
 - `ARCI/ARCI-SMT.kicad_pro` - main SMT board project.
 - `ARCI/ARCI-Breakout.kicad_pro` - breakout variant (this can be mostly ignored, I stopped working on this and made the SMT variant which was produced)
 - Custom symbols/footprints live in `ARCI/ARCI-eagle-import.kicad_sym` and `ARCI/Library.pretty/`.
-- `rev4/` - five new boards around the main board (keys, encoders, microphone, rear connectors). Drafts, see [rev4/README.md](rev4/README.md).
+- `rev4/` - five new boards around the main board (keys, encoders, microphone, rear connectors). Not ordered yet, see [rev4/README.md](rev4/README.md).
 
 ## Hardware
 

@@ -20,6 +20,26 @@ On the rear plate, seen on the board from left to right:
 
 A mono plug in KEY joins ring and sleeve, so DASH is closed all the time. In straight key mode the firmware must ignore DASH.
 
+### What plugs in where
+
+| Plug | Goes to | Carries | Lead |
+|---|---|---|---|
+| H1 | ARCI-SMT J1, the upper USB-C | 5 V and USB (flash and log) | 1 |
+| H2 | ARCI-SMT J2, the lower USB-C (OTG) | USB data only (CAT). Leave the 5 V wire off | 2 |
+| H3 | P4 board, USB-C | 5 V and USB (flash and log) | 3 |
+| H4 | P4 board, plug P1 (its second USB) | USB data only, for USB sound: the microphone of the computer and the sound of the radio. **Never connect the 5 V pin of P1** | 21 |
+| H5 | display panel, its small 5 V plug | 5 V only | 8 |
+| H11 | P4 board pins, or J3 of the hand mic board | PTT, DOT and DASH | 20 |
+
+- **The picture does not go through this board.** It goes over the flat 22-pin ribbon from the socket DISPLAY on the P4 board to the panel.
+- **H3 and H5 share one current limiter (U5).** See [Power](#power-read-this-before-you-connect-it).
+- **H5:** measure plus and minus at the panel plug before the first use. Do not trust the wire colours.
+- **H4 to P1:** the pin order is the same at both ends: 1 = 5 V (open at H4), 2 = D-, 3 = D+, 4 = GND. Connect only 2, 3 and 4. P1 is a 4-pin MX1.25 plug. Keep the lead short, at most about 150 mm, with D- and D+ twisted. The PC then sees the P4 as a sound card, if the P4 firmware has USB sound switched on. The USB-C of the P4 cannot do this. Without USB sound, leave H4 empty. The pins of P1 are from the maker's schematic. The lead is not tried.
+
+Lengths and ways of the leads: [BUILD.md](https://github.com/stianeklund/ARCI-Enclosure/blob/rev4-proposal/rev4/BUILD.md), 2.10 and 8.4.
+
+### Pins of the inner plugs
+
 Inside the case, all JST XH, 2.5 mm. The names are the ones printed on the board. ARCI-SMT is the main board of ARCI. The P4 board is the Waveshare ESP32-P4 display board, and the screen is the display panel with its own 5 V lead.
 
 | Pin | H1, ARCI-SMT J1: 5V + USB | H2, ARCI-SMT J2: USB DATA | H3, P4 BOARD USB-C | H4, SPARE USB: DATA ONLY, NO 5V | H5, SCREEN 5V | H11, HAND MIC BOARD J3: PTT + KEY |

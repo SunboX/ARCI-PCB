@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 336" role="img" aria-labelledby="title desc">
+<title id="title">ES8311 exposed pad and paste apertures</title>
+<desc id="desc">Two of four stencil windows overlap 0.30 mm plated through holes, at opposite corners of the array.</desc>
+<rect width="840" height="336" rx="12" fill="#f4f7fa"/>
+<g font-family="Segoe UI, sans-serif" fill="#162e42">
+<g transform="translate(168 168) scale(160)">
+<rect x="-.85" y="-.85" width="1.7" height="1.7" fill="#f2cd93" stroke="#9c6329" stroke-width=".012"/>
+<g fill="#72b5ba" stroke="#1d666b" stroke-width=".008">
+<rect x="-.77" y="-.77" width=".69" height=".69" rx=".1725"/>
+<rect x=".08" y="-.77" width=".69" height=".69" rx=".1725"/>
+<rect x="-.77" y=".08" width=".69" height=".69" rx=".1725"/>
+<rect x=".08" y=".08" width=".69" height=".69" rx=".1725"/>
+</g>
+<g fill="#263b4d" stroke="#fff" stroke-width=".01"><circle cx="-.3" cy="-.3" r=".15"/><circle cx=".3" cy=".3" r=".15"/></g>
+</g>
+<text x="348" y="54" font-size="23" font-weight="700">U1 · Ground pad 21</text>
+<text x="348" y="84" font-size="16">Top view of both OpenRRC boards</text>
+<g font-size="17">
+<rect x="350" y="113" width="18" height="18" fill="#f2cd93"/><text x="382" y="128">1.70 × 1.70 mm solder mask opening</text>
+<rect x="350" y="149" width="18" height="18" rx="4" fill="#72b5ba"/><text x="382" y="164">Four 0.69 × 0.69 mm paste apertures</text>
+<circle cx="359" cy="194" r="9" fill="#263b4d"/><text x="382" y="200">Two 0.30 mm plated drills</text></g>
+<path d="M348 224H806" stroke="#c2cfd8"/>
+<text x="348" y="255" font-size="17" font-weight="600">Both drill mouths fall inside paste apertures.</text>
+<text x="348" y="282" font-size="16">Check via fill and stencil treatment before assembly.</text>
+</g></svg>
