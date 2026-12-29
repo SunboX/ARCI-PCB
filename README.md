@@ -53,6 +53,8 @@ Power:
 - STEP: `docs/arci-smt.step`
 - GLB: `docs/arci-smt.glb`
 
+Both were exported from the present board on 29 Dec 2026. Five parts show only their pads, because their models came from part makers: U2 (ESP32-S3 module), U7 and U8 (TCA8418), J1 and J2 (USB-C).
+
 ## Connectors & I/O highlights
 
 - UART headers labeled for radio and display: `UART1 (Radio)` and `UART2 (Display)`.
@@ -223,3 +225,10 @@ From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: 
 ## License
 
 GNU General Public License v3.0 or later
+
+### Symbols and footprints from others
+
+- [KiCad libraries](https://www.kicad.org/libraries/license/): most parts. CC BY-SA 4.0 with the KiCad exception.
+- [SnapEDA / SnapMagic](https://support.snapmagic.com/en/articles/2957814-what-is-the-license-for-symbols-and-footprints): the key switches TL3301 and TL1105, the TCA8418RTWR and the USB-C socket TYPE-C-31-M-12. CC BY-SA 4.0 with the Design Exception 1.0.
+- The ESP32-S3 module: [Espressif KiCad library](https://github.com/espressif/kicad-libraries).
+- The older ARCI-Breakout board and parts of the main board schematic: symbols and breakout footprints from Adafruit.

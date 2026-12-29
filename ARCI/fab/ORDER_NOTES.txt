@@ -1,4 +1,4 @@
-Order notes. ARCI-SMT main board, files of 29 Dec 2026, made from commit 62614cb with the Fabrication Toolkit and the settings in ../fabrication-toolkit-options.json.
+Order notes. ARCI-SMT main board, files of 29 Dec 2026, made from commit 5369760 with the Fabrication Toolkit and the settings in ../fabrication-toolkit-options.json.
 This version has not been built or tested. Order few.
 
 HOW TO ORDER AT JLCPCB
