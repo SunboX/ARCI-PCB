@@ -28,7 +28,7 @@ Noted 27 Dec 2026. The owner decided: no firmware changes now. Ask before you ma
 
 # To do: before the next push to GitHub
 
-3D models from part makers must not go online. Push only the branch `rev4-boards-clean`: the old commits of `rev4-boards` still hold such models.
+3D models from part makers must not go online. Push only `rev4-boards`. Never push or merge `old-with-maker-models`: its old commits hold such models.
 
 - [x] The key switch and the encoder have simple models of our own (`rev4/tools/simple_models.py`). The boards and footprints of KeyL, KeyR and the knob boards use them.
 - [x] The two switch models in `ARCI/Library.pretty` are removed from this branch. They are still public on `master`.

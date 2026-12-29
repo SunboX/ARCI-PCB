@@ -2,7 +2,7 @@
 
 **Decision** — Hold the standard two-socket rear board for an input-power correction before a production order. The existing layout can support a supervised engineering prototype with known sources, a controlled population and a disconnected transmitter. The front keys, mic and V37 are the best candidates for prototype orders once the mechanical checks below pass. Keep both OpenRRC designs on hold for assembly review.
 
-This review uses the working files, including local edits and untracked fabrication packages, at Git base `d01a793`. It covers ten designs including the optional large rear board. ARCI-SMT, its backups, the superseded audio board, firmware and the bought P4 boards were outside the design review. References to their behavior are interface assumptions. No design or order file was changed.
+This review uses the working files, including local edits and untracked fabrication packages, at Git base `190ec32`. It covers ten designs including the optional large rear board. ARCI-SMT, its backups, the superseded audio board, firmware and the bought P4 boards were outside the design review. References to their behavior are interface assumptions. No design or order file was changed.
 
 [Pin-by-pin comparison](pin-map.csv) · [BOM and placement comparison](assembly.csv) · [KiCad reports, analysis summaries, hashes and ngspice results](checks.zip)
 
