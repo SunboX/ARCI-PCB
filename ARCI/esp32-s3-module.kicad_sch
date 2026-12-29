@@ -5331,7 +5331,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C6119813"
+		(property "LCSC" "C45783"
 			(at 40.64 46.736 0)
 			(effects
 				(font
@@ -5544,7 +5544,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "10uF"
 			(at 149.098 39.37 0)
 			(effects
 				(font
@@ -6072,7 +6072,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C6119813"
+		(property "LCSC" "C45783"
 			(at 93.98 46.482 0)
 			(effects
 				(font
@@ -6600,7 +6600,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C6119813"
+		(property "LCSC" "C45783"
 			(at 80.01 46.482 0)
 			(effects
 				(font
@@ -6651,7 +6651,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "10uF"
 			(at 160.02 39.37 0)
 			(effects
 				(font
@@ -6686,7 +6686,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C60474"
+		(property "LCSC" "C315248"
 			(at 150.368 38.1 0)
 			(effects
 				(font
@@ -7636,7 +7636,7 @@
 				)
 			)
 		)
-		(property "Value" "AMS1117-3.3"
+		(property "Value" "TLV1117LV33"
 			(at 59.69 33.02 0)
 			(effects
 				(font
@@ -7653,7 +7653,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv1117lv.pdf"
 			(at 62.23 43.18 0)
 			(effects
 				(font
@@ -7662,7 +7662,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, ceramic-stable, 5.5V max input, SOT-223"
 			(at 59.69 36.83 0)
 			(effects
 				(font
@@ -7680,7 +7680,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C6186"
+		(property "LCSC" "C15578"
 			(at 59.69 30.48 0)
 			(effects
 				(font
@@ -8199,7 +8199,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C60474"
+		(property "LCSC" "C14445"
 			(at 196.342 43.18 0)
 			(effects
 				(font

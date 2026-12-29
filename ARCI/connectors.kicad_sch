@@ -7079,6 +7079,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C2906861"
+			(at 184.15 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "188d0628-a273-4ce6-b56f-ddae317d50cb")
 		)
@@ -7382,6 +7391,15 @@
 			)
 		)
 		(property "Sim.Pin" ""
+			(at 217.17 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2906861"
 			(at 217.17 102.87 0)
 			(effects
 				(font

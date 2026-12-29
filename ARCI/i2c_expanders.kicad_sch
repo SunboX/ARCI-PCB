@@ -3634,6 +3634,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C2906861"
+			(at 22.86 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "086125a8-7cd1-4d58-9ef0-a13062978123")
 		)
@@ -4640,6 +4649,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C60489"
+			(at 101.6 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "1583c841-d411-4e48-a387-d2a4e4fab748")
 		)
@@ -4776,6 +4794,15 @@
 			)
 		)
 		(property "Sim.Pin" ""
+			(at 95.25 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C60489"
 			(at 95.25 80.01 0)
 			(effects
 				(font
@@ -5015,6 +5042,15 @@
 			)
 		)
 		(property "Sim.Pin" ""
+			(at 30.48 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2906861"
 			(at 30.48 81.28 0)
 			(effects
 				(font
