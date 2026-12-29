@@ -1,0 +1,13 @@
+# KiCad: personal window settings, lock files, automatic backups
+*.kicad_prl
+*.lck
+fp-info-cache
+*-backups/
+
+# Board exports: they contain 3D models from part makers
+rev4/*/step/
+rev4/old/*/step/
+
+# 3D models from part makers: do not add them to this repository
+EC11EBB24C03.stp
+TL3301*.stp
