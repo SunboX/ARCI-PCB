@@ -181,7 +181,8 @@ USB lines: 0.25 mm tracks with 0.18 mm gap above solid GND, 92 ohm calculated fo
 - Gone: RJ12 and COM0, COM1, the RJ45 socket, the microphone, speaker and phones parts, H6 to H10, JP1, and the never fitted third limiter.
 - New: PTT and KEY jacks (J107, J108), H11, their protection and filters (U12, U13, C29 to C34, R35 to R40), and R41 and R42 for the `ONE_CABLE` version.
 - Moved: H5, U5 with C9, C10, R10 and R13, and the left screw hole. J101 and J102 sit 2.1 mm further out, on two board tabs, and U2 and R1 to R4 moved with them. All else that was kept is in the same place: H1 to H4 and the two other holes.
-- Jack holes: all five slots of J107 and J108 are 0.8 x 1.5 mm, as in the maker's drawing. The big board still has 0.6 mm wide slots for tip, ring and sleeve.
+- Jack holes: all five slots of J107 and J108 are 0.8 x 1.7 mm. The maker's drawing says 0.8 x 1.5 mm; they are 0.2 mm longer because JLCPCB wants a plated slot to be at least twice as long as it is wide. The big board still has 0.6 mm wide slots for tip, ring and sleeve.
+- USB-C shell slots: the two front slots of J101 and of J102 are 0.6 x 1.4 mm, as in the maker's drawing (KiCad's own footprint has 0.6 x 1.2 mm). The two rear ones are 0.6 x 1.7 mm. The big board still has KiCad's size.
 - Changed parts: R12 is 47k, U2 is SRV05-4, Y1 is C9002 (both cheaper to have fitted), F1 is 3 A, R13 is 15k.
 
 ## Fitting it in the case

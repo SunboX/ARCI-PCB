@@ -6,7 +6,7 @@ U1,pin 1 bottom left,same angle as on the big board
 U3,pin 1 bottom right. Empty in the ONE_CABLE lists,same angle as on the big board
 U4,pin 1 bottom left,"likely, same as on the big board"
 "U5, U11",pin 1 bottom right,"likely, same as on the big board"
-"J101, J102","opening at the top edge, contacts at the bottom, shell ends about 0.9 mm outside the board. All 4 shell legs must be soldered. J102 is empty in the ONE_CABLE lists",same angle as on the big board
+"J101, J102","opening at the top edge, contacts at the bottom, shell ends about 0.9 mm outside the board. Contacts in the middle of their pads, shell legs in their slots. All 4 shell legs must be soldered. J102 is empty in the ONE_CABLE lists",same angle as on the big board
 D1,cathode bar at the left,look
 D2,cathode bar at the right. Empty in the ONE_CABLE lists,look
 Y1,long side level; half a turn does not matter,"new part number, same case: look"

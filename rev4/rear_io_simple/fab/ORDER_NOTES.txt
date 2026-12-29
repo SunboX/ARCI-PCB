@@ -14,6 +14,7 @@ Tell the factory:
 - The rear edge has tabs and notches: mill it, no V-cut there. Inner corners of the tabs: radius 1.0 mm.
 - Other inner corners are drawn sharp: 2 at the cutout in the front edge, in front of H2, between H3 and C5 (13 x 5.8 mm), and 2 in each of the 2 notches for the jacks J107 and J108 in the rear edge (4.4 x 0.7 mm). They may have the radius of the milling cutter, 1.0 mm at most.
 - J101 and J102: please also solder the 4 shell legs of each socket (plated slots). There is no paste opening for them in the files.
+- All slots with pads are plated: 0.8 x 1.7 mm (J107, J108), 0.6 x 1.4 mm and 0.6 x 1.7 mm (J101, J102). Each is at least twice as long as it is wide.
 
 There are two pairs of lists. Use ONE pair:
 1. STANDARD, the one to order: rear_io_simple_rev4S_bom_jlc.csv + ..._cpl_jlc.csv: with the 5V socket J102 and the switch U3. R41 and R42 stay EMPTY.
@@ -28,6 +29,7 @@ U2 bottom left, U12 bottom left, U13 top left. The angle in the lists is NOT con
 Half a turn: U2 nearly shorts the 5 V of the PC port, U12 gives PTT all the time, U13 gives DOT and DASH all the time.
 C3 (47 uF): PLUS at the top, black bar at the bottom. C5 (220 uF): PLUS at the left, black bar at the right. PLUS must be at the white + on the board.
 The angle in the lists is NOT confirmed for C3 and C5 either. The wrong way round they can fail, get hot or burst. In the ONE_CABLE lists both are empty.
+J101 and J102: the contacts must sit in the middle of their pads and the 4 shell legs in their slots.
 Look at every other part too, see rear_io_simple_rev4S_preview_check.csv.
 When the boards arrive: look at the shell legs of J101 and J102. If they are not soldered, solder them by hand.
 First use with a real station: only with display firmware that turns on its pull-ups, lets them settle, and sees PTT, DOT and DASH open for 50 ms before it passes PTT and keying on. A false PTT or key keys the remote transmitter. See README.md.
