@@ -106,6 +106,7 @@ Calculated from prices of 28 Dec 2026, not quoted. USD, before shipping and tax,
 ## Checks done
 
 - Schematic check (ERC) 0 errors, 0 warnings. Board check with schematic parity (DRC) 0 errors, 0 warnings, nothing unconnected.
+- The two ground vias under U1 (ES8311) are 0.5 mm above and below the centre of the chip, between its four solder paste windows: the holes are 0.125 mm clear of the paste. Under a window, an open hole can drain solder away in the oven.
 - Pin list written from the plug tables and data sheets, against schematic and board: 210 pins, 0 differences.
 - Against section A of `openrrc_interface`: 210 pins, 0 differences in nets, values and part numbers. Only LK1 to LK10 are missing. J1, J2, J3 and both holes are in the same places.
 - Gerbers in the zip are equal to a fresh export after the ground copper was filled again. The copper in them agrees with the netlist: 266 pads and vias, 0 open, 0 short.
@@ -120,7 +121,7 @@ Calculated from prices of 28 Dec 2026, not quoted. USD, before shipping and tax,
 - PTT, DOT and DASH: measure each to GND before you connect the P4 the first time. With no contact closed there must be no short.
 - Which JLCPCB edge rule applies, see above.
 - The case: no holder is drawn for the board, and the leads are not drawn. Print the board 1:1 and try real plugs before an order.
-- An independent review on 29 Dec 2026 found nothing to change in the circuit or the copper. It was a paper review.
+- An independent review on 29 Dec 2026 found nothing to change in the circuit or the copper. It was a paper review. A second review on the same day found the two vias under the solder paste of U1. They are moved, see above.
 - D11, D12, D13 and Q1 have no room for a printed name at readable size. They and all R, C and L are in `pdf/openrrc_core_assembly_top.pdf`.
 
 ## Files
