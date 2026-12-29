@@ -2166,7 +2166,7 @@
 				)
 			)
 		)
-		(property "Note" "option: MIC to MIC GND"
+		(property "Note" "C1 option: MIC to MIC GND"
 			(at 91.44 134.62 0)
 			(hide yes)
 			(effects
@@ -2288,7 +2288,7 @@
 				)
 			)
 		)
-		(property "Note" "option: MIC GND to shield"
+		(property "Note" "C2 option: MIC GND to shield"
 			(at 111.76 134.62 0)
 			(hide yes)
 			(effects
@@ -2410,7 +2410,7 @@
 				)
 			)
 		)
-		(property "Note" "option: MIC to shield"
+		(property "Note" "C3 option: MIC to shield"
 			(at 132.08 134.62 0)
 			(hide yes)
 			(effects
@@ -2532,7 +2532,7 @@
 				)
 			)
 		)
-		(property "Note" "option: PTT to shield"
+		(property "Note" "C4 option: PTT to shield"
 			(at 152.4 134.62 0)
 			(hide yes)
 			(effects

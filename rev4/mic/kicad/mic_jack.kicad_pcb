@@ -857,7 +857,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Note" "option: MIC to shield"
+		(property "Note" "C3 option: MIC to shield"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -1202,7 +1202,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Note" "option: MIC GND to shield"
+		(property "Note" "C2 option: MIC GND to shield"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -1369,7 +1369,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Note" "option: PTT to shield"
+		(property "Note" "C4 option: PTT to shield"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -1536,7 +1536,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Note" "option: MIC to MIC GND"
+		(property "Note" "C1 option: MIC to MIC GND"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -2514,7 +2514,7 @@
 			)
 		)
 	)
-	(gr_text "REV C DRAFT"
+	(gr_text "REV C"
 		(at 89 107 0)
 		(layer "F.SilkS")
 		(uuid "c402c56c-99d9-5d8c-a5ad-22464a9fdc6d")

@@ -10,7 +10,7 @@
 	(title_block
 		(title "Key board right (KeyR), 2x5 box header")
 		(date "2026-12-27")
-		(rev "D DRAFT")
+		(rev "D")
 		(comment 1 "160 gf switches. For the 254 mm case, bosses 6.4 mm or less")
 		(comment 2 "Print the outline 1:1 before ordering")
 	)
@@ -9013,7 +9013,7 @@
 			(justify left mirror)
 		)
 	)
-	(gr_text "RIGHT KEYS REV D DRAFT"
+	(gr_text "RIGHT KEYS REV D"
 		(at 72.2 102.6 0)
 		(layer "B.SilkS")
 		(uuid "86ac6771-b6d4-438d-aef3-f1c450ea823d")
