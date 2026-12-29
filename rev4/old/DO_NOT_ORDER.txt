@@ -1,0 +1,4 @@
+Old boards, kept only for reference. Do not order them.
+encoders_V30: three encoders. Replaced by ../encoders_V37 (two encoders).
+What to order: ../ORDER.md
+audio: first audio board, draft B, no tracks. Replaced by ../openrrc_core. Its plug J2 has another pin order: never mix their leads.

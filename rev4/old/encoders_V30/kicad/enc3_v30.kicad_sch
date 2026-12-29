@@ -1,5 +1,5 @@
 (kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "ea9b115f-a63b-5713-a228-df423549837a") (paper "A3")
-(title_block (title "Encoder board V30, 3 dual encoders, 30 mm apart") (rev "C DRAFT") (comment 1 "Heights 47 / 17 / -13 mm in the case. Not the board V24 or V27"))
+(title_block (title "Encoder board V30, 3 dual encoders, 30 mm apart") (rev "C") (comment 1 "Heights 47 / 17 / -13 mm in the case. Not the board V24 or V27"))
 (lib_symbols (symbol "enc3:R"
 		(pin_numbers
 			(hide yes)
