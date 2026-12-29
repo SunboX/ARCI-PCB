@@ -19,13 +19,13 @@ In my specific case it's used as an interface between a RemoteRig RRC-1258 and m
 - `ARCI/ARCI-SMT.kicad_pro` - main SMT board project.
 - `ARCI/ARCI-Breakout.kicad_pro` - breakout variant (this can be mostly ignored, I stopped working on this and made the SMT variant which was produced)
 - Custom symbols/footprints live in `ARCI/ARCI-eagle-import.kicad_sym` and `ARCI/Library.pretty/`.
-- `rev4/` - five new boards around the main board (keys, encoders, microphone, rear connectors). Not ordered yet, see [rev4/README.md](rev4/README.md).
+- `rev4/` - the new boards around the main board: keys, encoders, microphone, rear connectors. None has been built or tested yet. See [rev4/README.md](rev4/README.md), and [rev4/ORDER.md](rev4/ORDER.md) for the files to order from.
 
 ## Hardware
 
 - MCU: ESP32-S3 module
 - USB: 2x USB-C with ESD protection; native USB D+/D- routed to the ESP32-S3 for CDC
-- USB to UART is CH340C but I also experimented with CH340C (currently DNP)
+- USB to UART is a CP2102N
 
 ARCI and it's enclosure is effectively a "radio without the RF", meaning we need quite a bit of IO:
 
@@ -45,6 +45,8 @@ Power:
 
 ### ARCI-SMT
 
+The pictures show the first boards (January 2026).
+
 ![ARCI-SMT top](docs/arci-smt-top.svg)
 ![ARCI-SMT bottom](docs/arci-smt-bottom.svg)
 
@@ -62,7 +64,9 @@ Both were exported from the present board on 29 Dec 2026. Five parts show only t
 - Switch matrix connectors for left/right key matrices and an F‑button matrix.
 - I/O interrupt connector plus spare I/O headers for the PCF8575 and TCA8418.
 
-## Connector pinout (from `ARCI/connectors.kicad_sch`)
+## Connector pinout (from `ARCI/ARCI-SMT.kicad_pcb`)
+
+Pin 1 has the pad with corners, the other pads are round or oval. **Until 29 December 2026 the tables for J4 to J9, J12, J14 and J15 had a wrong pin order.** The boards themselves did not change there. Check any cable that you made from the old tables.
 
 ### J3 - VFO Encoder
 
@@ -79,81 +83,81 @@ From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: 
 
 | Pin | Net |
 | --- | --- |
-| 1 | ENC 1 D1 |
-| 2 | ENC 1 B2 |
+| 1 | ENC 1 A1 |
+| 2 | ENC 1 A2 |
 | 3 | ENC 1 B1 |
-| 4 | ENC 1 A2 |
-| 5 | ENC 1 A1 |
-| 6 | ENC 2 A1 |
-| 7 | ENC 2 A2 |
+| 4 | ENC 1 B2 |
+| 5 | ENC 1 D1 |
+| 6 | ENC 2 D1 |
+| 7 | ENC 2 B2 |
 | 8 | ENC 2 B1 |
-| 9 | ENC 2 B2 |
-| 10 | ENC 2 D1 |
+| 9 | ENC 2 A2 |
+| 10 | ENC 2 A1 |
 
 ### J5 - Multi Encoder Connector
 
 | Pin | Net |
 | --- | --- |
-| 1 | Multi-Knob CLK |
+| 1 | GND |
 | 2 | Multi-Knob SW |
-| 3 | GND |
-| 4 | +3.3V |
+| 3 | Multi-Knob CLK |
+| 4 | not connected |
 | 5 | Multi-Knob DT |
-| 6 | NC/unnamed |
+| 6 | +3.3V |
 
 ### J6 - Right Switch Matrix Connector
 
 | Pin | Net |
 | --- | --- |
-| 1 | R1_Right |
-| 2 | C1_Right |
-| 3 | R2_Right |
-| 4 | C2_Right |
+| 1 | GND |
+| 2 | +3.3V |
+| 3 | R4_Right |
+| 4 | not connected |
 | 5 | R3_Right |
 | 6 | C3_Right |
-| 7 | R4_Right |
-| 8 | NC/unnamed |
-| 9 | GND |
-| 10 | +3.3V |
+| 7 | R2_Right |
+| 8 | C2_Right |
+| 9 | R1_Right |
+| 10 | C1_Right |
 
 ### J7 - Left Switch Matrix Connector
 
 | Pin | Net |
 | --- | --- |
-| 1 | R1_Left |
-| 2 | C1_Left |
-| 3 | R2_Left |
-| 4 | C2_Left |
+| 1 | GND |
+| 2 | R5_Left |
+| 3 | R4_Left |
+| 4 | not connected |
 | 5 | R3_Left |
 | 6 | +3.3V |
-| 7 | R4_Left |
-| 8 | NC/unnamed |
-| 9 | GND |
-| 10 | R5_Left |
+| 7 | R2_Left |
+| 8 | C2_Left |
+| 9 | R1_Left |
+| 10 | C1_Left |
 
 ### J8 - I/O Interrupts Connector
 
 | Pin | Net |
 | --- | --- |
-| 1 | TCA2_INT |
+| 1 | GND |
 | 2 | PCF8575 INT |
-| 3 | GND |
-| 4 | +3.3V |
+| 3 | TCA2_INT |
+| 4 | not connected |
 | 5 | TCA1_INT |
-| 6 | NC/unnamed |
+| 6 | +3.3V |
 
 ### J9 - F Button Switch Matrix Connector
 
 | Pin | Net |
 | --- | --- |
-| 1 | R2_F |
+| 1 | GND |
 | 2 | R3_F3 |
-| 3 | GND |
-| 4 | NC/unnamed |
-| 5 | C2_F |
-| 6 | NC/unnamed |
-| 7 | C1_F |
-| 8 | NC/unnamed |
+| 3 | R2_F |
+| 4 | R1_F |
+| 5 | C1_F |
+| 6 | not connected |
+| 7 | C2_F |
+| 8 | +3.3V |
 
 ### J10 - Conn_01x06
 
@@ -182,11 +186,11 @@ From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: 
 
 | Pin | Net |
 | --- | --- |
-| 1 | GPIO4 |
-| 2 | GPIO5 |
+| 1 | GND |
+| 2 | GPIO7 |
 | 3 | GPIO6 |
-| 4 | GPIO7 |
-| 5 | GND |
+| 4 | GPIO5 |
+| 5 | GPIO4 |
 
 ### J13 - UART2 (Display)
 
@@ -202,25 +206,25 @@ From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: 
 
 | Pin | Net |
 | --- | --- |
-| 1 | GPIO46 |
-| 2 | GPIO9 |
+| 1 | GND |
+| 2 | GPIO8 |
 | 3 | GPIO10 |
-| 4 | GPIO8 |
-| 5 | GND |
-| 6 | NC/unnamed |
+| 4 | GPIO9 |
+| 5 | GPIO46 |
+| 6 | GPIO3 |
 
 ### J15 - Conn_01x04
 
 | Pin | Net |
 | --- | --- |
-| 1 | GPIO48 |
+| 1 | GND |
 | 2 | GPIO47 |
-| 3 | GND |
-| 4 | NC/unnamed |
+| 3 | GPIO48 |
+| 4 | GPIO45 |
 
 ## Notes
 
-- Connector pinout tables reflect schematic net labels verbatim (for example, `GPI40` appears as labeled).
+- The pinout tables use the net names of the board. The board calls GPIO40 `GPI40`, and +3.3V `ESP_3.3VIN`.
 
 ## License
 
