@@ -1,0 +1,15 @@
+DRAFT, NOT FOR ORDER. OpenRRC interface board, draft C, 29 Dec 2026. Not released by the owner. Nothing has been ordered or built.
+The core only is meant to be the first build. The FULL build (with the radio section) is NOT released: panel current unknown, it goes through the P4's USB power path, a panel short can restart the P4, and the voltage limit of the panel supply is not tested.
+
+Board: 53 x 82 x 1.6 mm, 2 layers, 1 oz. All parts on top. Economic assembly. One design, one outline. The dashed line is only print: no V-cut, no slots, no holes. Do not score, snap or bend the board. The owner saws it later with a fine saw.
+R19 and R20 (marked LEAVE EMPTY) must stay empty. They are in no list.
+J104 and J105 reach 3 mm outside the bottom edge, J103 0.24 mm. They are soldered by hand later.
+
+There are two pairs of lists. Use ONE pair. The gerber file is the same for both.
+1. FULL: openrrc_interface_DRAFT_FULL_bom_jlc.csv + ..._FULL_cpl_jlc.csv: core and radio section, 127 parts.
+2. CORE_ONLY: openrrc_interface_DRAFT_CORE_ONLY_bom_jlc.csv + ..._CORE_ONLY_cpl_jlc.csv: core only, 67 parts. The radio section stays empty.
+
+RELEASE CONDITION: look at every part of ..._preview_check.csv in the placement preview, with the core at the top.
+U1 (ES8311): pin 1 TOP RIGHT, at the white triangle. Its angle in the lists is not confirmed.
+All parts in SOT-23 cases: pin 1 at the white triangle.
+Buy the parts of the hand-solder list and try them on a 1:1 print first.

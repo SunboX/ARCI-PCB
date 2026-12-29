@@ -1,0 +1,9 @@
+Designator,Qty per board,Section,Part,Maker,MPN,LCSC Part #,Note
+J1,1,core,"PHD 2x5, 2.0 mm",JST,B10B-PHDSS(LF)(SN),C471519,mic lead
+J2,1,core,"PHD 2x10, 2.0 mm",JST,B20B-PHDSS(LF)(SN),C471521,lead A to the P4
+J3,1,core,"PH 5-pin, 2.0 mm",JST,B5B-PH-K(LF)(SN),C594260,"lead 1 to 1 to H11 on the rear board, only in ARCI"
+J101,1,radio,"XH 8-pin, 2.5 mm",JST,B8B-XH-A(LF)(SN),C157972,lead B to the P4
+J102,1,radio,"XH 6-pin, 2.5 mm",JST,B6B-XH-A(LF)(SN),C144397,radio plug
+J103,1,radio,RJ45 socket,Connfly,DS1128-09-S8B8X,C86578,hand mic
+"J104, J105",2,radio,3.5 mm stereo jack,see LCSC,PJ-307C,C16684,PTT and KEY
+LK1 to LK10,10,both,bare wire 0.6 to 0.8 mm,,,,5 mm between the holes. Only when the board is NOT cut

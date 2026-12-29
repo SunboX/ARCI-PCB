@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "rear_io")(type "KiCad")(uri "${KIPRJMOD}/rear_io.pretty")(options "")(descr "JST PHD 2x5"))
+)

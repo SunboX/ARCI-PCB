@@ -1,0 +1,4 @@
+Designator,Qty per board,Part,Maker,MPN,LCSC Part #,Note
+J1,1,"PHD 2x5, 2.0 mm",JST,B10B-PHDSS(LF)(SN),C471519,lead to the front mic board
+J2,1,"PHD 2x10, 2.0 mm",JST,B20B-PHDSS(LF)(SN),C471521,lead to the P4 board
+J3,1,"PH 5-pin, 2.0 mm",JST,B5B-PH-K(LF)(SN),C594260,lead 1 to 1 to H11 on the rear board

@@ -79,10 +79,6 @@
         [
           "silk_over_copper|20723809|25342218|7ae91700-0763-41ca-83ec-1d1a5c99364a|00000000-0000-0000-0000-000000000000",
           ""
-        ],
-        [
-          "unconnected_items|26662500|67600000|F.Cu|4|e4557066-04ac-4d88-9d52-08cacbc5bb67|aa476a3e-af41-4cb0-a69b-5f396a381231",
-          ""
         ]
       ],
       "meta": {
@@ -691,11 +687,11 @@
       },
       {
         "netclass": "GEN_IO",
-        "pattern": "RTS"
+        "pattern": "~{RTS}"
       },
       {
         "netclass": "GEN_IO",
-        "pattern": "DTR"
+        "pattern": "~{DTR}"
       },
       {
         "netclass": "GEN_IO",

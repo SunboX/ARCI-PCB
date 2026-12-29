@@ -19,6 +19,7 @@ In my specific case it's used as an interface between a RemoteRig RRC-1258 and m
 - `ARCI/ARCI-SMT.kicad_pro` - main SMT board project.
 - `ARCI/ARCI-Breakout.kicad_pro` - breakout variant (this can be mostly ignored, I stopped working on this and made the SMT variant which was produced)
 - Custom symbols/footprints live in `ARCI/ARCI-eagle-import.kicad_sym` and `ARCI/Library.pretty/`.
+- `rev4/` - five new boards around the main board (keys, encoders, microphone, rear connectors). Not ordered yet, see [rev4/README.md](rev4/README.md).
 
 ## Hardware
 
@@ -36,7 +37,7 @@ I2C stuff:
 
 Power: 
 
-- 3.3 V LDO (AMS1117-3.3) present on the ESP32-S3 module sheet.
+- 3.3 V LDO (TLV1117LV33, input 6 V at most; AMS1117-3.3 on the first boards) present on the ESP32-S3 module sheet.
 - PCB stackup: 4-layer FR-4, 1.56 mm thickness.
 - Board outline: ARCI-SMT is ~137.0 mm x 84.0 mm; ARCI-Breakout is ~136.7 mm x 84.0 mm; meant to piggy back a Sunton ESP32-8048S050C 5" display.
 
@@ -52,6 +53,8 @@ Power:
 - STEP: `docs/arci-smt.step`
 - GLB: `docs/arci-smt.glb`
 
+Both were exported from the present board on 29 Dec 2026. Five parts show only their pads, because their models came from part makers: U2 (ESP32-S3 module), U7 and U8 (TCA8418), J1 and J2 (USB-C).
+
 ## Connectors & I/O highlights
 
 - UART headers labeled for radio and display: `UART1 (Radio)` and `UART2 (Display)`.
@@ -63,12 +66,14 @@ Power:
 
 ### J3 - VFO Encoder
 
-| Pin | Net |
-| --- | --- |
-| 1 | NC/unnamed |
-| 2 | NC/unnamed |
-| 3 | NC/unnamed |
-| 4 | NC/unnamed |
+From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: pin 4 is next to the printed `J3`, pin 1 is at the J16 end. Wire colours are those of the Nidec RMS20-250-201-1. No protection on the board: check the plug before you connect it.
+
+| Pin | Signal | ESP32-S3 | Encoder wire |
+| --- | --- | --- | --- |
+| 1 | +3.3V | - | red |
+| 2 | VFO Enc A | GPIO2 | white |
+| 3 | VFO Enc B | GPIO1 | brown |
+| 4 | GND | - | black |
 
 ### J4 - Encoder Connector
 
@@ -154,20 +159,24 @@ Power:
 
 | Pin | Net |
 | --- | --- |
-| 1 | GPIO36 |
-| 2 | GPIO37 |
+| 1 | GND |
+| 2 | GPIO40 |
 | 3 | GPIO39 |
-| 4 | GPI40 |
-| 5 | GND |
-| 6 | NC/unnamed |
+| 4 | not connected |
+| 5 | not connected |
+| 6 | not connected |
+
+From the ARCI-SMT layout. Pins 4 to 6 went to GPIO35 to GPIO37 on the first boards. The ESP32-S3 module N16R8 uses those three pins for its own memory, so they are no longer connected.
 
 ### J11 - UART1 (Radio)
 
-| Pin | Net |
-| --- | --- |
-| 1 | UART1 TX |
-| 2 | UART1 RX |
-| 3 | GND |
+From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: pin 3 is next to the printed `J11`. **5 V TTL** signals for the TTL port of the radio, through the buffers U11 and U12. Never connect RS-232 to them. The first boards have no buffers: there the signals are 3.3 V and go straight to the ESP32-S3.
+
+| Pin | Signal | ESP32-S3 |
+| --- | --- | --- |
+| 1 | GND | - |
+| 2 | UART1 TX (output) | GPIO17 |
+| 3 | UART1 RX (input) | GPIO18 |
 
 ### J12 - Conn_01x05
 
@@ -181,11 +190,13 @@ Power:
 
 ### J13 - UART2 (Display)
 
-| Pin | Net |
-| --- | --- |
-| 1 | UART2 TX |
-| 2 | UART2 RX |
-| 3 | GND |
+From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: pin 1 is next to the printed `J13`. 3.3 V signals, never connect RS-232 to them.
+
+| Pin | Signal | ESP32-S3 |
+| --- | --- | --- |
+| 1 | GND | - |
+| 2 | UART2 RX (input) | GPIO11 |
+| 3 | UART2 TX (output) | GPIO12 |
 
 ### J14 - Conn_01x06
 
@@ -214,3 +225,10 @@ Power:
 ## License
 
 GNU General Public License v3.0 or later
+
+### Symbols and footprints from others
+
+- [KiCad libraries](https://www.kicad.org/libraries/license/): most parts. CC BY-SA 4.0 with the KiCad exception.
+- [SnapEDA / SnapMagic](https://support.snapmagic.com/en/articles/2957814-what-is-the-license-for-symbols-and-footprints): the key switches TL3301 and TL1105, the TCA8418RTWR and the USB-C socket TYPE-C-31-M-12. CC BY-SA 4.0 with the Design Exception 1.0.
+- The ESP32-S3 module: [Espressif KiCad library](https://github.com/espressif/kicad-libraries).
+- The older ARCI-Breakout board and parts of the main board schematic: symbols and breakout footprints from Adafruit.

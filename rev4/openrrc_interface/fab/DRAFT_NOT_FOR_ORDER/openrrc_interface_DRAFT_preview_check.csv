@@ -1,0 +1,43 @@
+Part,Type,"In the JLC preview (core at the top, jacks at the bottom)",How sure
+D1,SD12C,works both ways (two-way part),half a turn does not matter
+D2,BAT54S,pin 1 TOP RIGHT (white triangle),"likely right (180 added in the list, as is usual for this case), look"
+D3,B5819W,cathode bar BOTTOM,look. A turned diode does not work
+D4,SD12C,works both ways (two-way part),half a turn does not matter
+D5,SD12C,works both ways (two-way part),half a turn does not matter
+D6,SD12C,works both ways (two-way part),half a turn does not matter
+D9,B5819W,cathode bar RIGHT,look. A turned diode does not work
+D10,BAT54S,pin 1 TOP LEFT (white triangle),"likely right (180 added in the list, as is usual for this case), look"
+D11,1N4148WS,cathode bar RIGHT,look. A turned diode does not work
+D12,1N4148WS,cathode bar RIGHT,look. A turned diode does not work
+D13,1N4148WS,cathode bar RIGHT,look. A turned diode does not work
+D101,SS34,cathode bar RIGHT,look. A turned diode does not work
+D102,1N4148WS,cathode bar BOTTOM,look. A turned diode does not work
+D103,SD12C,works both ways (two-way part),half a turn does not matter
+D104,SD12C,works both ways (two-way part),half a turn does not matter
+D105,SD12C,works both ways (two-way part),half a turn does not matter
+D106,SD12C,works both ways (two-way part),half a turn does not matter
+D107,SD12C,works both ways (two-way part),half a turn does not matter
+D108,SD12C,works both ways (two-way part),half a turn does not matter
+D109,SD12C,works both ways (two-way part),half a turn does not matter
+D110,SD12C,works both ways (two-way part),half a turn does not matter
+D111,SD12C,works both ways (two-way part),half a turn does not matter
+D112,SD12C,works both ways (two-way part),half a turn does not matter
+D113,BZT52B10,cathode bar RIGHT,look. A turned diode does not work
+D114,SD12C,works both ways (two-way part),half a turn does not matter
+Q1,AO3401A,pin 1 TOP LEFT (white triangle),"likely right (180 added in the list, as is usual for this case), look"
+Q101,AO3400A,pin 1 TOP LEFT (white triangle),"likely right (180 added in the list, as is usual for this case), look"
+Q102,MMBT3904,pin 1 BOTTOM RIGHT (white triangle),"likely right (180 added in the list, as is usual for this case), look"
+U1,ES8311,pin 1 TOP RIGHT (white triangle),LOOK. RELEASE CONDITION: angle for this part number not confirmed
+U3,ME6211C33,pin 1 TOP LEFT (white triangle),"likely right (180 added in the list, as is usual for this case), look"
+U4,TPS2553,pin 1 TOP LEFT (white triangle),"likely right (180 added in the list, as is usual for this case), look"
+U5,MT3608,pin 1 BOTTOM RIGHT (white triangle),"likely right (180 added in the list, as is usual for this case), look"
+U101,TPS2553,pin 1 TOP LEFT (white triangle),"likely right (180 added in the list, as is usual for this case), look"
+U102,MT3608,pin 1 BOTTOM RIGHT (white triangle),"likely right (180 added in the list, as is usual for this case), look"
+U103,ME6211C33,pin 1 TOP LEFT (white triangle),"likely right (180 added in the list, as is usual for this case), look"
+U104,74LVC1T45,pin 1 TOP LEFT (white triangle),"likely right (180 added in the list, as is usual for this case), look"
+U105,74LVC1T45,pin 1 TOP LEFT (white triangle),"likely right (180 added in the list, as is usual for this case), look"
+"L1, L101",10uH,half a turn does not matter,
+"all R, C and FB",,half a turn does not matter,
+"R19, R20",2k2 EMPTY,"must stay EMPTY, they are not in the lists",fit only by the rule in the README
+"J1 to J3, J101 to J105",,"must stay EMPTY, they are not in the lists",soldered by hand
+"LK1 to LK10, JP1 to JP3, TP, MH",,no parts,

@@ -1,0 +1,221 @@
+(kicad_symbol_lib (version 20241209) (generator "kicad_symbol_editor") (generator_version "9.0")
+(symbol "ES8311" (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at -12.7 24.13 0) (effects (font (size 1.27 1.27))))
+(property "Value" "ES8311" (at 10.16 24.13 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_DFN_QFN:UQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm" (at 0 -35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "https://www.lcsc.com/product-detail/C962342.html" (at 0 -38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "Low power mono audio codec, I2S and I2C, QFN-20. Pins from Everest data sheet Rev 10.0" (at 0 -40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "ES8311_0_1" (rectangle (start -15.24 20.32) (end 15.24 -27.94) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "ES8311_1_1" (pin input line (at -17.78 15.24 0) (length 2.54) (name "MIC1P" (effects (font (size 1.27 1.27)))) (number "18" (effects (font (size 1.27 1.27)))))
+(pin input line (at -17.78 5.08 0) (length 2.54) (name "MIC1N" (effects (font (size 1.27 1.27)))) (number "17" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -17.78 -5.08 0) (length 2.54) (name "ADCVREF" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -17.78 -10.16 0) (length 2.54) (name "DACVREF" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27)))))
+(pin passive line (at -17.78 -15.24 0) (length 2.54) (name "VMID" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27)))))
+(pin input line (at 17.78 15.24 180) (length 2.54) (name "MCLK" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+(pin bidirectional line (at 17.78 10.16 180) (length 2.54) (name "SCLK" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+(pin bidirectional line (at 17.78 5.08 180) (length 2.54) (name "LRCK" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
+(pin output line (at 17.78 0 180) (length 2.54) (name "ASDOUT" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+(pin input line (at 17.78 -5.08 180) (length 2.54) (name "DSDIN" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))
+(pin input line (at 17.78 -10.16 180) (length 2.54) (name "CCLK" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+(pin bidirectional line (at 17.78 -12.7 180) (length 2.54) (name "CDATA" (effects (font (size 1.27 1.27)))) (number "19" (effects (font (size 1.27 1.27)))))
+(pin input line (at 17.78 -15.24 180) (length 2.54) (name "CE" (effects (font (size 1.27 1.27)))) (number "20" (effects (font (size 1.27 1.27)))))
+(pin output line (at 17.78 -20.32 180) (length 2.54) (name "OUTP" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27)))))
+(pin output line (at 17.78 -22.86 180) (length 2.54) (name "OUTN" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at -7.62 22.86 270) (length 2.54) (name "PVDD" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at -2.54 22.86 270) (length 2.54) (name "DVDD" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at 7.62 22.86 270) (length 2.54) (name "AVDD" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at -7.62 -30.48 90) (length 2.54) (name "DGND" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at 0 -30.48 90) (length 2.54) (name "AGND" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27)))))
+(pin power_in line (at 7.62 -30.48 90) (length 2.54) (name "EP" (effects (font (size 1.27 1.27)))) (number "21" (effects (font (size 1.27 1.27))))))
+(embedded_fonts no))
+(symbol "TPS2553DBV"
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at -7.62 8.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "TPS2553DBV"
+		(at 2.54 8.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(at 0 -17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(hide yes)
+	)
+	(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2553.pdf"
+		(at 0 -20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(hide yes)
+	)
+	(property "Description" "Current limited power switch, limit set by resistor, enable active high, reverse voltage protection, SOT-23-6"
+		(at 0 -22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(hide yes)
+	)
+	(property "ki_keywords" "USB power switch current limit"
+		(at 0 0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(hide yes)
+	)
+	(property "ki_fp_filters" "SOT?23*"
+		(at 0 0 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(hide yes)
+	)
+	(symbol "TPS2553DBV_0_1"
+		(rectangle
+			(start -7.62 7.62)
+			(end 7.62 -7.62)
+			(stroke
+				(width 0.254)
+				(type default)
+			)
+			(fill
+				(type background)
+			)
+		)
+	)
+	(symbol "TPS2553DBV_1_1"
+		(pin power_in line
+			(at -10.16 5.08 0)
+			(length 2.54)
+			(name "IN"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "1"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin input line
+			(at -10.16 0 0)
+			(length 2.54)
+			(name "EN"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "3"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin passive line
+			(at -10.16 -5.08 0)
+			(length 2.54)
+			(name "ILIM"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "5"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin power_out line
+			(at 10.16 5.08 180)
+			(length 2.54)
+			(name "OUT"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "6"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin open_collector line
+			(at 10.16 -5.08 180)
+			(length 2.54)
+			(name "~{FAULT}"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "4"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin power_in line
+			(at 0 -10.16 90)
+			(length 2.54)
+			(name "GND"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "2"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
+)

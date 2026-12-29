@@ -1,0 +1,24 @@
+Order notes. ARCI-SMT main board, files of 29 Dec 2026, made from commit 5369760 with the Fabrication Toolkit and the settings in ../fabrication-toolkit-options.json.
+This version has not been built or tested. Order few.
+
+HOW TO ORDER AT JLCPCB
+1. Upload ARCI-SMT_gerbers.zip. Settings: 4 layers, 1.6 mm, single board, stack-up JLC04161H-7628, outer copper 1 oz, inner 0.5 oz. Board: 137.1 x 84.1 mm. The smallest holes are 0.2 mm (under U5). The quote may show an extra charge for them.
+2. PCB assembly, top side. Confirm parts placement: yes.
+3. Upload ARCI-SMT_bom_jlc.csv and ARCI-SMT_cpl_jlc.csv. 107 parts, 48 lines.
+4. Check the preview as written below. ARCI-SMT_pin1_top.png shows a red dot at pin 1 of each part with a direction.
+
+BEFORE YOU PAY, in the placement preview, with the USB sockets at the left:
+- D4: the cut corner must be BOTTOM RIGHT. New part, the angle in the list is NOT confirmed. Half a turn swaps 5 V and ground and can destroy the LED.
+- U7: pin 1 TOP RIGHT. U8: pin 1 TOP LEFT. The Toolkit has no angle correction for this footprint name, so the angle in the list is NOT confirmed. A quarter turn is possible.
+- U11: pin 1 BOTTOM LEFT. U12: pin 1 TOP RIGHT. U13: pin 1 BOTTOM RIGHT. New parts.
+- U1, U3, U4, U5, U9: pin 1 top left. U2: pin 1 top left. U6: pin 1 bottom left. Q1, Q2: pin 1 bottom left.
+- D5, D6: the bar at the right. D1: cathode at the right. D2, D3: cathode at the left.
+- Connectors: pin 1 as on the picture. J1 and J2 must open to the left edge.
+
+Not fitted, and not in the lists: J10, J12, J14, J15, R16, R21 to R23, R35 to R37, test points.
+J3 to J9, J11, J13, J16 and J17 have through-hole pins. To solder them yourself, remove them from both lists.
+
+STOCK at JLCPCB on 29 Dec 2026: every part was in stock. Lowest: C601937 (J9) 1058, C429963 (J16) 2257, C601936 (J5, J8, J17) 3564, C5380881 (D4) 3665, C2863388 (U9) 3815.
+6 part numbers are Basic, the others are Extended. Each Extended number can cost a loading fee.
+
+J11 is for 5 V TTL only. Never connect RS-232 to it.

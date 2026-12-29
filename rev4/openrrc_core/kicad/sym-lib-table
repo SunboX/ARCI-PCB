@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "openrrc_core")(type "KiCad")(uri "${KIPRJMOD}/openrrc_core.kicad_sym")(options "")(descr "ES8311, TPS2553"))
+)

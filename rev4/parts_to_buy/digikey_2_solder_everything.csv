@@ -1,0 +1,13 @@
+DigiKey Part Number,Manufacturer Part Number,Quantity,Customer Reference,Notes
+EG1869CT-ND,TL3301SPF160QG,30,KeyL S1-S9 + KeyR S1-S12,Key switch. 21 needed. 30 also covers the F1-F6 board
+EG1181-ND,1CBLK,25,Key cap black,KeyL 8 + KeyR 12
+EG1185-ND,1CRED,2,Key cap red,POWER
+EG5764-ND,1CLGR,8,Key cap light grey,F1-F6. Leave out to keep the old caps
+ED1543-ND,302-S101,3,KeyL J1 + KeyR J2 + knob board J4,Box header 2x5 2.54 mm. Leave out if in the IDC kit
+CF14JT330RCT-ND,CF14JT330R,10,LED wire and LED test,330 ohm with legs. Only for the LED
+CP1-3525NG-ND,SJ1-3525NG,2,Rear board J107 J108,3.5 mm jack. Leave out if already bought
+1N4148W-E3-08CT-ND,1N4148W-E3-08,25,KeyL D1-D9 + KeyR D1-D12,Diode SOD-123
+311-10.0KCRCT-ND,RC0805FR-0710KL,10,KeyL R1 R2 + KeyR R1 R2 R3,10k 0805
+311-1.00KCRCT-ND,RC0805FR-071KL,10,KeyR R4,1k 0805
+311-330CRCT-ND,RC0805FR-07330RL,10,KeyL R4,330 ohm 0805. Only for the LED
+1276-1003-1-ND,CL21B104KBCNNNC,10,KeyL C1 + LED test,100 nF 50 V X7R 0805. Only for the LED

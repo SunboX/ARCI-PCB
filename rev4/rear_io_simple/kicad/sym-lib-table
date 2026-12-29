@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "rear_io_simple")(type "KiCad")(uri "${KIPRJMOD}/rear_io_simple.kicad_sym")(options "")(descr "TPS2553, PTC fuse, SRV05-4"))
+)

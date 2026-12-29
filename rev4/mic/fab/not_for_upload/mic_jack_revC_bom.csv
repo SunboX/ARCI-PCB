@@ -1,0 +1,5 @@
+"Reference","Value","Footprint","MPN","LCSC","Note","QUANTITY","DNP"
+"C1-C4","100p C0G","Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder","","","C1 option: MIC to MIC GND,C2 option: MIC GND to shield,C3 option: MIC to shield,C4 option: PTT to shield","4","DNP"
+"FB1,FB2","600R bead, bridged","mic:FB_0805_bridged_cut_to_use","","","cut the bridge first","2","DNP"
+"J1","RJHSE-3380","mic:RJ45_Amphenol_RJHSE-338x_Vertical","Amphenol RJHSE-3380","C599436","RJ45 to the operator, no LEDs, hand fit, DigiKey 664-RJHSE3380-ND","1",""
+"J2","B10B-PHDSS","mic:JST_PHD_B10B-PHDSS_2x05_P2.00mm_Vertical","JST B10B-PHDSS(LF)(SN)","C471519","pin n = RJ45 pin n, 9+10 = cable shield","1",""

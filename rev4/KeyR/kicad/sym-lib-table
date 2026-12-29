@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "KeyBoards")(type "KiCad")(uri "${KIPRJMOD}/KeyBoards.kicad_sym")(options "")(descr ""))
+)

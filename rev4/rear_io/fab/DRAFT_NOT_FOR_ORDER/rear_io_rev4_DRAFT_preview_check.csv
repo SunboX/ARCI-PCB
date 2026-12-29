@@ -1,0 +1,24 @@
+Part,In the JLC preview (rear edge at the top),How sure is the angle in the file
+U1,pin 1 bottom left,JLC footprint name seen for this part number
+U2,pin 1 bottom left,JLC footprint seen
+U3,pin 1 bottom right,JLC footprint seen
+U4,pin 1 bottom left,likely
+U5,pin 1 bottom right,likely
+U7,pin 1 top left,"JLC footprint name seen, JLC has changed it before"
+U8,pin 1 bottom right,likely
+U9,pin 1 top left,likely
+U10,pin 1 top left,JLC footprint seen. Only in the WITH_COM1 lists
+U11,pin 1 bottom right,likely
+"J101, J102","opening at the top edge, contacts at the bottom, shell ends 0.9 mm outside the board",JLC footprint seen
+D1,cathode bar at the left,"JLC library part seen, look"
+D2,cathode bar at the right,"JLC library part seen, look"
+"D4, D5","any way round, both directions are equal",-
+Y1,long side level; half a turn does not matter,likely
+D6,"any way round, both directions are equal",-
+"R12, R13",half a turn does not matter,"the VALUES matter: R12 43k, R13 18k"
+C3,PLUS at the top (black bar at the bottom),NOT KNOWN: look
+C5,PLUS at the left (black bar at the right),NOT KNOWN for this maker: look
+D3,cathode (minus) at the right,"JLC footprint name seen, look"
+"F1, F2","any way round, F1 is 2 A (left), F2 is 3 A",the VALUES matter
+"U6, R11, R14, C11, C12","must stay empty, they are not in the lists",never fitted: H4 has no 5 V
+"H9, H10","must stay empty, they are not in the lists",soldered by hand
