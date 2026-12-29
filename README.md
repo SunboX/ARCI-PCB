@@ -157,16 +157,18 @@ From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: 
 
 | Pin | Net |
 | --- | --- |
-| 1 | GPIO36 |
-| 2 | GPIO37 |
+| 1 | GND |
+| 2 | GPIO40 |
 | 3 | GPIO39 |
-| 4 | GPI40 |
-| 5 | GND |
-| 6 | NC/unnamed |
+| 4 | not connected |
+| 5 | not connected |
+| 6 | not connected |
+
+From the ARCI-SMT layout. Pins 4 to 6 went to GPIO35 to GPIO37 on the first boards. The ESP32-S3 module N16R8 uses those three pins for its own memory, so they are no longer connected.
 
 ### J11 - UART1 (Radio)
 
-From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: pin 3 is next to the printed `J11`. 3.3 V signals, never connect RS-232 to them. The net names in the board file are swapped, the names here are those of the firmware.
+From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: pin 3 is next to the printed `J11`. **5 V TTL** signals for the TTL port of the radio, through the buffers U11 and U12. Never connect RS-232 to them. The first boards have no buffers: there the signals are 3.3 V and go straight to the ESP32-S3.
 
 | Pin | Signal | ESP32-S3 |
 | --- | --- | --- |

@@ -2637,6 +2637,179 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "74xGxx:74AHCT1G125"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -10.16 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "74AHCT1G125"
+				(at 2.54 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Single Buffer Gate Tri-State, Low-Voltage CMOS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Single Gate Buff Tri-State LVC CMOS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT* SG-*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "74AHCT1G125_0_1"
+				(polyline
+					(pts
+						(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "74AHCT1G125_1_1"
+				(pin input line
+					(at -15.24 0 0)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 10.16 270)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 -10.16 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input inverted
+					(at 0 10.16 270)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 0 180)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "<-- Consider changing silkscreen so that it just says which pins these are to avoid double crossing"
 		(exclude_from_sim no)
@@ -2680,8 +2853,8 @@
 	)
 	(text_box "Programmable LED"
 		(exclude_from_sim no)
-		(at 232.41 13.97 0)
-		(size 44.45 40.64)
+		(at 220.98 13.97 0)
+		(size 67.31 40.64)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -2741,7 +2914,7 @@
 	(text_box "Enable pin esd protection & pullup"
 		(exclude_from_sim no)
 		(at 182.88 13.97 0)
-		(size 45.72 40.64)
+		(size 35.56 40.64)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -3190,16 +3363,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 152.4) (xy 147.32 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "519ca59d-dabe-4ee5-b754-dc1f46763d7b")
-	)
-	(wire
-		(pts
 			(xy 25.4 54.61) (xy 25.4 58.42)
 		)
 		(stroke
@@ -3397,16 +3560,6 @@
 			(type default)
 		)
 		(uuid "76b47359-5342-4b42-85bc-766317783792")
-	)
-	(wire
-		(pts
-			(xy 143.51 149.86) (xy 147.32 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81ce43cb-1a23-4e83-bbe6-3a689b9e183e")
 	)
 	(wire
 		(pts
@@ -3647,16 +3800,6 @@
 			(type default)
 		)
 		(uuid "af32772b-7264-4d08-ba7e-3fbb6cdd05f3")
-	)
-	(wire
-		(pts
-			(xy 143.51 147.32) (xy 147.32 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b02a6969-2d4d-41e0-ac58-989f9ca86fc1")
 	)
 	(wire
 		(pts
@@ -4062,28 +4205,6 @@
 			)
 		)
 	)
-	(global_label "GPIO8"
-		(shape input)
-		(at 243.84 34.29 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "10ef67e2-e53b-4c1d-a642-aa61895365be")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 235.17 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "GPIO48"
 		(shape input)
 		(at 248.92 152.4 0)
@@ -4150,28 +4271,6 @@
 			)
 		)
 	)
-	(global_label "GPIO37"
-		(shape input)
-		(at 143.51 152.4 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2f22551b-b69b-4e42-8e79-3f612b50e984")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 133.6305 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "SCL"
 		(shape input)
 		(at 140.97 104.14 180)
@@ -4185,28 +4284,6 @@
 		(uuid "36ff9454-6316-491d-929e-a3e6f81556b9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 134.4772 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "GPIO35"
-		(shape input)
-		(at 143.51 147.32 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "39499f38-9501-4127-bfa6-ccc4ef42fc6c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 133.6305 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4304,28 +4381,6 @@
 			)
 		)
 	)
-	(global_label "GPIO36"
-		(shape input)
-		(at 143.51 149.86 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "51bfa9c8-87ee-4089-bdcb-96da93e3fd51")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 133.6305 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "GPIO4"
 		(shape input)
 		(at 248.92 106.68 0)
@@ -4370,7 +4425,7 @@
 			)
 		)
 	)
-	(global_label "UART1 TX"
+	(global_label "UART1 RX"
 		(shape input)
 		(at 248.92 137.16 0)
 		(fields_autoplaced yes)
@@ -4810,7 +4865,7 @@
 			)
 		)
 	)
-	(global_label "UART1 RX"
+	(global_label "UART1 TX"
 		(shape input)
 		(at 248.92 134.62 0)
 		(fields_autoplaced yes)
@@ -6316,71 +6371,6 @@
 			(project "ARCI-SMT"
 				(path "/a068ae52-50fa-4ddd-a78a-21695dadfda3/cc2a4d47-e8a4-4d22-a8cb-7a720838eb7c"
 					(reference "#PWR025")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 259.08 21.59 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "682a33f2-1f32-48e1-b604-7b1a4c125536")
-		(property "Reference" "#PWR024"
-			(at 259.08 25.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 259.08 17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 259.08 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 259.08 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "0928b83e-d3de-4a06-8c4f-b3562d15ddeb")
-		)
-		(instances
-			(project "ARCI-SMT"
-				(path "/a068ae52-50fa-4ddd-a78a-21695dadfda3/cc2a4d47-e8a4-4d22-a8cb-7a720838eb7c"
-					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -8089,7 +8079,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5380881.pdf"
 			(at 261.62 43.815 0)
 			(effects
 				(font
@@ -8108,7 +8098,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2874885"
+		(property "LCSC" "C5380881"
 			(at 269.24 27.8698 0)
 			(effects
 				(font
@@ -9298,6 +9288,596 @@
 			(project "ARCI-SMT"
 				(path "/a068ae52-50fa-4ddd-a78a-21695dadfda3/cc2a4d47-e8a4-4d22-a8cb-7a720838eb7c"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 147.32 147.32)
+		(uuid "ad982de0-292b-4c1d-93ba-51e206444b50")
+	)
+	(no_connect
+		(at 147.32 149.86)
+		(uuid "9820652c-fcd6-40a0-bb63-e5690a4874ba")
+	)
+	(no_connect
+		(at 147.32 152.4)
+		(uuid "6c57a132-ba61-4fac-a1cc-eb0b0545e4a1")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 259.08 21.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "682a33f2-1f32-48e1-b604-7b1a4c125536")
+		(property "Reference" "#PWR024"
+			(at 259.08 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 259.08 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 259.08 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0928b83e-d3de-4a06-8c4f-b3562d15ddeb")
+		)
+		(instances
+			(project "ARCI-SMT"
+				(path "/a068ae52-50fa-4ddd-a78a-21695dadfda3/cc2a4d47-e8a4-4d22-a8cb-7a720838eb7c"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "GPIO8"
+		(shape input)
+		(at 215.9 34.29 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2ac2b228-1efc-4540-af15-324bf71cc591")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.9 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74AHCT1G125")
+		(at 231.14 34.29 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "14612c80-cb38-4f6c-93c7-dea341f21f4b")
+		(property "Reference" "U13"
+			(at 234.95 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74AHCT1G125"
+			(at 234.95 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 231.14 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct1g125.pdf"
+			(at 231.14 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Single Buffer Gate Tri-State, TTL level inputs"
+			(at 231.14 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7484"
+			(at 231.14 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ef96a426-bdce-4159-9104-575b1d02f9c4")
+		)
+		(pin "2"
+			(uuid "c190d197-e42f-4a84-bb1d-d39eef10d56e")
+		)
+		(pin "3"
+			(uuid "064ac346-eb08-4a28-b774-044c10d8a7d3")
+		)
+		(pin "4"
+			(uuid "014a605d-fe28-455d-9924-9a2cb8e7f337")
+		)
+		(pin "5"
+			(uuid "aa73fa58-f1a4-4a32-abff-06773627b534")
+		)
+		(instances
+			(project "ARCI-SMT"
+				(path "/a068ae52-50fa-4ddd-a78a-21695dadfda3/cc2a4d47-e8a4-4d22-a8cb-7a720838eb7c"
+					(reference "U13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 226.06 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1235138a-d48f-4967-895e-213c12ab6cbe")
+		(property "Reference" "#PWR0211"
+			(at 226.06 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 226.06 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 226.06 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d6575bd7-8c73-471f-a58f-bfc633c9e7a6")
+		)
+		(instances
+			(project "ARCI-SMT"
+				(path "/a068ae52-50fa-4ddd-a78a-21695dadfda3/cc2a4d47-e8a4-4d22-a8cb-7a720838eb7c"
+					(reference "#PWR0211")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 226.06 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "59b93d38-29f1-4f79-aef1-98fb950cfb68")
+		(property "Reference" "#PWR0212"
+			(at 226.06 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 226.06 48.684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 226.06 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "feaddfb7-e497-44fd-9a9f-914a1f92b45d")
+		)
+		(instances
+			(project "ARCI-SMT"
+				(path "/a068ae52-50fa-4ddd-a78a-21695dadfda3/cc2a4d47-e8a4-4d22-a8cb-7a720838eb7c"
+					(reference "#PWR0212")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 231.14 24.13) (xy 231.14 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71831279-2870-4bea-b973-6b0a85aa1699")
+	)
+	(wire
+		(pts
+			(xy 231.14 21.59) (xy 236.22 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bad163c2-4629-4856-b518-5502f52026ea")
+	)
+	(wire
+		(pts
+			(xy 236.22 21.59) (xy 236.22 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0d2325f-e4ce-43bb-b890-1a2ab2b96c4f")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 236.22 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "483ec1fe-8b59-4f98-ae2c-54bd001ec34f")
+		(property "Reference" "#PWR0213"
+			(at 236.22 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 236.22 28.364 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 236.22 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 236.22 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "11c002b9-a219-4c05-8809-229ac0b5f3f8")
+		)
+		(instances
+			(project "ARCI-SMT"
+				(path "/a068ae52-50fa-4ddd-a78a-21695dadfda3/cc2a4d47-e8a4-4d22-a8cb-7a720838eb7c"
+					(reference "#PWR0213")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 267.97 22.86) (xy 276.86 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b256a8ac-38f8-4477-8346-4c477ba170ab")
+	)
+	(junction
+		(at 267.97 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4f9e1d1-6276-45b4-8c05-0bb152e98586")
+	)
+	(wire
+		(pts
+			(xy 276.86 22.86) (xy 276.86 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f587802-4222-45b1-8308-e28529c74444")
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 276.86 38.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9bb49eea-a4ae-4737-b897-50b69a577d68")
+		(property "Reference" "C29"
+			(at 279.4 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 279.4 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 276.86 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 276.86 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 276.86 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C60474"
+			(at 276.86 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b52157e5-ea4f-4199-9ca9-fafcf2167bae")
+		)
+		(pin "2"
+			(uuid "02627c9a-a390-4253-a743-3448258ed5e9")
+		)
+		(instances
+			(project "ARCI-SMT"
+				(path "/a068ae52-50fa-4ddd-a78a-21695dadfda3/cc2a4d47-e8a4-4d22-a8cb-7a720838eb7c"
+					(reference "C29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 276.86 40.64) (xy 276.86 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d25c5186-48c4-487a-b579-951a57090b88")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 276.86 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9ac01587-ed21-490a-818f-86c680ef9e55")
+		(property "Reference" "#PWR0214"
+			(at 276.86 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 276.86 46.144 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 276.86 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 276.86 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 276.86 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "83a1387d-db4f-452e-8015-beb905ee41b8")
+		)
+		(instances
+			(project "ARCI-SMT"
+				(path "/a068ae52-50fa-4ddd-a78a-21695dadfda3/cc2a4d47-e8a4-4d22-a8cb-7a720838eb7c"
+					(reference "#PWR0214")
 					(unit 1)
 				)
 			)

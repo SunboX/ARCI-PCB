@@ -7631,7 +7631,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "85e77d60-9092-49a1-bce0-e5363b57e206")
 		(property "Reference" "R16"
 			(at 234.188 89.408 0)
