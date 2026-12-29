@@ -3313,7 +3313,7 @@
 		)
 		(uuid "64afeffe-fde7-5596-8986-c4787affc780")
 	)
-	(text "Notes\n1. The hub gets its 5 V only from the PC. Without a PC it is off.\n2. U11: the main board and the display can be powered while the PC is off. Their D+ pull-ups\n    then leak into the hub. R30 and R31 switch U11 on above 3.7 V and off below 2.1 V of PC\n    voltage, so nothing flows back to the PC. They also pull the PC socket down. Loss: about 10 mV.\n3. PC socket to GND: C1 4.7u + C2 1u + C28 0.1u = 5.8 uF (ONE_CABLE: + C7 1u + C9 1u = 7.8 uF).\n    USB limit: 10 uF. All else sits behind the slow start of U3, U4, U5, U11. R33 (1 ohm) with C1\n    stops the ringing when a cable is plugged in.\n4. Hub reset (pin 9) has its own pull-up inside. Y1: load capacitors are inside the hub.\n5. R1 and R2: one 5.1k for each CC pin. Never join CC1 and CC2.\n6. D+ and D- of each pair: 90 ohm, side by side, same length.\n7. H2 pin 1 stays open: J1 and J2 share one 5 V net on the main board.\n8. H1 to H4: 1 = 5 V, 2 = D-, 3 = D+, 4 = GND. Pin 1 of H2 and H4 is not connected."
+	(text "Notes\n1. The hub gets its 5 V only from the PC. Without a PC it is off.\n2. U11: the main board and the display can be powered while the PC is off. Their D+ pull-ups\n    then leak into the hub. R30 and R31 switch U11 on above 3.7 V and off below 2.1 V of PC\n    voltage, so nothing flows back to the PC. They also pull the PC socket down. Loss: about 10 mV.\n3. PC socket to GND: C1 4.7u + C36 4.7u + C2 0.47u + C28 0.1u = 9.97 uF. USB limit: 10 uF.\n    ONE_CABLE: leave C2 and C36 empty: C1 4.7u + C28 0.1u + C7 1u + C9 1u = 6.8 uF.\n    All else sits behind the slow start of U3, U4, U5, U11. R33 (1 ohm) with C1 and C36\n    stops the ringing when a cable is plugged in: U3 takes 6 V at most.\n4. Hub reset (pin 9) has its own pull-up inside. Y1: load capacitors are inside the hub.\n5. R1 and R2: one 5.1k for each CC pin. Never join CC1 and CC2.\n6. D+ and D- of each pair: 90 ohm, side by side, same length.\n7. H2 pin 1 stays open: J1 and J2 share one 5 V net on the main board.\n8. H1 to H4: 1 = 5 V, 2 = D-, 3 = D+, 4 = GND. Pin 1 of H2 and H4 is not connected."
 		(exclude_from_sim no)
 		(at 13.462 116.84 0)
 		(effects
@@ -3351,6 +3351,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd5fb532-9867-5aef-a458-85e58c04597f")
+	)
+	(junction
+		(at 106.68 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fbe08bbb-a21d-4015-a666-813d48e1e373")
 	)
 	(junction
 		(at 88.9 22.86)
@@ -3449,6 +3455,16 @@
 			(type default)
 		)
 		(uuid "268adcb6-b084-53dc-8e67-e9063a74a653")
+	)
+	(wire
+		(pts
+			(xy 93.98 30.48) (xy 106.68 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36f5285d-1a10-4885-882d-03892c68ba51")
 	)
 	(wire
 		(pts
@@ -4281,7 +4297,7 @@
 		(uuid "dea429fc-2806-5749-9e6f-62a311bcb60d")
 	)
 	(label "DAMP"
-		(at 106.68 30.48 180)
+		(at 104.14 30.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5257,7 +5273,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "470nF"
 			(at 124.333 27.813 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5279,7 +5295,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1623.pdf"
 			(at 121.92 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5301,7 +5317,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C1623"
 			(at 121.92 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5323,7 +5339,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A105KB8NNNC"
+		(property "MPN" "CL10B474KA8NNNC"
 			(at 121.92 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5334,7 +5350,7 @@
 				)
 			)
 		)
-		(property "Rating" "50 V X5R"
+		(property "Rating" "25 V X7R"
 			(at 121.92 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5393,7 +5409,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 106.68 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5404,7 +5420,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C22936.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C17928.pdf"
 			(at 106.68 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5426,7 +5442,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22936"
+		(property "LCSC" "C17928"
 			(at 106.68 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5448,7 +5464,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF100KT5E"
+		(property "MPN" "1206W4F100KT5E"
 			(at 106.68 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -9390,6 +9406,208 @@
 			(project "rear_io_simple"
 				(path "/e570bce5-07e8-5b8d-8bfe-7c1818c69a0e/7c8f8239-9448-5209-acb0-c8c25950c9b3"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 93.98 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3797dec9-4e79-4c67-92b5-c0f7a5faaffb")
+		(property "Reference" "C36"
+			(at 96.393 33.147 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 96.393 35.433 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 93.98 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1779.pdf"
+			(at 93.98 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 93.98 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1779"
+			(at 93.98 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 93.98 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A475KAQNNNE"
+			(at 93.98 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "25 V X5R"
+			(at 93.98 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "08182848-4199-4c9f-a7f2-790d82529bb6")
+		)
+		(pin "2"
+			(uuid "6f702fed-3782-4112-aa9d-259c16494f36")
+		)
+		(instances
+			(project "rear_io_simple"
+				(path "/e570bce5-07e8-5b8d-8bfe-7c1818c69a0e/7c8f8239-9448-5209-acb0-c8c25950c9b3"
+					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 93.98 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17a09e27-8289-4914-b1a1-480cc8438072")
+		(property "Reference" "#PWR219"
+			(at 93.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 93.98 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground"
+			(at 93.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "84ab3111-7de3-456e-bf8b-b4aa60b8fd6d")
+		)
+		(instances
+			(project "rear_io_simple"
+				(path "/e570bce5-07e8-5b8d-8bfe-7c1818c69a0e/7c8f8239-9448-5209-acb0-c8c25950c9b3"
+					(reference "#PWR219")
 					(unit 1)
 				)
 			)

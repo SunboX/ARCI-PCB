@@ -88,7 +88,7 @@ U3 (TPS2116) chooses by itself. The 5V socket comes first.
 
 **Why a restart is possible when you pull the 5V plug.** U3 changes over at about 4.0 V (3.6 to 4.4 V with the tolerances of U3, R6 and R7), not at once. Then both sides are off for about 8 µs. Calculated at 1.2 A:
 
-- The 5 V falls to the changeover point in about 0.02 to 0.2 ms.
+- The 5 V falls to the changeover point in about 0.005 to 0.25 ms.
 - In the 8 µs gap it falls 0.1 to 0.5 V more. C5 (220 µF) has up to 1.45 ohm of its own by its data sheet, so it helps less than its size suggests.
 - The lowest point inside the unit is about 3.4 to 4.3 V, for less than 0.2 ms. At a 2.1 A peak it can be below 3 V.
 - The ARCI-SMT board needs about 4.0 V in a 0.5 A peak and has little stored charge. Its 3.3 V can fall to about 2.4 to 3.3 V. The ESP32-S3 needs 3.0 V.
@@ -135,7 +135,7 @@ This board itself takes about 0.15 V between J102 and H1.
 
 | | Normal lists | `ONE_CABLE` lists, cheaper |
 |---|---|---|
-| J102, U3, F2, D2, D3, C3 to C6, R3, R4, R6 to R8 | fitted | empty |
+| J102, U3, F2, D2, D3, C2 to C6, C35, C36, R3, R4, R6 to R8, R43 | fitted | empty |
 | R41, R42 | **empty** | fitted, both |
 | R37, R39 | empty | empty |
 
@@ -172,7 +172,11 @@ The ARCI-SMT board gets just the 0.5 A that is estimated for its Wi-Fi peak, wit
 
 Voltage lost from J102 to H3 (copper at 60 °C, highest resistances, cable not included): about 0.26 V at 1.2 A (1 A of it for the P4 board), about 0.50 V with both limits reached. Highest current in one via: 0.64 A from the 5V socket, 0.73 A from the PC alone, both only with both limits reached.
 
-Capacitors on the PC input: 5.8 µF, with `ONE_CABLE` 7.8 µF. USB allows 10 µF. C5 and C6 fill slowly through U3: about 0.7 A for 1.7 ms.
+Capacitors on the PC input: 9.97 µF (C2 470 nF, C28 100 nF, and C1 and C36 with 4.7 µF each behind R33, 1 ohm). With `ONE_CABLE` 6.8 µF: C2 and C36 stay empty there, because C7 and C9 count too, and with C36 it would be over 10 µF. On the 5V socket: 9.9 µF (C4 470 nF, and C3 and C35 with 4.7 µF each behind R43, 1 ohm). USB allows 10 µF. C5 and C6 fill slowly through U3: about 0.7 A for 1.7 ms.
+
+**Why R43 is there.** When a cable that already has 5 V is plugged in, the cable and the capacitors swing together and the voltage goes over 5 V for some microseconds. U3 may see 6 V at most. R43 takes the energy out of that swing. Calculated highest peak at U3 with a poor cable: 5.9 V. Before 29 Dec 2026 there was one 47 µF capacitor here. That was more than USB allows, and the same calculation gave up to 6.7 V. **Do not leave C3 and C35 out and do not replace R43 by a wire:** that makes the peak higher. A normal USB-C to USB-C charger switches its 5 V on only after the plug is in, so there the peak is small (about 5.3 V). R43 is a large part (1206) because it takes about 30 W for a few microseconds.
+
+**The PC input has the same circuit** (R33, C1, C36 and C2). Calculated peak at U3 with a live cable: about 5.3 V in the usual case, up to 5.8 V with a poor cable, and 6.1 V if the port also gives 5.25 V, the most USB allows. So in that last case it is still a little over the limit of U3. Before 29 Dec 2026 there was only C1, and C2 was 1 µF: 5.9, 6.4 and 6.7 V. It matters for cables that already have 5 V, for example USB-A to USB-C. With a USB-C port and a USB-C to USB-C cable, the port switches its 5 V on after the plug is in. **Do not leave C1 and C36 out and do not replace R33 by a wire.** With `ONE_CABLE` the peak is higher (about 6.2 V, up to 6.9 V with a poor cable, 7.3 V at 5.25 V), but U3 is not fitted there, and U4, U5 and U11 may see 7 V.
 
 USB lines: 0.25 mm tracks with 0.18 mm gap above solid GND, 92 ohm calculated for a wanted 90 ohm.
 
@@ -183,7 +187,8 @@ USB lines: 0.25 mm tracks with 0.18 mm gap above solid GND, 92 ohm calculated fo
 - Moved: H5, U5 with C9, C10, R10 and R13, and the left screw hole. J101 and J102 sit 2.1 mm further out, on two board tabs, and U2 and R1 to R4 moved with them. All else that was kept is in the same place: H1 to H4 and the two other holes.
 - Jack holes: all five slots of J107 and J108 are 0.8 x 1.7 mm. The maker's drawing says 0.8 x 1.5 mm; they are 0.2 mm longer because JLCPCB wants a plated slot to be at least twice as long as it is wide. The big board still has 0.6 mm wide slots for tip, ring and sleeve.
 - USB-C shell slots: the two front slots of J101 and of J102 are 0.6 x 1.4 mm, as in the maker's drawing (KiCad's own footprint has 0.6 x 1.2 mm). The two rear ones are 0.6 x 1.7 mm. The big board still has KiCad's size.
-- Changed parts: R12 is 47k, U2 is SRV05-4, Y1 is C9002 (both cheaper to have fitted), F1 is 3 A, R13 is 15k.
+- Changed parts: R12 is 47k, U2 is SRV05-4, Y1 is C9002 (both cheaper to have fitted), F1 is 3 A, R13 is 15k. The input of the 5V socket has two 4.7 µF capacitors behind 1 ohm (C3, C35, R43) and 470 nF (C4) instead of 47 µF and 1 µF. The PC input has the same parts now: C36 is new, C2 is 470 nF instead of 1 µF, and R33 is a large part (1206).
+- Tracks of PTT and DOT: they go through the pads of the protection parts U12 and U13 on their way from the jack. Before 29 Dec 2026 U12 and U13 sat on side branches, so a static shock could pass them. DASH was already right. C14 and C16 have a GND via each.
 
 ## Fitting it in the case
 
@@ -201,13 +206,13 @@ US dollars, 5 bare boards, without shipping, tax and the hand-soldered parts (ab
 
 | | Special part types with a fee | 2 fitted | 5 fitted |
 |---|---|---|---|
-| Normal, with the 5V socket | 8 | 72 | 84 |
+| Normal, with the 5V socket | 7 | 69 | 80 |
 | `ONE_CABLE` | 4 | 57 | 66 |
 | Big board, same calculation | 17 | 100 | 113 |
 
 The change of R12 to 47k saves no fee: the old 43k part was a Preferred part, which has no fee either.
 
-Most of the saving comes from fewer part types with a fee: 3.07 for each type, whatever the number of boards. The smaller board itself is not counted as a saving. The big board has the extra 5 V socket, so the normal version is the fair comparison for the power part: about 28 less for 2 fitted boards. `ONE_CABLE` saves another 15, but has no second supply. Both simple versions also leave out the radio sockets and the audio parts.
+Most of the saving comes from fewer part types with a fee: 3.07 for each type, whatever the number of boards. The smaller board itself is not counted as a saving. The big board has the extra 5 V socket, so the normal version is the fair comparison for the power part: about 31 less for 2 fitted boards. `ONE_CABLE` saves another 12, but has no second supply. Both simple versions also leave out the radio sockets and the audio parts.
 
 Two layers would make the bare board cheaper, but the USB lines and the 5 V areas need the inner layers. It would be a new design, so it was not done.
 
@@ -223,9 +228,9 @@ Checked in the files: ERC and DRC in KiCad 10 with 0 errors and 0 warnings, sche
 
 Not checked:
 
-- No real board, current, temperature or USB signal has been tested.
+- No real board, current, temperature or USB signal has been tested. The voltage peak at the 5V and PC sockets when a live cable is plugged in is calculated only: look at both with an oscilloscope on the first board.
 - **Before you pay: the angle of U2, U12 and U13 in the placement preview.** It is not known if the angle in the factory lists is right for this part. Seen with the rear edge at the top, pin 1 must be at the **bottom left** for U2 and U12 and at the **top left** for U13, at the white triangle. If one is turned by half a turn, U2 nearly shorts the 5 V of the PC port, U12 gives PTT all the time, and U13 gives DOT and DASH all the time. Look at the other parts too.
-- **Before you pay: the polarity of C3 and C5 in the same preview.** The angle in the lists is not confirmed for them either. Seen with the rear edge at the top, C3 must have **plus at the top** (black bar at the bottom) and C5 **plus at the left** (black bar at the right), at the white + on the board. The wrong way round they can fail, get hot or burst. With `ONE_CABLE` both stay empty.
+- **Before you pay: the polarity of C5 in the same preview.** The angle in the lists is not confirmed for it either. Seen with the rear edge at the top, C5 must have **plus at the left** (black bar at the right), at the white + on the board. The wrong way round it can fail, get hot or burst. With `ONE_CABLE` it stays empty.
 - **The shell legs of J101 and J102.** They go through the board and there is no solder paste for them in the files. The order note asks the factory to solder them. Look at all four legs of each socket when the boards arrive, and solder them by hand if needed. Without them, only the small contacts hold the socket.
 - **The firmware rule for PTT, DOT and DASH** (see Sockets) must be built and tested before the first use with a real station: a false PTT or key here keys the remote transmitter.
 - The new crystal Y1 (12 MHz, made for a 20 pF load) is good enough by calculation, not measured. The CH334R data sheet (V2.91, page 26) says that XI and XO have about 16 pF each built in, and advises no capacitors outside. That is right on this board. The two in series, with about 2 pF of tracks and pins, give a load of about 10 pF, so the crystal runs a little fast: about 70 ppm. The crystal data sheet does not give its inner (motional) capacitance, so 4 fF is assumed. With 6 fF and no track capacitance it is about 190 ppm. The crystal's own tolerance adds 30 ppm. USB allows 500 ppm.

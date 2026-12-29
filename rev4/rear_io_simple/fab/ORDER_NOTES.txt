@@ -4,7 +4,7 @@ HOW TO ORDER AT JLCPCB
 1. Upload rear_io_simple_rev4S_gerbers.zip. Settings: 4 layers, 1.6 mm, single board, quantity 5, stack-up JLC04161H-7628, outer copper 1 oz, inner 0.5 oz. Order number: "specify position" (JLCJLCJLCJLC is printed on the back). Confirm production file: yes.
 2. PCB assembly: Economic, top side, 2 or 5 boards. Confirm parts placement: yes.
 3. Upload rear_io_simple_rev4S_bom_jlc.csv and rear_io_simple_rev4S_cpl_jlc.csv.
-4. Check the preview as written below and in ../pictures/part_directions.png. Do not pay before U2, U12, U13, C3 and C5 are right.
+4. Check the preview as written below and in ../pictures/part_directions.png. Do not pay before U2, U12, U13 and C5 are right.
 5. Put the text under "Tell the factory" in the remark field.
 6. Order the parts of rear_io_simple_rev4S_hand_solder.csv too. You solder them yourself.
 
@@ -18,7 +18,7 @@ Tell the factory:
 
 There are two pairs of lists. Use ONE pair:
 1. STANDARD, the one to order: rear_io_simple_rev4S_bom_jlc.csv + ..._cpl_jlc.csv: with the 5V socket J102 and the switch U3. R41 and R42 stay EMPTY.
-2. Cheaper option: option_one_cable/rear_io_simple_rev4S_ONE_CABLE_bom_jlc.csv + ..._ONE_CABLE_cpl_jlc.csv: PC socket only. R41 and R42 fitted. J102, U3, F2, D2, D3, C3 to C6, R3, R4, R6, R7, R8 stay EMPTY.
+2. Cheaper option: option_one_cable/rear_io_simple_rev4S_ONE_CABLE_bom_jlc.csv + ..._ONE_CABLE_cpl_jlc.csv: PC socket only. R41 and R42 fitted. J102, U3, F2, D2, D3, C2 to C6, C35, C36, R3, R4, R6, R7, R8, R43 stay EMPTY.
 The gerber file is the same for both.
 NEVER fit R41 or R42 together with U3 and J102. That joins the PC and the 5 V supply directly.
 
@@ -27,8 +27,8 @@ R37 and R39 stay empty in both pairs of lists.
 BEFORE YOU PAY: in the placement preview, with the rear edge at the top, pin 1 must be at the white triangle:
 U2 bottom left, U12 bottom left, U13 top left. The angle in the lists is NOT confirmed for this part (C7420376).
 Half a turn: U2 nearly shorts the 5 V of the PC port, U12 gives PTT all the time, U13 gives DOT and DASH all the time.
-C3 (47 uF): PLUS at the top, black bar at the bottom. C5 (220 uF): PLUS at the left, black bar at the right. PLUS must be at the white + on the board.
-The angle in the lists is NOT confirmed for C3 and C5 either. The wrong way round they can fail, get hot or burst. In the ONE_CABLE lists both are empty.
+C5 (220 uF): PLUS at the left, black bar at the right. PLUS must be at the white + on the board. It is the only capacitor with a direction.
+The angle in the lists is NOT confirmed for C5 either. The wrong way round it can fail, get hot or burst. In the ONE_CABLE lists it is empty.
 J101 and J102: the contacts must sit in the middle of their pads and the 4 shell legs in their slots.
 Look at every other part too, see rear_io_simple_rev4S_preview_check.csv.
 When the boards arrive: look at the shell legs of J101 and J102. If they are not soldered, solder them by hand.

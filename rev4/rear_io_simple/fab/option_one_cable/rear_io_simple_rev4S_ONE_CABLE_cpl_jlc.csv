@@ -1,6 +1,5 @@
 Designator,Mid X,Mid Y,Layer,Rotation
 C1,127.900mm,-19.300mm,Top,0
-C2,147.200mm,-32.500mm,Top,270
 C7,143.030mm,-38.200mm,Top,0
 C8,143.700mm,-32.100mm,Top,0
 C9,116.800mm,-27.800mm,Top,90
@@ -28,7 +27,7 @@ R13,112.400mm,-24.950mm,Top,180
 R30,137.500mm,-39.650mm,Top,0
 R31,137.500mm,-41.250mm,Top,0
 R32,138.700mm,-29.900mm,Top,0
-R33,124.670mm,-19.300mm,Top,0
+R33,123.500mm,-19.300mm,Top,0
 R35,95.150mm,-30.300mm,Top,0
 R36,91.700mm,-30.300mm,Top,180
 R38,91.700mm,-32.050mm,Top,180

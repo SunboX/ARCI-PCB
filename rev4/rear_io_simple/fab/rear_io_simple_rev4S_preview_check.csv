@@ -10,7 +10,6 @@ U4,pin 1 bottom left,"likely, same as on the big board"
 D1,cathode bar at the left,look
 D2,cathode bar at the right. Empty in the ONE_CABLE lists,look
 Y1,long side level; half a turn does not matter,"new part number, same case: look"
-C3,PLUS at the top (black bar at the bottom). Empty in the ONE_CABLE lists,NOT KNOWN. CHECK: do not pay before this is right
 C5,PLUS at the left (black bar at the right). Empty in the ONE_CABLE lists,NOT KNOWN. CHECK: do not pay before this is right
 D3,cathode (minus) at the right. Empty in the ONE_CABLE lists,look
 "R41, R42","both EMPTY in the normal lists, both fitted in the ONE_CABLE lists",never together with U3 and J102
