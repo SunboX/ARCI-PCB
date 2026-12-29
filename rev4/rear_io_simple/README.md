@@ -22,9 +22,9 @@ A mono plug in KEY joins ring and sleeve, so DASH is closed all the time. In str
 
 Inside the case, all JST XH, 2.5 mm. The names are the ones printed on the board. ARCI-SMT is the main board of ARCI. The P4 board is the Waveshare ESP32-P4 display board, and the screen is the display panel with its own 5 V lead.
 
-| Pin | H1, ARCI-SMT J1: 5V + USB | H2, ARCI-SMT J2: USB DATA | H3, P4 BOARD USB-C | H4, SPARE USB: DATA ONLY, NO 5V | H5, SCREEN 5V | H11, P4 PINS: PTT + KEY |
+| Pin | H1, ARCI-SMT J1: 5V + USB | H2, ARCI-SMT J2: USB DATA | H3, P4 BOARD USB-C | H4, SPARE USB: DATA ONLY, NO 5V | H5, SCREEN 5V | H11, HAND MIC BOARD J3: PTT + KEY |
 |---|---|---|---|---|---|---|
-| 1 | 5 V | not connected | 5 V | not connected | 5 V | 3.3 V **from** the P4 board |
+| 1 | 5 V | not connected | 5 V | not connected | 5 V | 3.3 V **in**, open at the hand mic board |
 | 2 | D- | D- | D- | D- | GND | PTT |
 | 3 | D+ | D+ | D+ | D+ | | DOT |
 | 4 | GND | GND | GND | GND | | DASH |
@@ -32,13 +32,17 @@ Inside the case, all JST XH, 2.5 mm. The names are the ones printed on the board
 
 The name of every pin is printed on the back, at the pin. A "-" there means: not connected. Pin 1 is the square pad, and on the top it is at the printed corner mark. On the top there is no room for a name right at H5, so it is printed in the corner above, next to PTT: "SCREEN 5V, 2-PIN PLUG, H5". H5 is the only plug with 2 pins.
 
-H11 pin 1 only feeds the pull-up resistor of PTT (R35). Never put 5 V on it. An open contact gives 3.3 V, a closed one less than 0.1 V. Which pins to use on the P4 board is not decided yet.
+**The lead of H11 goes to J3 on the hand mic board, [openrrc_core](../openrrc_core/README.md), not to the P4 board itself.** That board passes PTT, DOT and DASH on to the P4. The two plugs are different: XH 5-pin, 2.5 mm, at H11, and PH 5-pin, 2.0 mm, at J3. **Wire it 1 to 1 and check it with a meter. Turned round, DASH works as PTT.**
 
-**The P4 firmware must turn on its own pull-ups for PTT, DOT and DASH** (about 45k in the ESP32-P4), before it reads them. DOT and DASH have no other pull-up: R37 and R39 stay empty in both lists. With them, a broken 3.3 V wire would let a closed DASH pull PTT down, and a mono plug keeps DASH closed all the time.
+H11 pin 1 only feeds the pull-up resistor of PTT (R35). At J3 pin 1 is open, so R35 does nothing there: the hand mic board has its own 10k pull-ups for PTT, DOT and DASH, each behind its own diode. Never put 5 V on pin 1. The levels at the P4 are in the [README of the old split board](../openrrc_interface/README.md#ptt-dot-and-dash), which has the same circuit.
+
+**The P4 firmware must turn on its own pull-ups for PTT, DOT and DASH** (about 45k in the ESP32-P4), before it reads them. This holds with the hand mic board too. This board has no pull-up for DOT and DASH: R37 and R39 stay empty in both lists. With them, a broken 3.3 V wire would let a closed DASH pull PTT down, and a mono plug keeps DASH closed all the time.
+
+The table is for the lead to the hand mic board. Without that board, with H11 wired straight to pins of the P4 and pin 1 to its 3.3 V, the results are the same.
 
 | One wire of H11 open | Result, P4 pull-ups on | With a mono plug in KEY |
 |---|---|---|
-| 1, 3.3 V | all three still work | same, only DASH closed |
+| 1, 3.3 V | all three still work (always open at the hand mic board) | same, only DASH closed |
 | 2, PTT | the foot switch does nothing | same, only DASH closed |
 | 3, DOT | DOT does nothing | the straight key does nothing |
 | 4, DASH | DASH does nothing | DASH reads open |
@@ -55,15 +59,15 @@ So, by calculation, no single open wire gives PTT or keying. If the pull-ups in 
 
 The same goes after the pull-ups were off for any reason. With a mono plug in KEY, DASH never opens. So the firmware needs a setting for a straight key: then it ignores DASH and waits only for PTT and DOT.
 
-Timing: a line is low about 0.015 ms after a contact closes. After it opens, PTT is high again in 0.07 ms, DOT and DASH in 0.7 ms (45k and 11 nF). That is well inside the 5 ms contact filter that the firmware needs anyway. The filter (1k and 10 nF) is unchanged: 41 dB at 1.8 MHz and 59 dB at 14 MHz in theory. It keeps short spikes and radio noise on the leads out of the P4 board. No radio transmitter stands near this unit: it is only the operator's end of a remote station. DOT and DASH now have only 0.07 mA through the contact, so dirty contacts can disturb them more easily than PTT.
+Timing: a line is low about 0.015 ms after a contact closes. After it opens, PTT, DOT and DASH are high again in about 0.15 ms with the hand mic board. With H11 straight to the P4 it is 0.07 ms for PTT and 0.7 ms for DOT and DASH (45k and 11 nF). That is well inside the 5 ms contact filter that the firmware needs anyway. The filter (1k and 10 nF) is unchanged: 41 dB at 1.8 MHz and 59 dB at 14 MHz in theory. It keeps short spikes and radio noise on the leads out of the P4 board. No radio transmitter stands near this unit: it is only the operator's end of a remote station. Straight to the P4, DOT and DASH have only 0.07 mA through the contact, so dirty contacts can disturb them more easily than PTT.
 
 ## Power: read this before you connect it
 
-**5 V goes in only at the two USB-C sockets of this board, PC and 5V.** You can use both at the same time. Never plug a computer or a charger straight into the ARCI-SMT board or the P4 board while this board is connected. U3 and the limiters U4 and U5 stop backward current only when they are switched off, or above a threshold. Below it, current from such a lead can flow back into the PC or the supply (U3: up to 1.4 A typical, 4 A at most). On the ARCI-SMT board the 5 V of both USB sockets is one net, so J2 counts too. The warning is printed on the back of the board.
+**5 V goes in only at the two USB-C sockets of this board, PC and 5V.** You can use both at the same time. Never plug a computer or a charger straight into the ARCI-SMT board or the P4 board while this board is connected. U3 and the limiters U4 and U5 stop backward current only when they are switched off, or above a threshold. Below it, current from such a lead can flow back into the PC or the supply (U3: up to 1.4 A typical, 4 A at most). On the ARCI-SMT board each USB socket has its own fuse and diode, so a lead in J2 should not push current back into this board. Keep to the rule there too, because those diodes are the only protection. The warning is printed on the back of the board.
 
 **What to plug in:** a good USB-C supply, 5 V and 3 A, in 5V, with a short cable made for 3 A. The PC goes in PC. Only 5 V is used: this board never asks for a higher voltage.
 
-**Pulling the 5V charger while the PC is connected will probably restart the ARCI-SMT board. Pulling the PC cable does not. This is calculated, not tested.**
+**Pulling the 5V charger while the PC is connected can restart the ARCI-SMT board. Pulling the PC cable does not. This is calculated, not tested.**
 
 ### Which source is used
 
@@ -75,7 +79,7 @@ U3 (TPS2116) chooses by itself. The 5V socket comes first.
 | PC only | All works, if the port is strong enough. It must be rated **5 V 3 A**, see below. The LED D3 is on |
 | 5V only | ARCI-SMT, P4 board and the contacts work. The hub is off, so there is no USB data |
 | Both, then pull PC | Power stays on, nothing restarts. USB data stops |
-| Both, then pull 5V | Changes to the PC by itself, but **the ARCI-SMT board will probably restart**, and the P4 board may |
+| Both, then pull 5V | Changes to the PC by itself, but **the ARCI-SMT board can restart**, and so can the P4 board |
 | PC only, then plug in 5V | Changes to the 5 V supply. If the supply starts slowly there can be a short dip, and the ARCI-SMT board may restart |
 
 **With the PC cable alone, use a USB-C port that is rated 5 V 3 A.** A USB hub with its own power supply is not enough by itself: each port of a hub has its own limit, so look for the rating of that port. This board does not read what the port offers. It takes the current it needs, so a weaker port can be overloaded or switch off, and the unit then restarts or stops.
@@ -87,7 +91,7 @@ U3 (TPS2116) chooses by itself. The 5V socket comes first.
 - The 5 V falls to the changeover point in about 0.02 to 0.2 ms.
 - In the 8 µs gap it falls 0.1 to 0.5 V more. C5 (220 µF) has up to 1.45 ohm of its own by its data sheet, so it helps less than its size suggests.
 - The lowest point inside the unit is about 3.4 to 4.3 V, for less than 0.2 ms. At a 2.1 A peak it can be below 3 V.
-- The ARCI-SMT board needs about 4.7 V and has little stored charge. Its 3.3 V can fall to about 2.1 to 2.9 V. The ESP32-S3 needs 3.0 V.
+- The ARCI-SMT board needs about 4.0 V in a 0.5 A peak and has little stored charge. Its 3.3 V can fall to about 2.4 to 3.3 V. The ESP32-S3 needs 3.0 V.
 
 The changeover range is calculated: U3 compares 0.92 to 1.08 V (1.00 V typical) with the 5 V behind R6 30k and R7 10k. Lowest: 0.92 x (1 + 29.7/10.1) = 3.63 V. Typical: 4.00 V. Highest: 1.08 x (1 + 30.3/9.9) = 4.39 V. The resistors are 1 % parts.
 
@@ -113,20 +117,19 @@ A supply that gives 5.1 V makes all these 0.1 V better.
 
 - The hub chip needs at least 4.5 V by its data sheet. With only a bad PC port and cable, USB may drop out. With the 5 V supply in use, the hub takes so little from the PC that this is no problem.
 - The lowest voltage for the P4 board is not known here.
-- **The ARCI-SMT board has almost no reserve, whatever feeds it.** Its own fuse, bead and diode (SS1150) take about 0.66 V at 0.2 A and 0.77 V at 0.5 A. Its AMS1117 needs about 1.0 to 1.3 V more. To keep the 3.0 V that the ESP32-S3 needs, J1 must get about 4.7 V at 0.2 A and 4.9 V in a 0.5 A Wi-Fi peak, with typical parts.
+- **The ARCI-SMT board has enough reserve with its present parts**, the regulator TLV1117LV33 (U1) and the diodes B5819W (D5, D6). Its fuse, bead and diode take at most about 0.66 V at 0.2 A and 0.77 V at 0.5 A. The regulator needs 0.09 V more at 0.2 A and 0.23 V at 0.5 A (typical). To keep the 3.0 V that the ESP32-S3 needs, J1 must get about 4.0 V in a 0.5 A Wi-Fi peak, and about 4.3 V for the full 3.3 V.
 
-| ARCI-SMT, typical AMS1117 | 3.3 V rail at 0.2 A | in a 0.5 A peak |
+| ARCI-SMT with TLV1117LV33 | 3.3 V rail at 0.2 A | in a 0.5 A peak |
 |---|---|---|
-| Good 5.0 V 3 A supply in 5V, short cable | 3.1 V | 2.7 V |
-| Worst allowed supply and cable | 2.6 V | 2.3 V |
+| Good 5.0 V 3 A supply in 5V, short cable | 3.3 V | 3.3 V |
+| Worst allowed supply and cable | 3.3 V | 3.3 V typical, about 3.2 V with the weakest regulator |
+| Only the PC cable, worst allowed port and cable | 3.3 V | 3.3 V typical, about 3.1 V with the weakest regulator |
 
-The 0.2 A and 0.5 A are estimates, and capacitors help in very short peaks. The dropout at 0.2 A (1.0 V) is an estimate too: the data sheet gives it only for 0.8 A, 1.1 V typical and 1.3 V at most.
+The 0.2 A and 0.5 A are estimates. The dropout is from the TI data sheet (SBVS160C, page 5). It gives a maximum only at 1 A (0.7 V), so 0.35 V at 0.5 A is scaled from that. The 0.66 V and 0.77 V were calculated for the older diode SS1150. They are kept as a cautious value: the B5819W takes at most 0.6 V at 1 A.
 
-**These are cautious estimates.** The owner's finished ARCI, with this same diode and regulator, has run without problems so far. That was with the old inner USB hub, not with this board. So nothing needs to change on the ARCI-SMT board now. When this board is tried for the first time, see if ARCI is still stable over Wi-Fi.
+**An older ARCI-SMT board with the AMS1117 and SS1150 has almost no reserve.** By the same calculation its 3.3 V rail falls to about 2.7 V in a 0.5 A peak with a good supply, and to 2.3 V with the worst allowed one. The owner's finished ARCI has these older parts and has run without problems so far, but with the old inner USB hub, not with this board. Look at the marking on the regulator to see which one is fitted (U1 in the present design, U7 on the older board). When this board is tried for the first time, see if ARCI is still stable over Wi-Fi.
 
-**Compared with today:** the inner USB hub feeds the same ARCI-SMT board, so the diode and the AMS1117 take the same voltage today. The files do not say which hub it is or how it is powered, so the two ways cannot be compared in volts. This board itself takes about 0.15 V between J102 and H1.
-
-**Other parts on this board would not help much.** The useful change is on the ARCI-SMT board: a diode with a lower voltage (the SS12 to SS14 types of the same maker take about 0.2 V less), or a regulator with a lower dropout.
+This board itself takes about 0.15 V between J102 and H1.
 
 ## Two ways to fit the parts
 

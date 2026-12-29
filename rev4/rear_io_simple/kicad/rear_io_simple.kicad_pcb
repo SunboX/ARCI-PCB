@@ -18865,13 +18865,13 @@
 			)
 		)
 	)
-	(gr_text "P4 PINS"
-		(at 73.6 28.6 0)
+	(gr_text "HAND MIC"
+		(at 73.55 28.25 0)
 		(layer "F.SilkS")
 		(uuid "211f6307-fdf9-4dc4-9d1a-2b93571badf9")
 		(effects
 			(font
-				(size 1 0.66)
+				(size 1 0.62)
 				(thickness 0.15)
 			)
 		)
@@ -19145,7 +19145,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "3V3 COMES FROM THE P4"
+	(gr_text "1 TO 1, DO NOT REVERSE"
 		(at 76.9 34.82 0)
 		(layer "B.SilkS")
 		(uuid "7459ed0f-92a6-49c8-a77e-5a5f1d352200")
@@ -19613,7 +19613,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "P4 PINS: PTT + KEY"
+	(gr_text "HAND MIC BOARD J3"
 		(at 78.6 28.85 0)
 		(layer "B.SilkS")
 		(uuid "8322afde-8335-4e10-a539-49cbe59a410f")

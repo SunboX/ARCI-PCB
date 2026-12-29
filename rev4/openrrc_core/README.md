@@ -1,9 +1,9 @@
-# OpenRRC core board for ARCI (draft A)
+# OpenRRC core board for ARCI (rev A, not released)
 
 ![Top](pictures/openrrc_core_top.png)
 ![3D view](pictures/openrrc_core_3d.png)
 
-**Draft A of 29 Dec 2026, not for order. Nobody has built or powered it.** All numbers are from data sheets and calculation. Nothing is measured.
+**Rev A of 29 Dec 2026, not released for order yet: see [Not verified](#not-verified). Nobody has built or powered it.** The board itself prints "REV A", so nothing on it has to change at release. All numbers are from data sheets and calculation. Nothing is measured.
 
 This small board goes inside the ARCI case. It takes the hand mic, PTT, UP and DOWN from the front mic board, and PTT and the key from the rear board. It joins them to a bought ESP32-P4 board (Waveshare ESP32-P4-WIFI6 or ESP32-P4-ETH, "the P4"). It has its own ES8311 audio codec for the mic.
 
@@ -46,13 +46,19 @@ Kenwood's own manuals count from the other end: their number is 9 minus the numb
 
 Which holes on the P4: see [Suggested P4 pins](../openrrc_interface/README.md#suggested-p4-pins). Solder the wires into the holes, no pin rows. Lead 200 mm or shorter.
 
-**J3**: 1 open, 2 PTT, 3 DOT, 4 DASH, 5 GND. **The lead must go 1 to 1. Turned round, DASH works as PTT, and the pull-up on the rear board holds DASH at about 1.2 V, so it can key by itself.** Check it with a meter before you connect power. Do the same with all 20 wires of J2: in reverse order they short the 3.3 V of the P4 to ground.
+**J3**: 1 open, 2 PTT, 3 DOT, 4 DASH, 5 GND. **The lead must go 1 to 1. Turned round, DASH works as PTT, and the pull-up on the rear board holds DASH at about 1.2 V, so it can key by itself.** The plugs are different: PH 5-pin, 2.0 mm, here and XH 5-pin, 2.5 mm, at H11. Check it with a meter before you connect power. Do the same with all 20 wires of J2: in reverse order they short the 3.3 V of the P4 to ground.
 
 **R19 and R20 (SCL, SDA) stay EMPTY** with GPIO 7 and 8 of the Waveshare boards, which have pull-ups. Fit both (2.2k, 0603, LCSC C4190) only when the two I2C pins you use have no pull-ups.
 
 ## Levels and faults
 
 All contacts close to GND, low = active. Voltages, broken wires and start-up are in the big README: [PTT, DOT and DASH](../openrrc_interface/README.md#ptt-dot-and-dash). Those numbers are for the same circuit and apply here.
+
+**Do not add a clamp to 3.3 V on PTT, DOT, DASH or UP.** DOWN has one (D10), these lines do not, on purpose. If the 3.3 V wire (J2 pin 12) breaks, the 3.3 V on this board falls. A clamp diode would then pull PTT low, and that keys the remote transmitter. D11 to D13 keep the pull-ups apart for the same reason. By calculation, 8 V on the PTT wire gives only about 4.5 mA through R16 (1k) into the P4 pin.
+
+## Screws
+
+Two M2.5. No copper except ground is closer than 3.5 mm to the centre of a hole, so a round metal washer or spacer up to 6 mm wide touches no signal track.
 
 ## Firmware needs
 
@@ -102,7 +108,7 @@ Calculated from prices of 28 Dec 2026, not quoted. USD, before shipping and tax,
 - Schematic check (ERC) 0 errors, 0 warnings. Board check with schematic parity (DRC) 0 errors, 0 warnings, nothing unconnected.
 - Pin list written from the plug tables and data sheets, against schematic and board: 210 pins, 0 differences.
 - Against section A of `openrrc_interface`: 210 pins, 0 differences in nets, values and part numbers. Only LK1 to LK10 are missing. J1, J2, J3 and both holes are in the same places.
-- Gerbers in the zip are equal to a fresh export. The copper in them agrees with the netlist: 266 pads and vias, 0 open, 0 short.
+- Gerbers in the zip are equal to a fresh export after the ground copper was filled again. The copper in them agrees with the netlist: 266 pads and vias, 0 open, 0 short.
 - Part and placement lists: 67 parts, 29 kinds, agree with schematic and board. R19 and R20 are not in them.
 - The layer build-up of JLCPCB (1.6 mm, 1 oz, FR-4 with 4.5) is in the board file.
 
@@ -110,6 +116,8 @@ Calculated from prices of 28 Dec 2026, not quoted. USD, before shipping and tax,
 
 - Everything that needs a built board: voltages, hiss and whine in the mic sound, heat, static, false keying.
 - **Condition for release: the angle of U1 (ES8311) in the placement preview.** Pin 1 must be top right with J2 at the left. See `preview_check.csv` for all parts.
+- 8 V start with the real mic: the supply may not start if the mic draws more than about 20 mA while it starts. Test it with the MC-59. If it hangs, R22 must be lower.
+- PTT, DOT and DASH: measure each to GND before you connect the P4 the first time. With no contact closed there must be no short.
 - Which JLCPCB edge rule applies, see above.
 - The case: no holder is drawn for the board, and the leads are not drawn. Print the board 1:1 and try real plugs before an order.
 - An independent review on 29 Dec 2026 found nothing to change in the circuit or the copper. It was a paper review.
