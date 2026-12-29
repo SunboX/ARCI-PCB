@@ -24,7 +24,7 @@ No Critical and no Major findings.
 **K2. LED timing: the proposed SK6812 setting is better, but not fully inside the datasheet.**
 - Evidence: datasheet page 3 asks for T0H 220-380 ns, T1H, T0L and T1L 580 ns-1 us, and a bit period TDATA of at least 1.25 us. In the installed led_strip 3.0.3 (`led_strip_rmt_encoder.c`), WS2812 gives T1L = 0.3 us, which is outside. SK6812 gives 0.3/0.9 and 0.6/0.6 us: all four pulse widths are inside, but the period is 1.20 us, 4 % short. The WS2816 setting has the right period, but T1L = 0.5 us is too short.
 - Effect: probably none with one LED. The TODO and BUILD.md 0.7 mention only T1L, not the period.
-- Fix: none on the board. SK6812 is the closest setting in this library version. rev4/HISTORY.md says the owner wants no firmware change for now, so this waits until test 0.7. If the test shows wrong colours at 3.3 V, suspect the period before the supply.
+- Fix: none on the board. SK6812 is the closest setting in this library version. No firmware change for now: this waits until test 0.7. If the test shows wrong colours at 3.3 V, suspect the period before the supply.
 - Confidence: numbers verified; "probably none" is a judgement.
 
 **K3. Both boards: "DRAFT" is printed on the back.**

@@ -21,17 +21,7 @@ Collect changes here. They are not worth a new board on their own.
 
 # To do later: firmware for the Rev 4 boards (ARCI repository)
 
-Noted 27 Dec 2026. The owner decided: no firmware changes now. Ask before you make them.
+Noted 27 Dec 2026. No firmware changes for now.
 
 - [ ] **Status LED setting.** In `main/StatusLed.cpp`, line 25, change `LED_MODEL_WS2812` to `LED_MODEL_SK6812`. The new LED on KeyL rev E asks for a low time of 0.58 to 1 us in a "1" bit, and the present setting gives 0.3 us. It may work without the change. Do this before LED test 0.7 in the build guide: otherwise a wrong colour does not tell you if the cause is the 3.3 V supply or the timing.
 - [ ] **Knob push filter.** Add a debounce of about 20 ms to the push switches of AF/RF and SHIFT/WIDTH. MULTI already has it. Without it, one push can count as two. This matters more with knob board rev B, because its filter is faster than on the older board.
-
-# To do: before the next push to GitHub
-
-3D models from part makers must not go online. Push only `rev4-boards`. Never push or merge `old-with-maker-models`: its old commits hold such models.
-
-- [x] The key switch and the encoder have simple models of our own (`rev4/tools/simple_models.py`). The boards and footprints of KeyL, KeyR and the knob boards use them.
-- [x] The two switch models in `ARCI/Library.pretty` are removed from this branch. They are still public on `master`.
-- [ ] Public history on `master`: ask the owner. It holds the two switch models, and `docs/arci-smt.step` and `docs/arci-smt.glb` with models of the ESP32 module, the TCA8418 and the USB-C socket.
-- [ ] `rev4/*/step` is not in git. Export them again with the new models when they are needed, also `rev4/cad/step/4_boards` in ARCI-Enclosure.
-- [ ] The branch `stianeklund/arci-p4-boards` holds models of the ESP32-P4 and ESP32-C5. Check it before it is pushed.
