@@ -1,0 +1,124 @@
+# OpenRRC core board for ARCI (draft A)
+
+![Top](pictures/openrrc_core_top.png)
+![3D view](pictures/openrrc_core_3d.png)
+
+**Draft A of 29 Dec 2026, not for order. Nobody has built or powered it.** All numbers are from data sheets and calculation. Nothing is measured.
+
+This small board goes inside the ARCI case. It takes the hand mic, PTT, UP and DOWN from the front mic board, and PTT and the key from the rear board. It joins them to a bought ESP32-P4 board (Waveshare ESP32-P4-WIFI6 or ESP32-P4-ETH, "the P4"). It has its own ES8311 audio codec for the mic.
+
+53 x 25 x 1.6 mm, 2 layers, two M2.5 holes. All small parts are on the top and are fitted by the factory. You solder three plugs.
+
+The circuit is section A of [openrrc_interface](../openrrc_interface/README.md): same part names, values, plugs, holes and positions of plugs. Only the wire links LK1 to LK10 are missing, and nothing has to be sawn. The big README explains the circuit, and this one only what is special here. **The big board is parked and not for ARCI. Make changes to the core here only.**
+
+## Plugs
+
+The names are printed on the board: where the lead goes on both sides, and each pin on the back.
+
+| Plug | Printed name | Lead goes to | Type |
+|---|---|---|---|
+| J1 | FRONT MIC | front mic board | JST PHD 2x5, 2.0 mm |
+| J2 | P4 BOARD | ESP32-P4 board | JST PHD 2x10, 2.0 mm |
+| J3 | REAR BOARD H11 | H11 on `rear_io_simple` | JST PH 5-pin, 2.0 mm |
+
+**J1**, Kenwood order, counted as on a normal RJ45 plug:
+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9, 10 |
+|---|---|---|---|---|---|---|---|---|
+| DOWN | open (test point TP4) | MIC | MIC GND | PTT | GND | +8 V, switched | UP | GND, shield |
+
+Kenwood's own manuals count from the other end: their number is 9 minus the number here.
+
+**J2**:
+
+| Pin | Name | Pin | Name |
+|---|---|---|---|
+| 1 | DASH | 2 | DOT |
+| 3 | UP | 4 | PTT |
+| 5 | GND | 6 | DOWN |
+| 7 | WS | 8 | DOUT, codec to P4 |
+| 9 | GND | 10 | BCLK |
+| 11 | MCLK | 12 | 3.3 V from the P4 |
+| 13 | GND | 14 | SCL |
+| 15 | SDA | 16 | BIAS, low = mic voltage on |
+| 17 | GND | 18 | 8V EN, high = 8 V on |
+| 19 | GND | 20 | 5 V from the P4 |
+
+Which holes on the P4: see [Suggested P4 pins](../openrrc_interface/README.md#suggested-p4-pins). Solder the wires into the holes, no pin rows. Lead 200 mm or shorter.
+
+**J3**: 1 open, 2 PTT, 3 DOT, 4 DASH, 5 GND. **The lead must go 1 to 1. Turned round, DASH works as PTT, and the pull-up on the rear board holds DASH at about 1.2 V, so it can key by itself.** Check it with a meter before you connect power. Do the same with all 20 wires of J2: in reverse order they short the 3.3 V of the P4 to ground.
+
+**R19 and R20 (SCL, SDA) stay EMPTY** with GPIO 7 and 8 of the Waveshare boards, which have pull-ups. Fit both (2.2k, 0603, LCSC C4190) only when the two I2C pins you use have no pull-ups.
+
+## Levels and faults
+
+All contacts close to GND, low = active. Voltages, broken wires and start-up are in the big README: [PTT, DOT and DASH](../openrrc_interface/README.md#ptt-dot-and-dash). Those numbers are for the same circuit and apply here.
+
+## Firmware needs
+
+- Set BIAS high and 8V EN low before anything else. Then turn on the pull-ups for PTT, DOT, DASH, UP and DOWN.
+- See PTT, DOT and DASH open for 50 ms after start, before transmit is allowed. Contact filter 5 ms. Stop transmit when the link is lost and after a longest time.
+- Codec ES8311 at address 0x19, only for recording. The codec on the P4 board stays at 0x18.
+- **Use the lowest drive strength for the I2S clocks MCLK, BCLK and WS.** Softer edges put less noise into the mic part.
+- 8V EN on only for a mic that needs it (MC-59).
+
+Nothing in the firmware has been changed.
+
+**If the MC-59 sound whines:** U5 skips pulses at light load, and that can fall in the audible range. Take off FB5 (marked, near FRONT MIC) and fit a 22 to 47 ohm resistor, 0603, in its place. The 8 V then drops a little.
+
+## What changed in the layout against section A
+
+"Section A" is draft B of `openrrc_interface`, the version this board was made from.
+
+No high-power transmitter is near ARCI. The aims are: noise from the own 8 V step-up and from WiFi, static, and no false PTT.
+
+| | Section A | This board |
+|---|---|---|
+| Feedback track of the 8 V step-up (U5) | 10.0 mm | 3.9 mm |
+| Divider to the feedback pin | 8.2 mm | 3.8 mm |
+| Fast current loop of U5 | 19.2 mm, 10.9 mm² | 13.7 mm, 9.7 mm² |
+| Track from J1 to the static clamp: PTT / DOWN / UP | 30.5 / 17.7 / 35.7 mm | 7.7 / 3.7 / 9.8 mm |
+| Clamps D1, D4, D5, D6: ground pad to ground via | D1: 2 mm | 0.75 to 0.9 mm |
+| Dead ends of MIC / MIC GND / 8 V | 21.4 / 20.8 / 33.4 mm | none |
+| Gap MCLK to SCL | 0.17 mm | 0.47 mm (0.22 mm for the last 2 mm at U1) |
+
+U5 itself is now 8.4 mm from the codec U1 (before: 10.1 mm). Its fast loop is shorter, and ground stays whole on the back below it.
+
+## Assembly at JLCPCB
+
+From their public pages, read on 29 Dec 2026. Nothing was uploaded or asked.
+
+- Economic assembly takes [single boards from 10 x 10 mm](https://jlcpcb.com/capabilities/pcb-assembly-capabilities), and rails and fiducials are not required. So **53 x 25 mm needs no rails and no panel.** Standard assembly starts at 70 x 70 mm and needs rails.
+- JLCPCB [joins Economic boards itself and separates them afterwards](https://jlcpcb.com/help/article/pcb-assembly-faqs-part-2), with about 0.2 mm tolerance. It asks for more than 0.3 mm from tracks and parts to the edge. Here: copper 0.35 mm, nearest part body 0.55 mm.
+- **Open:** their [assembly terms](https://jlcpcb.com/help/article/terms-and-conditions-of-jlcpcb-assembly-service) ask for 2.5 mm from part body to edge and do not say for which type. 12 parts are closer: D12, C24, R23, D6, L1, U4, R13, C23, FB3, C16, R24, D11. Ask JLCPCB before an order. If they insist, rails would be the answer.
+- No extra charge for a small board is named on the pages read. Only a real quote shows the price.
+
+## Cost
+
+Calculated from prices of 28 Dec 2026, not quoted. USD, before shipping and tax, with 5 bare boards and the three plugs, without cables: **about 41 for 2 assembled (20 each), about 50 for 5 (10 each).** Of this, 31.20 is fixed: setup 8.18, stencil 1.53 and 7 Extended part types at 3.07 each. Stock: see the [big README](../openrrc_interface/README.md#cost).
+
+## Checks done
+
+- Schematic check (ERC) 0 errors, 0 warnings. Board check with schematic parity (DRC) 0 errors, 0 warnings, nothing unconnected.
+- Pin list written from the plug tables and data sheets, against schematic and board: 210 pins, 0 differences.
+- Against section A of `openrrc_interface`: 210 pins, 0 differences in nets, values and part numbers. Only LK1 to LK10 are missing. J1, J2, J3 and both holes are in the same places.
+- Gerbers in the zip are equal to a fresh export. The copper in them agrees with the netlist: 266 pads and vias, 0 open, 0 short.
+- Part and placement lists: 67 parts, 29 kinds, agree with schematic and board. R19 and R20 are not in them.
+- The layer build-up of JLCPCB (1.6 mm, 1 oz, FR-4 with 4.5) is in the board file.
+
+## Not verified
+
+- Everything that needs a built board: voltages, hiss and whine in the mic sound, heat, static, false keying.
+- **Condition for release: the angle of U1 (ES8311) in the placement preview.** Pin 1 must be top right with J2 at the left. See `preview_check.csv` for all parts.
+- Which JLCPCB edge rule applies, see above.
+- The case: no holder is drawn for the board, and the leads are not drawn. Print the board 1:1 and try real plugs before an order.
+- An independent review on 29 Dec 2026 found nothing to change in the circuit or the copper. It was a paper review.
+- D11, D12, D13 and Q1 have no room for a printed name at readable size. They and all R, C and L are in `pdf/openrrc_core_assembly_top.pdf`.
+
+## Files
+
+- `kicad/`: KiCad 10 project with its own symbols
+- `pdf/`: schematic, both copper layers, assembly drawing (2:1)
+- `pictures/`: top, bottom, 3D, both copper layers, schematic
+- `step/`: 3D model. Not in git: it contains part models from others.
+- `fab/DRAFT_NOT_FOR_ORDER/`: gerbers and drill files, part list, placement list, hand-solder list, preview list. Do not upload them before the board is released.

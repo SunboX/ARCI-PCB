@@ -1,6 +1,10 @@
-# Rev 4: five new boards around the main board
+# Rev 4: the new boards around the main board
 
 **Drafts, 26 Dec 2026. Do not order any of them yet.** None has been ordered or built. All pass the KiCad 10 checks (ERC and DRC). Try the mic board with the real jack and plug before you order.
+
+> **Connecting ARCI to the ESP32-P4 board (decided 28 Dec 2026):** two separate boards, [rear_io_simple](rear_io_simple/README.md) at the back and [openrrc_core](openrrc_core/README.md) inside the case. Nothing is sawn or snapped.
+>
+> **[openrrc_interface](openrrc_interface/README.md) is the old split board. It is PARKED and not for ARCI.** Do not fix, improve or order it unless a standalone radio panel project (for example TM-V71A) is started. Changes to the mic, PTT and key circuit go into `openrrc_core` only.
 
 Open the `.kicad_pro` file in KiCad 10, or look at the PDF. In KiCad, press Alt+3 in the board window for the 3D view.
 
@@ -11,8 +15,11 @@ Open the `.kicad_pro` file in KiCad 10, or look at the PDF. In KiCad, press Alt+
 | Right keys, rev D draft | 2 | 45.5 x 54.6 | [KeyR.kicad_pro](KeyR/kicad/KeyR.kicad_pro) | [PDF](KeyR/pdf/KeyR_revD_DRAFT_schematic.pdf) | [STEP](KeyR/step/KeyR_revD_DRAFT.step) |
 | Knob board V37, rev A, 2 knobs 37 apart. **Paper test first** | 2 | 21 x 77.8 | [enc2_v37.kicad_pro](encoders_V37/kicad/enc2_v37.kicad_pro) | [PDF](encoders_V37/pdf/enc2_v37_revA_schematic.pdf) | not in git |
 | Mic board, front, rev C draft | 2 | 37.4 x 23.1 with its two ears | [mic_jack.kicad_pro](mic/kicad/mic_jack.kicad_pro) | [PDF](mic/pdf/mic_jack_schematic_DRAFT.pdf) | [STEP](mic/step/mic_jack_revC_DRAFT.step) |
+| Rear board, simple, rev 4S, for a console without the RRC-1258. See its [README](rear_io_simple/README.md) | 1 | 92.5 x 25, 4 layers | [rear_io_simple.kicad_pro](rear_io_simple/kicad/rear_io_simple.kicad_pro) | [PDF](rear_io_simple/pdf/rear_io_simple_schematic.pdf) | not in git |
+| OpenRRC core, draft A: hand mic, PTT and key to the ESP32-P4 board. See its [README](openrrc_core/README.md) | 1 | 53 x 25, 2 layers | [openrrc_core.kicad_pro](openrrc_core/kicad/openrrc_core.kicad_pro) | [PDF](openrrc_core/pdf/openrrc_core_schematic.pdf) | not in git |
+| **PARKED, not for ARCI:** OpenRRC interface, draft, the core plus a radio section. See its [README](openrrc_interface/README.md) | - | 53 x 82, 2 layers | [openrrc_interface.kicad_pro](openrrc_interface/kicad/openrrc_interface.kicad_pro) | [PDF](openrrc_interface/pdf/openrrc_interface_schematic.pdf) | not in git |
 
-**Optional audio board, draft B:** hand mic, PTT and key straight to the display board. 53 x 25 mm. The parts are placed, but there are no tracks yet. See [DESIGN.md](audio/DESIGN.md), [audio.kicad_pro](audio/kicad/audio.kicad_pro), the [schematic](audio/pdf/audio_schematic_DRAFT.pdf) and the [picture](pictures/board_audio_3d.png).
+**Old audio board, do not use:** [audio](audio) (draft B, parts placed, no tracks) is replaced by the OpenRRC core board and is kept only for reference. **Its plug J2 has another pin order than J2 on the core board. Never use a lead made for one of them on the other.**
 
 The STEP files of the present drafts are not in git yet, because they contain 3D models from part makers. See [TODO.md](../TODO.md).
 

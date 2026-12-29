@@ -1,5 +1,9 @@
 # OpenRRC interface board (draft B)
 
+> **PARKED since 29 Dec 2026. This board is not for ARCI.** It is the old split design. ARCI uses the separate board [openrrc_core](../openrrc_core/README.md) and nothing is sawn. Ignore any text below about sawing off the core for ARCI.
+>
+> **Do not fix, improve or order this board** unless a standalone radio panel project (for example TM-V71A) is started and Stian has said so. Changes to the core go into `openrrc_core` only. Before this board is used again, copy the core from there and review the whole board.
+
 ![Top](pictures/openrrc_interface_top.png)
 ![3D view](pictures/openrrc_interface_3d.png)
 
@@ -25,9 +29,9 @@ Changed after the review of draft B: two empty places for I2C pull-ups, R19 and 
 
 Changed since draft A: the mic socket J103 was turned the wrong way and is now right. DOT and DASH have their own pull-ups. J3 pin 1 is not connected any more. The mic socket has static protection for MIC, UP and DOWN. The output capacitor of the 8 V step-up sits next to its diode.
 
-## Plan: a separate small board for ARCI
+## The separate small board for ARCI
 
-Decided on 28 Dec 2026, not started. ARCI gets its own 53 x 25 mm board with only the core (section A). Then nothing has to be sawn. This board becomes the standalone design. Until the small board exists, the sawing text below is still valid.
+Decided on 28 Dec 2026. **The board exists: [openrrc_core](../openrrc_core/README.md), draft A.** It is 53 x 25 mm with only the core (section A), and nothing has to be sawn. Its README says what is still open. The plan below is kept for reference.
 
 Why: the uncut board is about 30 mm too long for the planned place in the case (it hits three plugs on ARCI-SMT). The small board fits there in the CAD model. It costs the same as this board with only the core fitted: about 41 USD for 2 and 50 USD for 5, calculated, not quoted.
 
@@ -39,7 +43,7 @@ Order of work:
 4. Design a printed holder for it. The CAD model has none, and no screw or post on ARCI-SMT lines up with its holes. Draw the leads of J1, J2 and J3 at the same time. There is 3.8 mm from J1 and J2 to the cover, and 4.6 mm from J3.
 5. Independent review and a 1:1 paper print before any order.
 
-After that, a change to the core must be made in both designs.
+While this board is parked, changes go into `openrrc_core` only.
 
 ## Two ways to use it
 
