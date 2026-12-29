@@ -403,15 +403,15 @@
 			(uuid "29a34e80-ef23-4c13-b136-2d3533e58109")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301SPFxxxxG.stp"
+		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301_simple.step"
 			(offset
-				(xyz 0 0 0.48)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -723,15 +723,15 @@
 			(uuid "f7391cd9-ba39-4540-b173-0faa7c6549ba")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301SPFxxxxG.stp"
+		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301_simple.step"
 			(offset
-				(xyz 0 0 0.48)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -1434,15 +1434,15 @@
 			(uuid "0c95a56d-f3ad-4c08-b7bf-2ded2dd76456")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301SPFxxxxG.stp"
+		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301_simple.step"
 			(offset
-				(xyz 0 0 0.48)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -2468,15 +2468,15 @@
 			(uuid "abd043e7-dbe0-499c-9583-efe08b303baf")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301SPFxxxxG.stp"
+		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301_simple.step"
 			(offset
-				(xyz 0 0 0.48)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -3068,15 +3068,15 @@
 			(uuid "abf66dcc-5eb7-4fba-ba4e-1594f8c52c90")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301SPFxxxxG.stp"
+		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301_simple.step"
 			(offset
-				(xyz 0 0 0.48)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -3830,15 +3830,15 @@
 			(uuid "9dadae1a-0266-41af-9181-8719a10d0313")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301SPFxxxxG.stp"
+		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301_simple.step"
 			(offset
-				(xyz 0 0 0.48)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -4430,15 +4430,15 @@
 			(uuid "b04c884c-d8e1-481a-b660-04fbdbb3917c")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301SPFxxxxG.stp"
+		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301_simple.step"
 			(offset
-				(xyz 0 0 0.48)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -4911,15 +4911,15 @@
 			(uuid "ee6f06cf-2f40-4f3c-80b7-ff77da5cf87e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301SPFxxxxG.stp"
+		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301_simple.step"
 			(offset
-				(xyz 0 0 0.48)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -5664,15 +5664,15 @@
 			(uuid "b2499c0b-e86f-4618-9e13-2e4d5f6b8504")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301SPFxxxxG.stp"
+		(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301_simple.step"
 			(offset
-				(xyz 0 0 0.48)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -90)
+				(xyz 0 0 0)
 			)
 		)
 	)

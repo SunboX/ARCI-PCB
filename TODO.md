@@ -28,10 +28,10 @@ Noted 27 Dec 2026. The owner decided: no firmware changes now. Ask before you ma
 
 # To do: before the next push to GitHub
 
-The owner has agreed to remove the maker's 3D models of the keys. Not done yet.
+3D models from part makers must not go online. Push only the branch `rev4-boards-clean`: the old commits of `rev4-boards` still hold such models.
 
-- [ ] Remove `ARCI/Library.pretty/TL1105SPF160Q.step` and `TL3301SPF260QG.step`. Both are public today.
-- [ ] Remove `TL3301SPFxxxxG.stp` from `rev4/KeyL` and `rev4/KeyR`. Check `EC11EBB24C03.stp` in `rev4/old/encoders_V30` and `rev4/encoders_V37` too: it looks like a maker's file.
-- [ ] Put own simple models in their place. The owner has remade the key switches somewhere, probably in the Fusion project: find them first. Then correct the model links in the footprints and the boards. `SW_TL3301SPF260QG_With_button.kicad_mod` has a link to a file on drive D.
-- [ ] Export the 3D models that contain them again: `rev4/*/step`, `docs/arci-smt.step`, `docs/arci-smt.glb`, and `rev4/cad/step/4_boards` in ARCI-Enclosure.
-- [ ] The rev4 branches are not pushed: clean their history as well. For the old public history on `master`, ask the owner first.
+- [x] The key switch and the encoder have simple models of our own (`rev4/tools/simple_models.py`). The boards and footprints of KeyL, KeyR and the knob boards use them.
+- [x] The two switch models in `ARCI/Library.pretty` are removed from this branch. They are still public on `master`.
+- [ ] Public history on `master`: ask the owner. It holds the two switch models, and `docs/arci-smt.step` and `docs/arci-smt.glb` with models of the ESP32 module, the TCA8418 and the USB-C socket.
+- [ ] `rev4/*/step` is not in git. Export them again with the new models when they are needed, also `rev4/cad/step/4_boards` in ARCI-Enclosure.
+- [ ] The branch `stianeklund/arci-p4-boards` holds models of the ESP32-P4 and ESP32-C5. Check it before it is pushed.

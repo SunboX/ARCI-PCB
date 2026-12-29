@@ -143,15 +143,15 @@
 			(uuid "8f13043a-aaf6-4c96-afaa-41c680f83c93")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3dmodels/EC11EBB24C03.stp"
+		(model "${KIPRJMOD}/3dmodels/EC11EBB24C03_simple.step"
 			(offset
-				(xyz 2.499999962 7.459999926 6.979999914)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -180)
+				(xyz 0 0 0)
 			)
 		)
 	)

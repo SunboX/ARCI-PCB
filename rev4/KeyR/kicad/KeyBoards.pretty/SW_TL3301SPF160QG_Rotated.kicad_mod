@@ -263,15 +263,15 @@
 		(uuid "a2d8fe44-0aa8-46f9-8020-3a6f65e5af33")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301SPFxxxxG.stp"
+	(model "${KIPRJMOD}/KeyBoards.3dshapes/TL3301_simple.step"
 		(offset
-			(xyz 0 0 0.48)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 -90)
+			(xyz 0 0 0)
 		)
 	)
 )

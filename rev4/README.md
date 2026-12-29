@@ -13,7 +13,7 @@ Open the `.kicad_pro` file in KiCad 10, or look at the PDF. In KiCad, press Alt+
 | Board | Step | Size, mm | KiCad project | Schematic | 3D model |
 |---|---|---|---|---|---|
 | Rear board, simple, rev 4S, for a console without the RRC-1258. See its [README](rear_io_simple/README.md) | 1 | 92.5 x 25, 4 layers | [rear_io_simple.kicad_pro](rear_io_simple/kicad/rear_io_simple.kicad_pro) | [PDF](rear_io_simple/pdf/rear_io_simple_schematic.pdf) | not in git |
-| Rear board, large, rev 4 draft, for the RRC-1258 | 1 | 150 x 25, 4 layers | [rear_io.kicad_pro](rear_io/kicad/rear_io.kicad_pro) | [PDF](rear_io/pdf/rear_io_schematic.pdf) | [STEP](rear_io/step/rear_io.step) |
+| Rear board, large, rev 4 draft, for the RRC-1258 | 1 | 150 x 25, 4 layers | [rear_io.kicad_pro](rear_io/kicad/rear_io.kicad_pro) | [PDF](rear_io/pdf/rear_io_schematic.pdf) | not in git |
 | OpenRRC core, rev A, not released: hand mic, PTT and key to the ESP32-P4 board. See its [README](openrrc_core/README.md) | 1 | 53 x 25, 2 layers | [openrrc_core.kicad_pro](openrrc_core/kicad/openrrc_core.kicad_pro) | [PDF](openrrc_core/pdf/openrrc_core_schematic.pdf) | not in git |
 | **PARKED, not for ARCI:** OpenRRC interface, draft C, the core plus a radio section. See its [README](openrrc_interface/README.md) | - | 53 x 82, 2 layers | [openrrc_interface.kicad_pro](openrrc_interface/kicad/openrrc_interface.kicad_pro) | [PDF](openrrc_interface/pdf/openrrc_interface_schematic.pdf) | not in git |
 | Left keys, rev E | 2 | 30 x 62 | [KeyL.kicad_pro](KeyL/kicad/KeyL.kicad_pro) | [PDF](KeyL/pdf/KeyL_revE_schematic.pdf) | not in git |
@@ -23,7 +23,7 @@ Open the `.kicad_pro` file in KiCad 10, or look at the PDF. In KiCad, press Alt+
 
 **Old audio board, do not use:** [old/audio](old/audio) (draft B, parts placed, no tracks) is replaced by the OpenRRC core board and is kept only for reference. **Its plug J2 has another pin order than J2 on the core board. Never use a lead made for one of them on the other.**
 
-The STEP files of the key, knob and mic boards are not in git yet, because they contain 3D models from part makers. See [TODO.md](../TODO.md).
+The STEP exports of the boards (`step/`) are not in git, because some contain 3D models from part makers. The key switch and the encoder have simple models of our own, made by [tools/simple_models.py](tools/simple_models.py).
 
 The F1 to F6 board stays as it is. If you fit the status light, add the wire with a 330 ohm resistor near J14 as shown in [MAIN_BOARD_WIRE.md](KeyL/MAIN_BOARD_WIRE.md).
 

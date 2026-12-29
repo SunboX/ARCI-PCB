@@ -534,15 +534,15 @@
 			(uuid "674295a9-4eaf-4802-900e-664ba113d07b")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3dmodels/EC11EBB24C03.stp"
+		(model "${KIPRJMOD}/3dmodels/EC11EBB24C03_simple.step"
 			(offset
-				(xyz 2.499999962 7.459999926 6.979999914)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -180)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -1248,15 +1248,15 @@
 			(uuid "319489ce-e2e4-4186-b33e-4eec852b02ec")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3dmodels/EC11EBB24C03.stp"
+		(model "${KIPRJMOD}/3dmodels/EC11EBB24C03_simple.step"
 			(offset
-				(xyz 2.499999962 7.459999926 6.979999914)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -180)
+				(xyz 0 0 0)
 			)
 		)
 	)
