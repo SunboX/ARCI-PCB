@@ -1,14 +1,20 @@
 Order notes. Simple rear board, rev 4S, first prototype. Files released by the owner on 29 Dec 2026. No board has been built yet: order few.
 
 HOW TO ORDER AT JLCPCB
-1. Upload rear_io_simple_rev4S_gerbers.zip. Settings: 4 layers, 1.6 mm, single board, quantity 5, stack-up JLC04161H-7628, outer copper 1 oz, inner 0.5 oz. Order number: "specify position" (JLCJLCJLCJLC is printed on the back). Confirm production file: yes.
+1. Upload rear_io_simple_rev4S_gerbers.zip. Settings: 4 layers, 1.6 mm, single board, quantity 5, surface finish LeadFree HASL (not plain HASL, which has lead; ENIG also works but costs more), "Specify Stackup" yes: JLC04161H-7628, outer copper 1 oz, inner 0.5 oz. Mark on PCB: leave the default, no mark. Confirm production file: yes.
+   Layer sequence, top to bottom. Do not swap L2 and L3, the USB tracks on top need the ground layer directly below them:
+     L1 top      rear_io_simple-F_Cu.gtl     parts and signals
+     L2 inner 1  rear_io_simple-GND_Cu.g1    ground
+     L3 inner 2  rear_io_simple-PWR_Cu.g2    5 V power
+     L4 bottom   rear_io_simple-B_Cu.gbl     signals and ground
+   Check in the production file that L2 is ground and L3 is 5 V.
 2. PCB assembly: Economic, top side, 2 or 5 boards. Confirm parts placement: yes.
 3. Upload rear_io_simple_rev4S_bom_jlc.csv and rear_io_simple_rev4S_cpl_jlc.csv.
 4. Check the preview as written below and in ../pictures/part_directions.png. Do not pay before U2, U12, U13 and C5 are right.
 5. Put the text under "Tell the factory" in the remark field.
 6. Order the parts of rear_io_simple_rev4S_hand_solder.csv too. You solder them yourself.
 
-Board: 92.5 x 27.1 x 1.6 mm over all (92.5 x 25 mm and two USB tabs of 11.2 x 2.1 mm), 4 layers, stack-up JLC04161H-7628, 1 oz outside, 0.5 oz inside. All parts on top. Economic assembly.
+Board: 92.5 x 27.1 x 1.6 mm over all (92.5 x 25 mm and two USB tabs of 11.2 x 2.1 mm), 4 layers, stack-up JLC04161H-7628, 1 oz outside, 0.5 oz inside, LeadFree HASL. All parts on top. Economic assembly.
 Tell the factory:
 - J101 and J102 reach about 0.9 mm outside the edge of their tabs.
 - The rear edge has tabs and notches: mill it, no V-cut there. Inner corners of the tabs: radius 1.0 mm.

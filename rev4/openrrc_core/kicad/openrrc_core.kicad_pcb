@@ -16391,18 +16391,6 @@
 			(justify left mirror)
 		)
 	)
-	(gr_text "JLCJLCJLCJLC"
-		(at 127.8 60.85 0)
-		(layer "B.SilkS")
-		(uuid "3dc89087-60b7-4968-9e70-b3a7b0b3926a")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
 	(gr_text "PTT + KEY"
 		(at 129.3 72.8 0)
 		(layer "B.SilkS")
