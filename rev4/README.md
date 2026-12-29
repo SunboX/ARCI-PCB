@@ -90,11 +90,11 @@ It has two plugs. J4 (10 pins) carries both encoders. J5 (6 pins, ribbon 13) car
 
 R301, R302 and R303 (2.2k) hold the three unused MULTI lines of J5 at 3.3 V, so that the ribbon cannot pick up false steps from the transmitter.
 
-**Rev A, not ordered yet.** Each encoder has the same circuit as on the reviewed three-encoder board. The part places and the tracks are new and have had no separate review. Each filter now sits beside its encoder pin, on the way to J4, so no line runs round the board edge any more. Both halves of the board are the same drawing, turned 180 degrees. The factory files are in [fab](encoders_V37/fab). Before ordering:
+**Rev A, not ordered yet.** Each encoder has the same circuit as on the reviewed three-encoder board. The part places and the tracks are new. A separate layout review on 29 Dec 2026 found no errors. Later that day three small parts beside each encoder (C13, R113, R103 and C23, R213, R203) moved 0.9 mm towards the board edge: the push pin D1 is now 1.27 mm from the nearest ground pad (was 0.46), which is easier to solder by hand. Each filter now sits beside its encoder pin, on the way to J4, so no line runs round the board edge any more. Both halves of the board are the same drawing, turned 180 degrees. The factory files are in [fab](encoders_V37/fab). Before ordering:
 
 - The knob spacing is the same as today. Only the distance from the lower knob to the VFO knob is new: test that on paper. The old paper test in [BUILD.md](https://github.com/stianeklund/ARCI-Enclosure/blob/rev4-proposal/rev4/BUILD.md) (0.2) shows three knobs.
 - Do the shaft mapping test (0.4) and the clamp fit test (0.6).
-- The +3.3 V tracks on the front stay 0.5 mm away from the metal clamps in the EC11EBB24C03 STEP model (0.185 mm on the old board). Still look at a real encoder on the 1:1 print.
+- The +3.3 V tracks on the front stay 0.87 mm away from the metal clamps in the EC11EBB24C03 STEP model (0.185 mm on the old board). Still look at a real encoder on the 1:1 print.
 - Measure ribbons 12 and 13 again. The old folding drawings do not fit: J4 is lower and J5 is in a new place.
 
 ![Knob board, front](pictures/board_encoders_V37_front.png)
