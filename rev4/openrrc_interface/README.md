@@ -1,4 +1,4 @@
-# OpenRRC interface board (draft B)
+# OpenRRC interface board (draft C)
 
 > **PARKED since 29 Dec 2026. This board is not for ARCI.** It is the old split design. ARCI uses the separate board [openrrc_core](../openrrc_core/README.md) and nothing is sawn. Ignore any text below about sawing off the core for ARCI.
 >
@@ -7,51 +7,66 @@
 ![Top](pictures/openrrc_interface_top.png)
 ![3D view](pictures/openrrc_interface_3d.png)
 
-**Draft B of 28 Dec 2026, not for order. Nobody has built or powered it.** All numbers are from data sheets and calculation. Nothing is measured.
+**Draft C of 29 Dec 2026, not for order. Nobody has built or powered it.** All numbers are from data sheets and calculation. Nothing is measured.
 
-**What may be built first:** only the core (section A), once the open points under "Not verified" are closed. **The standalone build with section B is not released.** The reasons:
+**What may be built first:** only the core, as the separate board [openrrc_core](../openrrc_core/README.md), once its open points are closed. **The standalone build with section B is not released.** The reasons:
 
 - The current of the radio panel is not known.
 - The current for the panel goes through the USB plug and the power path of the P4 board. What that path can carry is not checked.
 - A short in the panel or its cable can restart the P4.
-- If the feedback of U102 opens, nothing else holds the panel voltage down. See "Panel supply".
+- The new voltage limit of the panel supply is calculated, not tested. What voltage the panel can take is not known. See "Panel supply".
 
 Together with a bought ESP32-P4 board (Waveshare ESP32-P4-WIFI6 or ESP32-P4-ETH, "the P4") this board does the job of a small RRC-1258: hand mic, PTT, key, and the supply and serial line for a radio front panel. It is one board, 53 x 82 x 1.6 mm, 2 layers, in two sections:
 
 | Section | Size | What is on it | Used in |
 |---|---|---|---|
-| A, core | 53 x 25 mm | mic input, second ES8311 codec (address 0x19), mic voltage, 8 V for the MC-59, PTT, UP, DOWN | ARCI and standalone |
+| A, core | 53 x 25 mm | mic input, second ES8311 codec (address 0x19), mic voltage, 8 V for the MC-59, PTT, UP, DOWN | standalone (ARCI: `openrrc_core`) |
 | B, radio | 53 x 56 mm | panel supply, radio serial, one open-drain output, jacks for mic, PTT and key | standalone only |
 
 The 1 mm between the sections is lost when you cut. **No copper crosses the cut line.** The sections are joined only by ten short bare wires that you solder yourself, LK1 to LK10.
 
-Changed after the review of draft B: two empty places for I2C pull-ups, R19 and R20, and this text. No other part has moved or changed.
+Changed since draft B:
+
+- **The panel supply has a voltage limit of its own** (D113, Q102, R119 to R121). See "Panel supply".
+- All parts and tracks round U102 are placed again.
+- The static clamps of the mic socket sit right behind J103. PTT has one there too (D114, new).
+- Section A has the layout of `openrrc_core`. Only C16 sits differently, to make room for LK10.
 
 Changed since draft A: the mic socket J103 was turned the wrong way and is now right. DOT and DASH have their own pull-ups. J3 pin 1 is not connected any more. The mic socket has static protection for MIC, UP and DOWN. The output capacitor of the 8 V step-up sits next to its diode.
 
-## The separate small board for ARCI
+## For ARCI use the small board
 
-Decided on 28 Dec 2026. **The board exists: [openrrc_core](../openrrc_core/README.md), draft A.** It is 53 x 25 mm with only the core (section A), and nothing has to be sawn. Its README says what is still open. The plan below is kept for reference.
+**ARCI has its own board now: [openrrc_core](../openrrc_core/README.md)**, 53 x 25 mm, only the core, draft A of 29 Dec 2026. Nothing has to be sawn. This board is the standalone design. Uncut it is about 30 mm too long for the planned place in the ARCI case.
 
-Why: the uncut board is about 30 mm too long for the planned place in the case (it hits three plugs on ARCI-SMT). The small board fits there in the CAD model. It costs the same as this board with only the core fitted: about 41 USD for 2 and 50 USD for 5, calculated, not quoted.
+What is still open for the small board is in its own README.
 
-Order of work:
+The circuit of the core is the same on both boards. While this board is parked, changes go into `openrrc_core` only.
 
-1. Signal and noise check of the layout, first of all the 8 V step-up (U5) close to the codec (U1). Correct it here.
-2. Make the small board from the corrected core: same outline, holes, plug positions and part names. Leave out LK1 to LK10. Own project, checks and factory files.
-3. Check what JLCPCB asks for when it assembles a board this small with parts near the edge.
-4. Design a printed holder for it. The CAD model has none, and no screw or post on ARCI-SMT lines up with its holes. Draw the leads of J1, J2 and J3 at the same time. There is 3.8 mm from J1 and J2 to the cover, and 4.6 mm from J3.
-5. Independent review and a 1:1 paper print before any order.
+### Layout of this board, measured in the board file
 
-While this board is parked, changes go into `openrrc_core` only.
+| | Draft B | Draft C |
+|---|---|---|
+| U102, panel step-up: fast current loop | 26.6 mm | 16.1 mm (goal 20 mm), all on the top side |
+| U102: feedback net, all branches | 22.2 mm | 9.1 mm |
+| U5, 8 V step-up: fast current loop | 19.2 mm | 13.7 mm |
+| U5: feedback net, all branches | 10.0 mm | 3.9 mm |
+| Track from J1 to the static clamp: PTT / DOWN / UP | 30.5 / 17.7 / 35.7 mm | 7.7 / 3.7 / 9.8 mm |
+| Mic socket J103: PTT clamp | only at J104, 30 mm away | D114, 10 mm from the pins |
+
+Still open:
+
+- MIC, MIC GND and 8 V run on from J1 to the wire links, about 15, 12 and 29 mm. With empty links these are dead ends. The core board does not have them.
+- The reasons at the top of this page, and everything under "Not verified".
 
 ## Two ways to use it
 
-**In ARCI.** Saw the board along the printed line and keep the core. Holes, plug positions and size are those of the audio board draft B (`rev4/audio`). J1 takes the lead from the front mic board. J3 takes a 1 to 1 lead from H11 on `rear_io_simple`. J2 goes to the P4. Do not fit LK1 to LK10. No pin rows or sockets on the P4: solder the wires into its holes. **The pin order of J2 is not the one of that draft.** Use the table below.
+**In ARCI.** Use [openrrc_core](../openrrc_core/README.md), not this board. Sawing this board along the printed line gives the same circuit, plugs, holes and size, but the short tracks to LK1 to LK10 stay on it. In both cases: J1 takes the lead from the front mic board. J3 takes a 1 to 1 lead from H11 on `rear_io_simple`. J2 goes to the P4. Do not fit LK1 to LK10. No pin rows or sockets on the P4: solder the wires into its holes. **The pin order of J2 is not the one of that draft.** Use the table below.
 
 **Standalone.** Do not cut. Solder ten bare wires, 0.6 to 0.8 mm, into LK1 to LK10, 5 mm straight across. Fit J101 to J105. J1 and J3 can stay empty. There are four M2.5 holes. The P4 sits beside the board on its own standoffs, joined by leads A and B. Here you may use sockets on the P4. Keep both leads 200 mm or shorter.
 
 ### Cutting
+
+Only needed if you want a core from this board. For ARCI use `openrrc_core`.
 
 **Never score and snap this board, and do not bend it.** Bending a board with parts on it can crack ceramic capacitors and solder joints, often without a visible mark.
 
@@ -161,7 +176,7 @@ The board does not care which pins you use. The firmware decides. This is the on
 | The pins have pull-ups on the P4 board. On both Waveshare boards that is GPIO 7 and 8, with 2.2k | leave both EMPTY, as delivered |
 | The pins have no pull-ups on the P4 board | fit both, 2.2k, 0603 (LCSC C4190) |
 
-R19 and R20 go to the 3.3 V of the P4 (J2 pin 12). They are in no parts list. On the board they are marked SCL, SDA and "I2C: EMPTY". Do not fit them on top of the 2.2k of the P4 board: both together are 1.1k, which takes 3 mA, all that a normal I2C output has to pull low. 2.2k is good for 400 kHz with this lead, 4.7k only for 100 kHz. The pull-ups inside the P4 are too weak for this. On other pins the codec is on its own I2C port, apart from the P4's own codec, and the firmware must be set for that.
+R19 and R20 go to the 3.3 V of the P4 (J2 pin 12). They are in no parts list. On the board they are marked SCL, SDA and "LEAVE EMPTY". Do not fit them on top of the 2.2k of the P4 board: both together are 1.1k, which takes 3 mA, all that a normal I2C output has to pull low. 2.2k is good for 400 kHz with this lead, 4.7k only for 100 kHz. The pull-ups inside the P4 are too weak for this. On other pins the codec is on its own I2C port, apart from the P4's own codec, and the firmware must be set for that.
 
 **P4-WIFI6:** DOT, DASH, PTT, serial and I2C are the pins of today's client. GPIO 30 (hole 5) stays free for its straight key input. One other build setting of the client uses 32, 33 and 20 for the key: do not use it with this table.
 
@@ -253,7 +268,11 @@ The table assumes firmware pull-ups on.
 - 0.3 A at 8.85 V takes about 0.65 A from 5 V. 
 - Voltage: 0.6 V x (1 + 150k / R), with R = 12k, with 120k added for each strap.
 - Start: C103 lets the voltage rise at about 1.6 V per ms, so the output capacitors do not hit the limit.
-- **No separate voltage limit.** The MT3608 data sheet lists a switch current limit (4 A), a thermal cut-out and soft start. It names no over-voltage protection. If R103 opens, U102 sees 0 V on its feedback pin and pushes the output up without control. If the feedback pin itself has a bad joint, the data sheet does not say what happens: expect the same. The output can then pass 10 V by far. The chip is made for up to 28 V and its switch pin breaks above 30 V. D103 starts at 13.3 V or more, is made for static and not for steady power, and does not protect the panel. The panel can be destroyed. U101 only limits the current. A separate voltage limit is needed before section B is released, or the owner must accept this risk. The 8 V step-up U5 has the same chip and the same weakness, but U4 limits it to about 0.12 A from 5 V.
+- **Voltage limit, new in draft C.** The MT3608 data sheet names no over-voltage protection. If R103 opens or its feedback pin has a bad joint, U102 can push the output up without control: the chip is made for up to 28 V. Now D113 (10 V Zener, 9.8 to 10.2 V) watches VPANEL directly. When the voltage is too high, Q102 pulls the enable pin of U102 low, and U102 stops until the voltage has fallen again. This does not use the feedback pin.
+  - By calculation it acts between **10.0 and 11.1 V**, normally at about 10.5 V. For a moment the voltage can go up to about 0.5 V higher. The highest normal voltage is 9.98 V, so there is almost no gap in the worst case: with both straps joined, a board at the edge of all tolerances could run into the limit.
+  - It works against a fault of the feedback. It does not help if U102 itself is shorted inside, or against a voltage that comes in from the radio cable.
+  - **It is not tested.** Before a panel is connected: lift R103 on one board, load J102 with 1k, and measure VPANEL with a scope at start and while it runs. The panel gets 10 V in the radio, but its highest allowed voltage is not known.
+  - The 8 V step-up U5 has the same chip without such a limit. U4 limits it to about 0.12 A from 5 V.
 - D103 (SD12C) takes static. It starts at 13.3 V or more. **13.8 V on this plug is not allowed.**
 - D104 and D105 on TX and RX are the same 12 V type. They take static but do not stop a steady 10 V: **10 V on TX or RX may destroy a shifter.** A 5 V type would be a new Extended type (3.07 USD per order more), and its 5 V rating is below a 5 V line at its upper tolerance (5.25 V). So the 12 V type stays.
 
@@ -328,9 +347,9 @@ Use the speaker plug of the P4. Its amplifier is a bridge: both wires carry sign
 
 The ES8311 can add up to 42 dB more in digital form. The noise of its first stage is not in the data sheet. The estimate is a signal 52 dB or more above the noise. Electret mics get 3.0 V through 2.7k when BIAS_EN_N is low: off for a dynamic mic and for the MC-59. The MC-59 needs V8_EN on (8.1 V, limited).
 
-Against noise: both step-ups are far from the mic plug J1 (U5 is about 25 mm away). **The codec U1 is only about 10 mm from U5**, the 8 V step-up. That one is off with a dynamic mic, and is on with an MC-59. The bottom under the mic part is almost solid ground, MIC GND meets GND only in R3, and the mic voltage, the analog supply and the 8 V each have their own filter. The panel current has its own ground (RGND). It meets the core ground only on the P4.
+Against noise: both step-ups are far from the mic plug J1 (U5 is about 25 mm away). **The codec U1 is only about 8 mm from U5**, the 8 V step-up. That one is off with a dynamic mic, and is on with an MC-59. The bottom under the mic part is almost solid ground, MIC GND meets GND only in R3, and the mic voltage, the analog supply and the 8 V each have their own filter. The panel current has its own ground (RGND). It meets the core ground only on the P4.
 
-**What only a real test can show:** hiss with a dynamic mic at 30 dB, tones from the two boosts and the P4's own supply, radio signals on the leads, and hum when the panel current changes.
+**What only a real test can show:** hiss with a dynamic mic at 30 dB, tones from the two boosts and the P4's own supply, WiFi noise on the leads, and hum when the panel current changes.
 
 **Why 2 layers:** the assembled price goes up clearly with 4 layers (an earlier 4-layer quote for a bigger board was 27.50 USD, 2 layers cost about 2 to 4 USD). The mic part is short and has ground right under it. If the noise test fails, 4 layers is the next step.
 
@@ -352,7 +371,7 @@ A row of small holes can therefore cost extra too. So this board has **no holes 
 | Core only fitted | about 41 (20 each) | about 50 (10 each) |
 | Full board | about 49 (24 each) | about 67 (13 each) |
 
-Most of it is fixed: setup 8.18, stencil 1.53, and 3.07 for each Extended part type (7 on the core, 8 on the full board). The Extended types are ES8311, TPS2553, MT3608, the 10 uH coil, SD12C, BAT54S, ME6211, and 74LVC1T45 on the radio section. The core-only lists use the same bare board: section B stays empty.
+Most of it is fixed: setup 8.18, stencil 1.53, and 3.07 for each Extended part type (7 on the core, 8 on the full board, plus D113 if JLCPCB counts it). The Extended types are ES8311, TPS2553, MT3608, the 10 uH coil, SD12C, BAT54S, ME6211, and 74LVC1T45 on the radio section. The new Zener D113 (C22395568) is an Extended type on JLCPCB's preferred list, which normally has no such fee: look in the quote. The table is from draft B, without the six new small parts. The core-only lists use the same bare board: section B stays empty.
 
 **Stock** on 28 Dec 2026 in JLCPCB's own part list, which is the one that counts for assembly (LCSC's shop can show other numbers, for example 0 for C15849): TPS2553 21,900, SD12C 30,400, 10 uH 61,900, ES8311 99,900, all others more than 120,000. C15849 (1 uF) had 11.5 million and C14663 (100 nF) 33 million. Look again on the day of the order. If one is gone, take any other 0603 X7R or X5R part from the Basic list: 1 uF with 16 V or more, 100 nF with 50 V.
 
@@ -368,9 +387,10 @@ Most of it is fixed: setup 8.18, stencil 1.53, and 3.07 for each Extended part t
 ## Checks done
 
 - Schematic check (ERC): 0 errors, 0 warnings. Board check with schematic parity (DRC): 0 errors, 0 warnings, nothing unconnected.
-- A pin list written from the tables above and the data sheets, compared with the schematic (399 pins) and the board (403 pads): 0 differences. The 4 extra pads are the unused LED pins of J103.
-- Gerbers in the zip are equal to a fresh export. The copper in them agrees with the netlist: 526 pads and vias, 0 open. Two joins are reported and are wanted: the factory bridges of JP1 and JP3.
-- Part and placement lists agree with the schematic and the board: 67 parts (core), 121 parts (full). R19 and R20 are in none of them.
+- Netlist compared with draft B: only the voltage limit, the new clamp D114 and the enable pin of U102 differ.
+- A pin list written from the tables above and the data sheets was compared with schematic and board on draft B: 0 differences. This was not repeated for draft C.
+- Gerbers and drill files: the export settings gave the same files as the old zip from the old board, then draft C was exported with them. The copper was not compared with the netlist again.
+- Part and placement lists come from the board file: 67 parts (core), 127 parts (full). R19 and R20 are in none of them.
 - Direction of the plugs, from the makers' drawings:
   - J103: the front face is 5.4 mm before the two 3.25 mm posts. It is now 0.24 mm outside the board edge.
   - J104, J105: the face is 3.5 mm before pin 1, on the board edge. The nose is 3 mm outside. Contact 5 is the tip, 2 the ring.
@@ -379,12 +399,12 @@ Most of it is fixed: setup 8.18, stencil 1.53, and 3.07 for each Extended part t
 
 ## Not verified
 
-- Everything that needs a built board: voltages, noise, heat, range of the keying lines near a transmitter.
+- Everything that needs a built board: voltages, noise, heat, static, and false keying from noise of the board itself or of WiFi. No high-power transmitter is near it: it is used at the remote end, not at the radio.
 - **Condition for release: the angle of U1 (ES8311) in the placement preview.** Pin 1 must be top right with the core at the top. See `preview_check.csv` for all parts.
 - The pattern of J103 is KiCad's own for this part. The pattern of the jacks PJ-307C is drawn from the data sheet. Print the board 1:1 and try real parts before you order.
-- Fit in the ARCI case with plugs and wires (space 54 x 26 x 14 mm) is not checked in the CAD model.
+- The place in the ARCI case was checked in the CAD model for the size of `openrrc_core` only, without leads. This board does not fit uncut.
 - The 3D shapes of the jacks, the RJ45, U1, J1 and J2 are simple own boxes. The others are KiCad's library shapes.
-- 22 part names have no room on the board (R19 and R20 are marked SDA and SCL instead). They are in `pdf/openrrc_interface_assembly_top.pdf`.
+- Most part names of section A and some of section B have no room on the board (R19 and R20 are marked SDA and SCL instead). They are in `pdf/openrrc_interface_assembly_top.pdf`.
 
 ## Files
 
