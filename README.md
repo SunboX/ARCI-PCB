@@ -68,7 +68,7 @@ Both were exported from the present board on 29 Dec 2026. Five parts show only t
 
 Pin 1 has the pad with corners, the other pads are round or oval. **Until 29 December 2026 the tables for J4 to J9, J12, J14 and J15 had a wrong pin order.** The boards themselves did not change there. Check any cable that you made from the old tables.
 
-Zoom in on the [ARCI-SMT layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fstianeklund%2FARCI-PCB%2Fblob%2Fmaster%2FARCI%2FARCI-SMT.kicad_pcb&view=pcb) in your browser to match each connector and its pin 1 pad to the tables below.
+[ARCI-SMT layout (ECAD Forge)](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fstianeklund%2FARCI-PCB%2Fblob%2Fmaster%2FARCI%2FARCI-SMT.kicad_pcb&view=pcb)
 
 ### J3 - VFO Encoder
 
